@@ -1,0 +1,3813 @@
+{
+  "chapters": [
+    {
+      "id": 0,
+      "start": 0,
+      "end": 16.34,
+      "shots": [
+        "map-arabia",
+        18775984,
+        14369240
+      ],
+      "title": null,
+      "source": null
+    },
+    {
+      "id": 1,
+      "start": 16.34,
+      "end": 72.9,
+      "shots": [
+        18775984,
+        20497133,
+        17629832,
+        1181911,
+        4250075
+      ],
+      "title": "01  /  Ek din, chaar nekiyan",
+      "source": "Muslim 1028b"
+    },
+    {
+      "id": 2,
+      "start": 72.9,
+      "end": 140.38,
+      "shots": [
+        5767251,
+        13292544,
+        37127702,
+        5442713,
+        34067541
+      ],
+      "title": "02  /  Aakhri waqt ka khauf",
+      "source": "Bukhari 3693"
+    },
+    {
+      "id": 3,
+      "start": 140.38,
+      "end": 208.58,
+      "shots": [
+        8865223,
+        7233555,
+        4786522,
+        17795659,
+        10221670
+      ],
+      "title": "03  /  Qabr: pehli manzil",
+      "source": "Ibn Majah 4267 (Hasan)"
+    },
+    {
+      "id": 4,
+      "start": 208.58,
+      "end": 273.8,
+      "shots": [
+        7792948,
+        7233555,
+        5767251,
+        14369240,
+        37662251
+      ],
+      "title": "04  /  Raat ka tohfa: zikr",
+      "source": "Bukhari 5361"
+    },
+    {
+      "id": 5,
+      "start": 273.8,
+      "end": 331.04,
+      "shots": [
+        32108926,
+        4563075,
+        37662251,
+        18752468,
+        34067541
+      ],
+      "title": "05  /  Mukhlis aur mustaqil amal",
+      "source": "Bukhari 1149"
+    },
+    {
+      "id": 6,
+      "start": 331.04,
+      "end": 390.48,
+      "shots": [
+        1444960,
+        5517022,
+        32317029,
+        5366344,
+        4250075
+      ],
+      "title": "06  /  Dil ki haalat aur tawazun",
+      "source": "Muslim 2750a"
+    },
+    {
+      "id": 7,
+      "start": 390.48,
+      "end": 452.82,
+      "shots": [
+        "map-uhud",
+        7895636,
+        30104900,
+        8865223,
+        33665977
+      ],
+      "title": "07  /  Adhoora kafan, buland maqam",
+      "source": "Bukhari 1276"
+    },
+    {
+      "id": 8,
+      "start": 452.82,
+      "end": 516.94,
+      "shots": [
+        20497424,
+        5767251,
+        7233555,
+        13292544,
+        10221670
+      ],
+      "title": "08  /  Iftar ke saamne aansu",
+      "source": "Bukhari 1275"
+    },
+    {
+      "id": 9,
+      "start": 516.94,
+      "end": 579.84,
+      "shots": [
+        17629832,
+        32055121,
+        17629832,
+        4250075
+      ],
+      "title": "09  /  Pasandeeda baagh ka sadaqa",
+      "source": "Bukhari 1461"
+    },
+    {
+      "id": 10,
+      "start": 579.84,
+      "end": 645.42,
+      "shots": [
+        10719866,
+        40999847,
+        17795659,
+        4753723,
+        37662251
+      ],
+      "title": "10  /  Har haq wale ko us ka haq",
+      "source": "Bukhari 1968"
+    },
+    {
+      "id": 11,
+      "start": 645.42,
+      "end": 709.74,
+      "shots": [
+        "map-tabuk",
+        5442713,
+        14369240,
+        4786522,
+        5366344,
+        34067541
+      ],
+      "title": "11  /  Sachchi tauba ki khushkhabri",
+      "source": "Bukhari 4418"
+    },
+    {
+      "id": 12,
+      "start": 709.74,
+      "end": 785.76,
+      "shots": [
+        20497133,
+        20497424,
+        7792948,
+        32317029,
+        34067541
+      ],
+      "title": "12  /  Ek khajoor, do betiyan",
+      "source": "Bukhari 1418"
+    },
+    {
+      "id": 13,
+      "start": 785.76,
+      "end": 843.54,
+      "shots": [
+        7792948,
+        40999847,
+        17629832,
+        4563075,
+        18752468
+      ],
+      "title": "13  /  Mehnat ki kamai aur sakhawat",
+      "source": "Muslim 2452"
+    },
+    {
+      "id": 14,
+      "start": 843.54,
+      "end": 902.96,
+      "shots": [
+        7233555,
+        20497133,
+        37127702,
+        32108926,
+        4250075
+      ],
+      "title": "14  /  Apni istitaat ke mutabiq kharch",
+      "source": "Bukhari 1434"
+    },
+    {
+      "id": 15,
+      "start": 902.96,
+      "end": 970.1,
+      "shots": [
+        17833698,
+        8865223,
+        33665977,
+        10221670,
+        5941278
+      ],
+      "title": "15  /  Dunya mein musafir ki tarah",
+      "source": "Bukhari 6416"
+    },
+    {
+      "id": 16,
+      "start": 970.1,
+      "end": 1029.74,
+      "shots": [
+        37662251,
+        37662251,
+        1181911,
+        18775984,
+        14369240
+      ],
+      "title": "16  /  Jannat ki rafaqat ki tamanna",
+      "source": "Muslim 489"
+    },
+    {
+      "id": 17,
+      "start": 1029.74,
+      "end": 1088.44,
+      "shots": [
+        5818973,
+        5442713,
+        37127702,
+        4563075,
+        34067541
+      ],
+      "title": "17  /  Daulat ka istemal aur hisaab",
+      "source": "Bukhari 6443"
+    },
+    {
+      "id": 18,
+      "start": 1088.44,
+      "end": 1153.48,
+      "shots": [
+        10719866,
+        17795659,
+        13292544,
+        37662251,
+        34067541
+      ],
+      "title": "18  /  Naseehat se badla hua mamool",
+      "source": "Bukhari 1122"
+    },
+    {
+      "id": 19,
+      "start": 1153.48,
+      "end": 1223.86,
+      "shots": [
+        "map-yemen-kufa",
+        7895636,
+        17629832,
+        5366344,
+        32317029
+      ],
+      "title": "19  /  Maa ki khidmat, kam talab-e-shohrat",
+      "source": "Muslim 2542c"
+    },
+    {
+      "id": 20,
+      "start": 1223.86,
+      "end": 1297.61,
+      "shots": [
+        "map-baghdad",
+        40999847,
+        5767251,
+        1444960,
+        4250075
+      ],
+      "title": "20  /  Niyyat ka muhasaba",
+      "source": "Al-Munqidh min al-Dalal (classical autobiography)"
+    }
+  ],
+  "duration": "1321.625000",
+  "paragraphs": [
+    {
+      "paragraph": 0,
+      "start": 0.0,
+      "end": 16.34,
+      "hook": "Assalamu alaikum wa rahmatullah. Bees waqiat, aur har waqia apni akhirat",
+      "urdu": "السلام علیکم و رحمۃ اللہ۔ بیس واقعات، اور ہر واقعہ اپنی",
+      "roman_alignment": 0.9374603174603175,
+      "asr_coverage": 0.96875
+    },
+    {
+      "paragraph": 1,
+      "start": 16.34,
+      "end": 66.4,
+      "hook": "Chaar sawaal. Har jawab mein Abu Bakr! Rasulullah sallallahu alaihi wa",
+      "urdu": "چار سوال۔ ہر جواب میں ابو بکر! رسول اللہ صلی اللہ",
+      "roman_alignment": 0.9412340912340913,
+      "asr_coverage": 0.9914529914529915
+    },
+    {
+      "paragraph": 2,
+      "start": 66.4,
+      "end": 72.9,
+      "hook": "Neki ki yeh lagan, ab jawabdehi ke ehsaas mein suniye.",
+      "urdu": "نیکی کی یہ لگن، اب جواب دہی کے احساس میں سنیے۔",
+      "roman_alignment": 0.975,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 3,
+      "start": 72.9,
+      "end": 134.52,
+      "hook": "Umar ko aakhri waqt kis ka darr? Sahih Bukhari mein hai:",
+      "urdu": "عمر کو آخری وقت کس کا ڈر؟ صحیح بخاری میں ہے:",
+      "roman_alignment": 0.9236652236652236,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 4,
+      "start": 134.52,
+      "end": 140.38,
+      "hook": "Isi khauf ki ek jhalak, ab qabr ke paas dekhiye.",
+      "urdu": "اسی خوف کی ایک جھلک، اب قبر کے پاس دیکھیے۔",
+      "roman_alignment": 0.9800000000000001,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 5,
+      "start": 140.38,
+      "end": 200.56,
+      "hook": "Qabr saamne thi. Daarhi bheeg rahi thi. Sunan Ibn Majah ki",
+      "urdu": "قبر سامنے تھی۔ داڑھی بھیگ رہی تھی۔ سنن ابن ماجہ کی",
+      "roman_alignment": 0.9350310559006212,
+      "asr_coverage": 0.9916666666666667
+    },
+    {
+      "paragraph": 6,
+      "start": 200.56,
+      "end": 208.58,
+      "hook": "Maut ki tayyari sirf aansu nahi; ghar ki tanhai ka zikr",
+      "urdu": "موت کی تیاری صرف آنسو نہیں؛ گھر کی تنہائی کا ذکر",
+      "roman_alignment": 0.9282051282051283,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 7,
+      "start": 208.58,
+      "end": 267.28,
+      "hook": "Chakki ki takleef; raat ka tohfa kya? Sayyidah Fatima radiyallahu anha",
+      "urdu": "چکی کی تکلیف؛ رات کا تحفہ کیا؟ سیدہ فاطمہ رضی اللہ",
+      "roman_alignment": 0.934913611462284,
+      "asr_coverage": 0.9838709677419355
+    },
+    {
+      "paragraph": 8,
+      "start": 267.28,
+      "end": 273.8,
+      "hook": "Raat ke zikr se, ab wuzu ke baad ki ek aadat",
+      "urdu": "رات کے ذکر سے، اب وضو کے بعد کی ایک عادت",
+      "roman_alignment": 0.9633699633699634,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 9,
+      "start": 273.8,
+      "end": 324.0,
+      "hook": "Jannat mein kis ke qadam sune gaye? Sahih Bukhari mein hai:",
+      "urdu": "جنت میں کس کے قدم سنے گئے؟ صحیح بخاری میں ہے:",
+      "roman_alignment": 0.9505548532097206,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 10,
+      "start": 324.0,
+      "end": 331.04,
+      "hook": "Magar neki ke saath, apne dil ki haalat ko samajhna bhi",
+      "urdu": "مگر نیکی کے ساتھ، اپنے دل کی حالت کو سمجھنا بھی",
+      "roman_alignment": 0.9722222222222223,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 11,
+      "start": 331.04,
+      "end": 384.62,
+      "hook": "Dil badla, to Hanzala ghabra gaye. Sayyiduna Hanzala radiyallahu anhu ko",
+      "urdu": "دل بدلا، تو حنظلہ گھبرا گئے۔ سیدنا حنظلہ رضی اللہ عنہ",
+      "roman_alignment": 0.9207168207168206,
+      "asr_coverage": 0.9913793103448276
+    },
+    {
+      "paragraph": 12,
+      "start": 384.62,
+      "end": 390.48,
+      "hook": "Ab us musafir ka waqia, jis ke kafan ka kapra bhi",
+      "urdu": "اب اس مسافر کا واقعہ، جس کے کفن کا کپڑا بھی",
+      "roman_alignment": 0.9846153846153847,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 13,
+      "start": 390.48,
+      "end": 445.54,
+      "hook": "Sar dhaka, to paon khul gaye. Sayyiduna Musab bin Umair radiyallahu",
+      "urdu": "سر ڈھکا، تو پاؤں کھل گئے۔ سیدنا مصعب بن عمیر رضی",
+      "roman_alignment": 0.9459298092325615,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 14,
+      "start": 445.54,
+      "end": 452.82,
+      "hook": "Isi kafan ki yaad ne, ek aur Sahabi ka khana rok",
+      "urdu": "اسی کفن کی یاد نے، ایک اور صحابی کا کھانا روک",
+      "roman_alignment": 0.9388888888888888,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 15,
+      "start": 452.82,
+      "end": 509.68,
+      "hook": "Khana aa gaya. Magar aansu beh nikle. Sayyiduna Abdur Rahman bin",
+      "urdu": "کھانا آ گیا۔ مگر آنسو بہہ نکلے۔ سیدنا عبد الرحمن بن",
+      "roman_alignment": 0.9329602496269163,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 16,
+      "start": 509.68,
+      "end": 516.94,
+      "hook": "Daulat ki fikr ka jawab, kabhi apni pasandeeda cheez dene mein",
+      "urdu": "دولت کی فکر کا جواب، کبھی اپنی پسندیدہ چیز دینے میں",
+      "roman_alignment": 0.9736263736263737,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 17,
+      "start": 516.94,
+      "end": 571.74,
+      "hook": "Pyara baagh, Allah ke liye de diya! Sayyiduna Abu Talha radiyallahu",
+      "urdu": "پیارا باغ، اللہ کے لیے دے دیا! سیدنا ابو طلحہ رضی",
+      "roman_alignment": 0.9338538871596723,
+      "asr_coverage": 0.9921259842519685
+    },
+    {
+      "paragraph": 18,
+      "start": 571.74,
+      "end": 579.84,
+      "hook": "Baagh dene ke baad, ab ibadat mein huqooq ka tawazun suniye.",
+      "urdu": "باغ دینے کے بعد، اب عبادت میں حقوق کا توازن سنیے۔",
+      "roman_alignment": 0.9696969696969698,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 19,
+      "start": 579.84,
+      "end": 638.42,
+      "hook": "Ibadat ke liye uthe, sone ko kaha! Sayyiduna Salman radiyallahu anhu,",
+      "urdu": "عبادت کے لیے اٹھے، سونے کو کہا! سیدنا سلمان رضی اللہ",
+      "roman_alignment": 0.9207682539682539,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 20,
+      "start": 638.42,
+      "end": 645.42,
+      "hook": "Huqooq ki fikr ke saath, ab sachchi tauba ka imtihan aata",
+      "urdu": "حقوق کی فکر کے ساتھ، اب سچی توبہ کا امتحان آتا",
+      "roman_alignment": 0.9158730158730158,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 21,
+      "start": 645.42,
+      "end": 702.94,
+      "hook": "Pachaas raatein. Phir tauba ki khushkhabri! Sayyiduna Kaab bin Malik radiyallahu",
+      "urdu": "پچاس راتیں۔ پھر توبہ کی خوشخبری! سیدنا کعب بن مالک رضی",
+      "roman_alignment": 0.9273409773409775,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 22,
+      "start": 702.94,
+      "end": 709.74,
+      "hook": "Ab ek maa ki khamosh qurbani, aur Jahannam se bachao ka",
+      "urdu": "اب ایک ماں کی خاموش قربانی، اور جہنم سے بچاؤ کا",
+      "roman_alignment": 0.9047619047619047,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 23,
+      "start": 709.74,
+      "end": 777.28,
+      "hook": "Ek khajoor. Do betiyan. Maa bhooki rahi. Sayyidah Aisha radiyallahu anha",
+      "urdu": "ایک کھجور۔ دو بیٹیاں۔ ماں بھوکی رہی۔ سیدہ عائشہ رضی اللہ",
+      "roman_alignment": 0.9111111111111113,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 24,
+      "start": 777.28,
+      "end": 785.76,
+      "hook": "Ek khajoor ki sakhawat se, ab mehnat ki kamai ke sadaqe",
+      "urdu": "ایک کھجور کی سخاوت سے، اب محنت کی کمائی کے صدقے",
+      "roman_alignment": 0.9880952380952381,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 25,
+      "start": 785.76,
+      "end": 835.12,
+      "hook": "Lambe haath; baat naap ki nahi thi. Rasulullah sallallahu alaihi wa",
+      "urdu": "لمبے ہاتھ؛ بات ناپ کی نہیں تھی۔ رسول اللہ صلی اللہ",
+      "roman_alignment": 0.9535677599236921,
+      "asr_coverage": 0.9838709677419355
+    },
+    {
+      "paragraph": 26,
+      "start": 835.12,
+      "end": 843.54,
+      "hook": "Sakhawat ka yahi sabaq, Asma radiyallahu anha ko ek mukhtasar naseehat",
+      "urdu": "سخاوت کا یہی سبق، اسماء رضی اللہ عنہا کو ایک مختصر",
+      "roman_alignment": 0.9487179487179488,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 27,
+      "start": 843.54,
+      "end": 897.2,
+      "hook": "Thaili band hai; dil bhi band hai? Sayyidah Asma bint Abu",
+      "urdu": "تھیلی بند ہے؛ دل بھی بند ہے؟ سیدہ اسماء بنت ابو",
+      "roman_alignment": 0.942220853858785,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 28,
+      "start": 897.2,
+      "end": 902.96,
+      "hook": "Ab maal ki thaili se, zindagi ke safar ki taraf aate",
+      "urdu": "اب مال کی تھیلی سے، زندگی کے سفر کی طرف آتے",
+      "roman_alignment": 1.0,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 29,
+      "start": 902.96,
+      "end": 962.06,
+      "hook": "Shaam mili; subah ki guarantee kahan hai? Rasulullah sallallahu alaihi wa",
+      "urdu": "شام ملی؛ صبح کی گارنٹی کہاں ہے؟ رسول اللہ صلی اللہ",
+      "roman_alignment": 0.9284561117894451,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 30,
+      "start": 962.06,
+      "end": 970.1,
+      "hook": "Musafir ki manzil kya ho? Rabiya radiyallahu anhu ki tamanna iska",
+      "urdu": "مسافر کی منزل کیا ہو؟ ربیعہ رضی اللہ عنہ کی تمنا",
+      "roman_alignment": 0.9076923076923078,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 31,
+      "start": 970.1,
+      "end": 1023.28,
+      "hook": "Rabiya ne Jannat mein rafaqat maang li! Sayyiduna Rabiya bin Kaab",
+      "urdu": "ربیعہ نے جنت میں رفاقت مانگ لی! سیدنا ربیعہ بن کعب",
+      "roman_alignment": 0.934984410430839,
+      "asr_coverage": 0.9913793103448276
+    },
+    {
+      "paragraph": 32,
+      "start": 1023.28,
+      "end": 1029.74,
+      "hook": "Buland tamanna ke saath, maal ke bare mein ek sakht tanbeeh",
+      "urdu": "بلند تمنا کے ساتھ، مال کے بارے میں ایک سخت تنبیہ",
+      "roman_alignment": 1.0,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 33,
+      "start": 1029.74,
+      "end": 1081.04,
+      "hook": "Ameer, magar Qayamat ko kam ajr? Ek raat Sayyiduna Abu Dharr",
+      "urdu": "امیر، مگر قیامت کو کم اجر؟ ایک رات سیدنا ابو ذر",
+      "roman_alignment": 0.9291291291291291,
+      "asr_coverage": 0.9914529914529915
+    },
+    {
+      "paragraph": 34,
+      "start": 1081.04,
+      "end": 1088.44,
+      "hook": "Hisaab ki fikr kabhi insan ki raaton ko bhi badal deti",
+      "urdu": "حساب کی فکر کبھی انسان کی راتوں کو بھی بدل دیتی",
+      "roman_alignment": 0.9603174603174603,
+      "asr_coverage": 0.9166666666666666
+    },
+    {
+      "paragraph": 35,
+      "start": 1088.44,
+      "end": 1146.38,
+      "hook": "Ibn Umar ka khwab; raatein badal gayin. Sayyiduna Abdullah bin Umar",
+      "urdu": "ابن عمر کا خواب؛ راتیں بدل گئیں۔ سیدنا عبداللہ بن عمر",
+      "roman_alignment": 0.9421912832929782,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 36,
+      "start": 1146.38,
+      "end": 1153.48,
+      "hook": "Ab ek Tabi'i ka zikr, jis ki pehchan maa ki khidmat",
+      "urdu": "اب ایک تابعی کا ذکر، جس کی پہچان ماں کی خدمت",
+      "roman_alignment": 0.9027777777777778,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 37,
+      "start": 1153.48,
+      "end": 1213.62,
+      "hook": "Umar unhein dhoond rahe the. Kyun? Sahih Muslim mein yeh waqia",
+      "urdu": "عمر انہیں ڈھونڈ رہے تھے۔ کیوں؟ صحیح مسلم میں یہ واقعہ",
+      "roman_alignment": 0.9369402503548846,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 38,
+      "start": 1213.62,
+      "end": 1223.86,
+      "hook": "Shohrat se be-niyazi ka yahi sabaq, Imam Ghazali rahmatullahi alaih ke",
+      "urdu": "شہرت سے بے نیازی کا یہی سبق، امام غزالی رحمۃ اللہ",
+      "roman_alignment": 0.9644444444444445,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 39,
+      "start": 1223.86,
+      "end": 1273.1,
+      "hook": "Ghazali ko apni niyyat ki fikr thi. Imam Ghazali rahmatullahi alaih",
+      "urdu": "غزالی کو اپنی نیت کی فکر تھی۔ امام غزالی رحمۃ اللہ",
+      "roman_alignment": 0.94520697167756,
+      "asr_coverage": 1.0
+    },
+    {
+      "paragraph": 40,
+      "start": 1273.1,
+      "end": 1297.61,
+      "hook": "Ya Allah, humein sachchi tauba, namaz ki pabandi, bandon ke huqooq",
+      "urdu": "یا اللہ، ہمیں سچی توبہ، نماز کی پابندی، بندوں کے حقوق",
+      "roman_alignment": 0.935328798185941,
+      "asr_coverage": 1.0
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 2.06,
+      "urdu": "السلام علیکم و رحمۃ اللہ۔",
+      "roman": "Assalamu alaikum wa rahmatullah.",
+      "paragraph": 0
+    },
+    {
+      "start": 2.06,
+      "end": 7.12,
+      "urdu": "بیس واقعات، اور ہر واقعہ اپنی آخرت",
+      "roman": "Bees waqiat, aur har waqia apni akhirat",
+      "paragraph": 0
+    },
+    {
+      "start": 7.12,
+      "end": 9.44,
+      "urdu": "کو سنوارنے کی ایک یاد دہانی۔",
+      "roman": "ko sanwaarne ki ek yaad-dihani.",
+      "paragraph": 0
+    },
+    {
+      "start": 9.44,
+      "end": 12.72,
+      "urdu": "آئیے، صرف سننے کے لیے نہیں؛",
+      "roman": "Aaiye, sirf sunne ke liye nahi;",
+      "paragraph": 0
+    },
+    {
+      "start": 12.72,
+      "end": 16.2,
+      "urdu": "اپنی زندگی بدلنے کی نیت سے سنتے",
+      "roman": "apni zindagi badalne ki niyyat se sunte",
+      "paragraph": 0
+    },
+    {
+      "start": 16.2,
+      "end": 16.419999999999998,
+      "urdu": "ہیں۔",
+      "roman": "hain.",
+      "paragraph": 0
+    },
+    {
+      "start": 16.34,
+      "end": 21.2,
+      "urdu": "چار سوال۔ ہر جواب میں ابو بکر!",
+      "roman": "Chaar sawaal. Har jawab mein Abu Bakr!",
+      "paragraph": 1
+    },
+    {
+      "start": 21.2,
+      "end": 24.44,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم نے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam ne",
+      "paragraph": 1
+    },
+    {
+      "start": 24.44,
+      "end": 27.68,
+      "urdu": "صحابہ سے پوچھا: آج کس نے روزہ",
+      "roman": "Sahaba se poochha: Aaj kis ne roza",
+      "paragraph": 1
+    },
+    {
+      "start": 27.68,
+      "end": 31.04,
+      "urdu": "رکھا ہے؟ سیدنا ابو بکر صدیق رضی",
+      "roman": "rakha hai? Sayyiduna Abu Bakr Siddiq",
+      "paragraph": 1
+    },
+    {
+      "start": 31.04,
+      "end": 33.06,
+      "urdu": "اللہ عنہ نے عرض کیا کہ میں",
+      "roman": "radiyallahu anhu ne arz kiya ke main",
+      "paragraph": 1
+    },
+    {
+      "start": 33.06,
+      "end": 36.66,
+      "urdu": "نے۔ پھر پوچھا: آج جنازے کے ساتھ",
+      "roman": "ne. Phir poochha: Aaj janaze ke saath",
+      "paragraph": 1
+    },
+    {
+      "start": 36.66,
+      "end": 39.3,
+      "urdu": "کون گیا؟ جواب پھر انہی کا تھا۔",
+      "roman": "kaun gaya? Jawab phir unhi ka tha.",
+      "paragraph": 1
+    },
+    {
+      "start": 39.3,
+      "end": 42.22,
+      "urdu": "کسی مسکین کو کھانا کس نے کھلایا؟",
+      "roman": "Kisi miskeen ko khana kis ne khilaya?",
+      "paragraph": 1
+    },
+    {
+      "start": 42.22,
+      "end": 44.66,
+      "urdu": "کسی بیمار کی عیادت کس نے کی؟",
+      "roman": "Kisi beemar ki iyadat kis ne ki?",
+      "paragraph": 1
+    },
+    {
+      "start": 44.66,
+      "end": 47.88,
+      "urdu": "ہر مرتبہ ابو بکر رضی اللہ عنہ",
+      "roman": "Har martaba Abu Bakr radiyallahu anhu",
+      "paragraph": 1
+    },
+    {
+      "start": 47.88,
+      "end": 51.58,
+      "urdu": "آگے تھے۔ نبی کریم صلی اللہ علیہ",
+      "roman": "aage the. Nabi kareem sallallahu alaihi",
+      "paragraph": 1
+    },
+    {
+      "start": 51.58,
+      "end": 54.18,
+      "urdu": "وسلم نے ان نیکیوں کے ایک شخص",
+      "roman": "wa sallam ne in nekion ke ek shakhs",
+      "paragraph": 1
+    },
+    {
+      "start": 54.18,
+      "end": 56.64,
+      "urdu": "میں جمع ہونے پر جنت کی بشارت",
+      "roman": "mein jama hone par Jannat ki basharat",
+      "paragraph": 1
+    },
+    {
+      "start": 56.64,
+      "end": 60.06,
+      "urdu": "دی۔ ہم دن بھر کتنے کام کرتے",
+      "roman": "di. Hum din bhar kitne kaam karte",
+      "paragraph": 1
+    },
+    {
+      "start": 60.06,
+      "end": 62.38,
+      "urdu": "ہیں؛ ان میں آخرت کے لیے کتنے",
+      "roman": "hain; un mein akhirat ke liye kitne",
+      "paragraph": 1
+    },
+    {
+      "start": 62.38,
+      "end": 64.8,
+      "urdu": "ہوتے ہیں؟ دن ختم ہونے سے پہلے،",
+      "roman": "hote hain? Din khatam hone se",
+      "paragraph": 1
+    },
+    {
+      "start": 64.8,
+      "end": 66.4,
+      "urdu": "کوئی نیکی جمع کر لو۔",
+      "roman": "pehle, koi neki jama kar lo.",
+      "paragraph": 1
+    },
+    {
+      "start": 66.4,
+      "end": 70.6,
+      "urdu": "نیکی کی یہ لگن، اب جواب دہی",
+      "roman": "Neki ki yeh lagan, ab jawabdehi",
+      "paragraph": 2
+    },
+    {
+      "start": 70.6,
+      "end": 72.9,
+      "urdu": "کے احساس میں سنیے۔",
+      "roman": "ke ehsaas mein suniye.",
+      "paragraph": 2
+    },
+    {
+      "start": 72.9,
+      "end": 77.44,
+      "urdu": "عمر کو آخری وقت کس کا ڈر؟",
+      "roman": "Umar ko aakhri waqt kis ka darr?",
+      "paragraph": 3
+    },
+    {
+      "start": 77.44,
+      "end": 81.5,
+      "urdu": "صحیح بخاری میں ہے: سیدنا عمر فاروق",
+      "roman": "Sahih Bukhari mein hai: Sayyiduna Umar Farooq",
+      "paragraph": 3
+    },
+    {
+      "start": 81.5,
+      "end": 83.52,
+      "urdu": "رضی اللہ عنہ زخمی تھے۔",
+      "roman": "radiyallahu anhu zakhmi the.",
+      "paragraph": 3
+    },
+    {
+      "start": 83.52,
+      "end": 86.66,
+      "urdu": "سیدنا ابن عباس رضی اللہ عنہ نے",
+      "roman": "Sayyiduna Ibn Abbas radiyallahu anhu ne",
+      "paragraph": 3
+    },
+    {
+      "start": 86.66,
+      "end": 90.8,
+      "urdu": "تسلی دی: آپ رسول اللہ صلی اللہ",
+      "roman": "tasalli di: Aap Rasulullah sallallahu alaihi",
+      "paragraph": 3
+    },
+    {
+      "start": 90.8,
+      "end": 94.2,
+      "urdu": "علیہ وسلم کے ساتھی رہے، اور وہ",
+      "roman": "wa sallam ke saathi rahe, aur woh",
+      "paragraph": 3
+    },
+    {
+      "start": 94.2,
+      "end": 95.76,
+      "urdu": "آپ سے راضی رہے۔",
+      "roman": "aap se raazi rahe.",
+      "paragraph": 3
+    },
+    {
+      "start": 95.76,
+      "end": 99.12,
+      "urdu": "ابو بکر رضی اللہ عنہ بھی آپ",
+      "roman": "Abu Bakr radiyallahu anhu bhi aap",
+      "paragraph": 3
+    },
+    {
+      "start": 99.12,
+      "end": 100.08,
+      "urdu": "سے راضی رہے۔",
+      "roman": "se raazi rahe.",
+      "paragraph": 3
+    },
+    {
+      "start": 100.08,
+      "end": 103.42,
+      "urdu": "عمر رضی اللہ عنہ نے ان فضیلتوں",
+      "roman": "Umar radiyallahu anhu ne in fazeelaton",
+      "paragraph": 3
+    },
+    {
+      "start": 103.42,
+      "end": 106.16,
+      "urdu": "کو اللہ کا احسان بتایا۔",
+      "roman": "ko Allah ka ehsan bataya.",
+      "paragraph": 3
+    },
+    {
+      "start": 106.16,
+      "end": 109.44,
+      "urdu": "پھر اللہ کے حضور پیش ہونے اور",
+      "roman": "Phir Allah ke huzoor pesh hone aur",
+      "paragraph": 3
+    },
+    {
+      "start": 109.44,
+      "end": 112.6,
+      "urdu": "اس کے عذاب کا خوف ظاہر کیا۔",
+      "roman": "us ke azaab ka khauf zahir kiya.",
+      "paragraph": 3
+    },
+    {
+      "start": 112.6,
+      "end": 115.46,
+      "urdu": "فرمایا کہ اگر میرے پاس زمین بھر",
+      "roman": "Farmaya ke agar mere paas zameen bhar",
+      "paragraph": 3
+    },
+    {
+      "start": 115.46,
+      "end": 118.48,
+      "urdu": "سونا ہوتا، تو ملاقات سے پہلے اس",
+      "roman": "sona hota, to mulaqat se pehle us",
+      "paragraph": 3
+    },
+    {
+      "start": 118.48,
+      "end": 121.06,
+      "urdu": "عذاب سے بچنے کے لیے دے دیتا۔",
+      "roman": "azaab se bachne ke liye de deta.",
+      "paragraph": 3
+    },
+    {
+      "start": 121.06,
+      "end": 124.4,
+      "urdu": "اتنی فضیلت کے باوجود یہ انکساری!",
+      "roman": "Itni fazeelat ke bawajood yeh inkisari!",
+      "paragraph": 3
+    },
+    {
+      "start": 124.4,
+      "end": 128.92,
+      "urdu": "ہم اپنے چند اعمال پر کتنے مطمئن",
+      "roman": "Hum apne chand aamaal par kitne mutmain",
+      "paragraph": 3
+    },
+    {
+      "start": 128.92,
+      "end": 130.3,
+      "urdu": "ہو جاتے ہیں۔",
+      "roman": "ho jaate hain.",
+      "paragraph": 3
+    },
+    {
+      "start": 130.3,
+      "end": 134.18,
+      "urdu": "نیکی کرو، مگر اپنے حساب سے غافل",
+      "roman": "Neki karo, magar apne hisaab se ghafil",
+      "paragraph": 3
+    },
+    {
+      "start": 134.18,
+      "end": 134.52,
+      "urdu": "مت ہو۔",
+      "roman": "mat ho.",
+      "paragraph": 3
+    },
+    {
+      "start": 134.52,
+      "end": 138.44,
+      "urdu": "اسی خوف کی ایک جھلک، اب قبر",
+      "roman": "Isi khauf ki ek jhalak, ab qabr",
+      "paragraph": 4
+    },
+    {
+      "start": 138.44,
+      "end": 140.38,
+      "urdu": "کے پاس دیکھیے۔",
+      "roman": "ke paas dekhiye.",
+      "paragraph": 4
+    },
+    {
+      "start": 140.38,
+      "end": 143.02,
+      "urdu": "قبر سامنے تھی۔",
+      "roman": "Qabr saamne thi.",
+      "paragraph": 5
+    },
+    {
+      "start": 143.02,
+      "end": 145.92,
+      "urdu": "داڑھی بھیگ رہی تھی۔",
+      "roman": "Daarhi bheeg rahi thi.",
+      "paragraph": 5
+    },
+    {
+      "start": 145.92,
+      "end": 149.94,
+      "urdu": "سنن ابن ماجہ کی روایت ہے: سیدنا",
+      "roman": "Sunan Ibn Majah ki riwayat hai: Sayyiduna",
+      "paragraph": 5
+    },
+    {
+      "start": 149.94,
+      "end": 153.4,
+      "urdu": "عثمان غنی رضی اللہ عنہ جب کسی",
+      "roman": "Uthman Ghani radiyallahu anhu jab kisi",
+      "paragraph": 5
+    },
+    {
+      "start": 153.4,
+      "end": 156.56,
+      "urdu": "قبر کے پاس کھڑے ہوتے، اتنا روتے",
+      "roman": "qabr ke paas khare hote, itna rote",
+      "paragraph": 5
+    },
+    {
+      "start": 156.56,
+      "end": 158.42,
+      "urdu": "کہ داڑھی بھیگ جاتی۔",
+      "roman": "ke daarhi bheeg jaati.",
+      "paragraph": 5
+    },
+    {
+      "start": 158.42,
+      "end": 162.68,
+      "urdu": "ان سے پوچھا گیا: جنت اور جہنم",
+      "roman": "Un se poochha gaya: Jannat aur Jahannam",
+      "paragraph": 5
+    },
+    {
+      "start": 162.68,
+      "end": 164.5,
+      "urdu": "کا ذکر ہوتا ہے تو آپ اتنا",
+      "roman": "ka zikr hota hai to aap itna",
+      "paragraph": 5
+    },
+    {
+      "start": 164.5,
+      "end": 166.62,
+      "urdu": "نہیں روتے؛ قبر پر کیوں؟",
+      "roman": "nahi rote; qabr par kyun?",
+      "paragraph": 5
+    },
+    {
+      "start": 166.62,
+      "end": 171.04,
+      "urdu": "انہوں نے رسول اللہ صلی اللہ علیہ",
+      "roman": "Unhon ne Rasulullah sallallahu alaihi",
+      "paragraph": 5
+    },
+    {
+      "start": 171.04,
+      "end": 175.26,
+      "urdu": "وسلم کی تعلیم سنائی: قبر آخرت کی",
+      "roman": "wa sallam ki taleem sunai: Qabr akhirat ki",
+      "paragraph": 5
+    },
+    {
+      "start": 175.26,
+      "end": 176.4,
+      "urdu": "پہلی منزل ہے۔",
+      "roman": "pehli manzil hai.",
+      "paragraph": 5
+    },
+    {
+      "start": 176.4,
+      "end": 179.88,
+      "urdu": "یہاں نجات مل گئی، تو آگے کا",
+      "roman": "Yahan nijaat mil gayi, to aage ka",
+      "paragraph": 5
+    },
+    {
+      "start": 179.88,
+      "end": 183.3,
+      "urdu": "معاملہ آسان؛ اور یہاں نجات نہ ملی،",
+      "roman": "maamla aasaan; aur yahan nijaat na mili,",
+      "paragraph": 5
+    },
+    {
+      "start": 183.3,
+      "end": 185.36,
+      "urdu": "تو آگے اور سختی۔",
+      "roman": "to aage aur sakhti.",
+      "paragraph": 5
+    },
+    {
+      "start": 185.36,
+      "end": 189.4,
+      "urdu": "یہ آنسو مایوسی کے نہیں، تیاری کا",
+      "roman": "Yeh aansu mayoosi ke nahi, tayyari ka",
+      "paragraph": 5
+    },
+    {
+      "start": 189.4,
+      "end": 192.22,
+      "urdu": "سبق ہیں۔ ہم قبر پر جاتے ہیں،",
+      "roman": "sabaq hain. Hum qabr par jaate hain,",
+      "paragraph": 5
+    },
+    {
+      "start": 192.22,
+      "end": 194.84,
+      "urdu": "پھر لوٹ کر اپنی موت کو کتنی",
+      "roman": "phir laut kar apni maut ko kitni",
+      "paragraph": 5
+    },
+    {
+      "start": 194.84,
+      "end": 196.2,
+      "urdu": "جلدی بھول جاتے ہیں۔",
+      "roman": "jaldi bhool jaate hain.",
+      "paragraph": 5
+    },
+    {
+      "start": 196.2,
+      "end": 199.92,
+      "urdu": "قبر کی پہلی رات کے لیے، آج",
+      "roman": "Qabr ki pehli raat ke liye, aaj",
+      "paragraph": 5
+    },
+    {
+      "start": 199.92,
+      "end": 200.56,
+      "urdu": "کچھ بھیجو۔",
+      "roman": "kuch bhejo.",
+      "paragraph": 5
+    },
+    {
+      "start": 200.56,
+      "end": 204.42,
+      "urdu": "موت کی تیاری صرف آنسو نہیں؛",
+      "roman": "Maut ki tayyari sirf aansu nahi;",
+      "paragraph": 6
+    },
+    {
+      "start": 204.42,
+      "end": 208.58,
+      "urdu": "گھر کی تنہائی کا ذکر بھی ہے۔",
+      "roman": "ghar ki tanhai ka zikr bhi hai.",
+      "paragraph": 6
+    },
+    {
+      "start": 208.58,
+      "end": 210.48,
+      "urdu": "چکی کی تکلیف؛",
+      "roman": "Chakki ki takleef;",
+      "paragraph": 7
+    },
+    {
+      "start": 210.48,
+      "end": 212.62,
+      "urdu": "رات کا تحفہ کیا؟",
+      "roman": "raat ka tohfa kya?",
+      "paragraph": 7
+    },
+    {
+      "start": 212.62,
+      "end": 217.22,
+      "urdu": "سیدہ فاطمہ رضی اللہ عنہا کو چکی",
+      "roman": "Sayyidah Fatima radiyallahu anha ko chakki",
+      "paragraph": 7
+    },
+    {
+      "start": 217.22,
+      "end": 219.76,
+      "urdu": "پیسنے سے ہاتھ میں تکلیف ہوتی تھی۔",
+      "roman": "peesne se haath mein takleef hoti thi.",
+      "paragraph": 7
+    },
+    {
+      "start": 219.76,
+      "end": 223.34,
+      "urdu": "وہ رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "Woh Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 7
+    },
+    {
+      "start": 223.34,
+      "end": 225.68,
+      "urdu": "کے پاس مدد کی درخواست لے کر",
+      "roman": "ke paas madad ki darkhwast lekar",
+      "paragraph": 7
+    },
+    {
+      "start": 225.68,
+      "end": 228.8,
+      "urdu": "گئیں۔ بعد میں نبی کریم صلی اللہ",
+      "roman": "gayin. Baad mein Nabi kareem sallallahu alaihi",
+      "paragraph": 7
+    },
+    {
+      "start": 228.8,
+      "end": 231.84,
+      "urdu": "علیہ وسلم، سیدنا علی رضی اللہ عنہ",
+      "roman": "wa sallam, Sayyiduna Ali radiyallahu anhu",
+      "paragraph": 7
+    },
+    {
+      "start": 231.84,
+      "end": 234.34,
+      "urdu": "اور فاطمہ رضی اللہ عنہا کے پاس",
+      "roman": "aur Fatima radiyallahu anha ke paas",
+      "paragraph": 7
+    },
+    {
+      "start": 234.34,
+      "end": 238.2,
+      "urdu": "تشریف لائے۔ انہیں سونے سے پہلے ایک",
+      "roman": "tashreef laaye. Unhein sone se pehle ek",
+      "paragraph": 7
+    },
+    {
+      "start": 238.2,
+      "end": 242.4,
+      "urdu": "بہتر عمل بتایا: سبحان اللہ تینتیس مرتبہ،",
+      "roman": "behtar amal bataya: Subhanallah taintis martaba,",
+      "paragraph": 7
+    },
+    {
+      "start": 242.4,
+      "end": 247.14,
+      "urdu": "الحمد للہ تینتیس مرتبہ، اور اللہ اکبر",
+      "roman": "Alhamdulillah taintis martaba, aur Allahu Akbar",
+      "paragraph": 7
+    },
+    {
+      "start": 247.14,
+      "end": 251.18,
+      "urdu": "چونتیس مرتبہ۔ یہ خادم سے بہتر بتایا",
+      "roman": "chauntis martaba. Yeh khadim se behtar bataya",
+      "paragraph": 7
+    },
+    {
+      "start": 251.18,
+      "end": 254.56,
+      "urdu": "گیا۔ تھکن کے درمیان بھی اللہ کو",
+      "roman": "gaya. Thakan ke darmiyan bhi Allah ko",
+      "paragraph": 7
+    },
+    {
+      "start": 254.56,
+      "end": 256.82,
+      "urdu": "یاد کرنے کا راستہ ملا۔",
+      "roman": "yaad karne ka raasta mila.",
+      "paragraph": 7
+    },
+    {
+      "start": 256.82,
+      "end": 259.26,
+      "urdu": "ہماری رات فون پر ختم ہوتی ہے؛",
+      "roman": "Hamari raat phone par khatam hoti hai;",
+      "paragraph": 7
+    },
+    {
+      "start": 259.26,
+      "end": 261.73,
+      "urdu": "کیا اس میں اللہ کی یاد کے",
+      "roman": "kya us mein Allah ki yaad ke",
+      "paragraph": 7
+    },
+    {
+      "start": 261.73,
+      "end": 263.3,
+      "urdu": "لیے بھی جگہ ہے؟",
+      "roman": "liye bhi jagah hai?",
+      "paragraph": 7
+    },
+    {
+      "start": 263.3,
+      "end": 266.42,
+      "urdu": "سونے سے پہلے، اپنا دل اللہ کی",
+      "roman": "Sone se pehle, apna dil Allah ki",
+      "paragraph": 7
+    },
+    {
+      "start": 266.42,
+      "end": 267.28,
+      "urdu": "طرف موڑ لو۔",
+      "roman": "taraf mor lo.",
+      "paragraph": 7
+    },
+    {
+      "start": 267.28,
+      "end": 270.78,
+      "urdu": "رات کے ذکر سے، اب وضو کے",
+      "roman": "Raat ke zikr se, ab wuzu ke",
+      "paragraph": 8
+    },
+    {
+      "start": 270.78,
+      "end": 273.8,
+      "urdu": "بعد کی ایک عادت تک چلتے ہیں۔",
+      "roman": "baad ki ek aadat tak chalte hain.",
+      "paragraph": 8
+    },
+    {
+      "start": 273.8,
+      "end": 276.54,
+      "urdu": "جنت میں کس کے قدم سنے گئے؟",
+      "roman": "Jannat mein kis ke qadam sune gaye?",
+      "paragraph": 9
+    },
+    {
+      "start": 276.54,
+      "end": 280.12,
+      "urdu": "صحیح بخاری میں ہے: فجر کے وقت",
+      "roman": "Sahih Bukhari mein hai: Fajr ke waqt",
+      "paragraph": 9
+    },
+    {
+      "start": 280.12,
+      "end": 282.64,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم نے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam ne",
+      "paragraph": 9
+    },
+    {
+      "start": 282.64,
+      "end": 285.9,
+      "urdu": "سیدنا بلال رضی اللہ عنہ سے ان",
+      "roman": "Sayyiduna Bilal radiyallahu anhu se un",
+      "paragraph": 9
+    },
+    {
+      "start": 285.9,
+      "end": 287.78,
+      "urdu": "کے ایک خاص عمل کے بارے میں",
+      "roman": "ke ek khaas amal ke baare mein",
+      "paragraph": 9
+    },
+    {
+      "start": 287.78,
+      "end": 291.94,
+      "urdu": "پوچھا۔ فرمایا کہ جنت میں تمہارے قدموں",
+      "roman": "poochha. Farmaya ke Jannat mein tumhare qadmon",
+      "paragraph": 9
+    },
+    {
+      "start": 291.94,
+      "end": 293.68,
+      "urdu": "کی آہٹ سنی۔",
+      "roman": "ki aahat suni.",
+      "paragraph": 9
+    },
+    {
+      "start": 293.68,
+      "end": 295.78,
+      "urdu": "بلال رضی اللہ عنہ نے عرض کیا:",
+      "roman": "Bilal radiyallahu anhu ne arz kiya:",
+      "paragraph": 9
+    },
+    {
+      "start": 295.78,
+      "end": 298.0,
+      "urdu": "میں جب بھی دن یا رات میں",
+      "roman": "Main jab bhi din ya raat mein",
+      "paragraph": 9
+    },
+    {
+      "start": 298.0,
+      "end": 300.44,
+      "urdu": "وضو کرتا ہوں، اس کے بعد جتنی",
+      "roman": "wuzu karta hoon, us ke baad jitni",
+      "paragraph": 9
+    },
+    {
+      "start": 300.44,
+      "end": 303.06,
+      "urdu": "نماز میرے لیے مقدر ہوتی ہے، پڑھتا",
+      "roman": "namaz mere liye muqaddar hoti hai, parhta",
+      "paragraph": 9
+    },
+    {
+      "start": 303.06,
+      "end": 306.56,
+      "urdu": "ہوں۔ نہ کوئی لمبی داستان، نہ اپنے",
+      "roman": "hoon. Na koi lambi daastaan, na apne",
+      "paragraph": 9
+    },
+    {
+      "start": 306.56,
+      "end": 307.44,
+      "urdu": "عمل پر فخر۔",
+      "roman": "amal par fakhr.",
+      "paragraph": 9
+    },
+    {
+      "start": 307.44,
+      "end": 310.34,
+      "urdu": "ایک نماز کی پابندی کا ذکر تھا۔",
+      "roman": "Ek namaz ki pabandi ka zikr tha.",
+      "paragraph": 9
+    },
+    {
+      "start": 310.34,
+      "end": 313.84,
+      "urdu": "ہم کبھی بڑی تبدیلی کا انتظار کرتے",
+      "roman": "Hum kabhi badi tabdeeli ka intezar karte",
+      "paragraph": 9
+    },
+    {
+      "start": 313.84,
+      "end": 317.82,
+      "urdu": "رہتے ہیں، جبکہ آج کا چھوٹا، مخلص",
+      "roman": "rehte hain, jabke aaj ka chhota, mukhlis",
+      "paragraph": 9
+    },
+    {
+      "start": 317.82,
+      "end": 320.34,
+      "urdu": "اور مستقل عمل بھی قیمتی ہے۔",
+      "roman": "aur mustaqil amal bhi qeemti hai.",
+      "paragraph": 9
+    },
+    {
+      "start": 320.34,
+      "end": 323.76,
+      "urdu": "نیکی چھوٹی لگے، پھر بھی اسے چھوڑنا",
+      "roman": "Neki chhoti lage, phir bhi use chhorna",
+      "paragraph": 9
+    },
+    {
+      "start": 323.76,
+      "end": 324.0,
+      "urdu": "مت۔",
+      "roman": "mat.",
+      "paragraph": 9
+    },
+    {
+      "start": 324.0,
+      "end": 328.08,
+      "urdu": "مگر نیکی کے ساتھ، اپنے دل کی",
+      "roman": "Magar neki ke saath, apne dil ki",
+      "paragraph": 10
+    },
+    {
+      "start": 328.08,
+      "end": 331.04,
+      "urdu": "حالت کو سمجھنا بھی ضروری ہے۔",
+      "roman": "haalat ko samajhna bhi zaroori hai.",
+      "paragraph": 10
+    },
+    {
+      "start": 331.04,
+      "end": 335.78,
+      "urdu": "دل بدلا، تو حنظلہ گھبرا گئے۔",
+      "roman": "Dil badla, to Hanzala ghabra gaye.",
+      "paragraph": 11
+    },
+    {
+      "start": 335.78,
+      "end": 338.66,
+      "urdu": "سیدنا حنظلہ رضی اللہ عنہ کو فکر",
+      "roman": "Sayyiduna Hanzala radiyallahu anhu ko fikr",
+      "paragraph": 11
+    },
+    {
+      "start": 338.66,
+      "end": 341.88,
+      "urdu": "تھی: رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "thi: Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 11
+    },
+    {
+      "start": 341.88,
+      "end": 345.1,
+      "urdu": "کی مجلس میں جنت اور جہنم سامنے",
+      "roman": "ki majlis mein Jannat aur Jahannam saamne",
+      "paragraph": 11
+    },
+    {
+      "start": 345.1,
+      "end": 346.82,
+      "urdu": "محسوس ہوتی ہیں؛",
+      "roman": "mehsoos hoti hain;",
+      "paragraph": 11
+    },
+    {
+      "start": 346.82,
+      "end": 349.88,
+      "urdu": "گھر، بچوں اور کام میں وہ کیفیت",
+      "roman": "ghar, bachon aur kaam mein woh kaifiyat",
+      "paragraph": 11
+    },
+    {
+      "start": 349.88,
+      "end": 353.2,
+      "urdu": "نہیں رہتی۔ سیدنا ابو بکر رضی اللہ",
+      "roman": "nahi rehti. Sayyiduna Abu Bakr radiyallahu",
+      "paragraph": 11
+    },
+    {
+      "start": 353.2,
+      "end": 355.6,
+      "urdu": "عنہ نے بھی ایسی کیفیت کا ذکر",
+      "roman": "anhu ne bhi aisi kaifiyat ka zikr",
+      "paragraph": 11
+    },
+    {
+      "start": 355.6,
+      "end": 358.96,
+      "urdu": "کیا۔ دونوں نبی کریم صلی اللہ علیہ",
+      "roman": "kiya. Dono Nabi kareem sallallahu alaihi",
+      "paragraph": 11
+    },
+    {
+      "start": 358.96,
+      "end": 360.36,
+      "urdu": "وسلم کے پاس پہنچے۔",
+      "roman": "wa sallam ke paas pahunche.",
+      "paragraph": 11
+    },
+    {
+      "start": 360.36,
+      "end": 363.96,
+      "urdu": "آپ نے سمجھایا کہ ہر وقت ایک",
+      "roman": "Aap ne samjhaya ke har waqt ek",
+      "paragraph": 11
+    },
+    {
+      "start": 363.96,
+      "end": 365.74,
+      "urdu": "ہی روحانی کیفیت نہیں رہتی؛",
+      "roman": "hi roohani kaifiyat nahi rehti;",
+      "paragraph": 11
+    },
+    {
+      "start": 365.74,
+      "end": 369.18,
+      "urdu": "عبادت کا وقت ہے اور جائز دنیاوی",
+      "roman": "ibadat ka waqt hai aur jaiz dunyawi",
+      "paragraph": 11
+    },
+    {
+      "start": 369.18,
+      "end": 370.0,
+      "urdu": "مشغلوں کا بھی۔",
+      "roman": "mashghalon ka bhi.",
+      "paragraph": 11
+    },
+    {
+      "start": 370.0,
+      "end": 373.26,
+      "urdu": "یہ گناہ کی چھٹی نہیں، دین کا",
+      "roman": "Yeh gunah ki chhutti nahi, deen ka",
+      "paragraph": 11
+    },
+    {
+      "start": 373.26,
+      "end": 376.22,
+      "urdu": "توازن ہے۔ دل کی فکر اچھی ہے،",
+      "roman": "tawazun hai. Dil ki fikr achhi hai,",
+      "paragraph": 11
+    },
+    {
+      "start": 376.22,
+      "end": 379.64,
+      "urdu": "لیکن ہر اتار چڑھاؤ کو اپنی بربادی",
+      "roman": "lekin har utar charhao ko apni barbadi",
+      "paragraph": 11
+    },
+    {
+      "start": 379.64,
+      "end": 383.2,
+      "urdu": "نہ سمجھو۔ کیفیت بدلے، مگر اللہ کی",
+      "roman": "na samjho. Kaifiyat badle, magar Allah ki",
+      "paragraph": 11
+    },
+    {
+      "start": 383.2,
+      "end": 384.62,
+      "urdu": "طرف لوٹنا نہ چھوڑو۔",
+      "roman": "taraf lautna na chhore.",
+      "paragraph": 11
+    },
+    {
+      "start": 384.62,
+      "end": 388.68,
+      "urdu": "اب اس مسافر کا واقعہ، جس کے",
+      "roman": "Ab us musafir ka waqia, jis ke",
+      "paragraph": 12
+    },
+    {
+      "start": 388.68,
+      "end": 390.48,
+      "urdu": "کفن کا کپڑا بھی کم تھا۔",
+      "roman": "kafan ka kapra bhi kam tha.",
+      "paragraph": 12
+    },
+    {
+      "start": 390.48,
+      "end": 395.26,
+      "urdu": "سر ڈھکا، تو پاؤں کھل گئے۔",
+      "roman": "Sar dhaka, to paon khul gaye.",
+      "paragraph": 13
+    },
+    {
+      "start": 395.26,
+      "end": 399.12,
+      "urdu": "سیدنا مصعب بن عمیر رضی اللہ عنہ",
+      "roman": "Sayyiduna Musab bin Umair radiyallahu anhu",
+      "paragraph": 13
+    },
+    {
+      "start": 399.12,
+      "end": 400.94,
+      "urdu": "احد میں شہید ہوئے۔",
+      "roman": "Uhud mein shaheed hue.",
+      "paragraph": 13
+    },
+    {
+      "start": 400.94,
+      "end": 405.1,
+      "urdu": "سیدنا خباب رضی اللہ عنہ بتاتے ہیں",
+      "roman": "Sayyiduna Khabbab radiyallahu anhu batate hain",
+      "paragraph": 13
+    },
+    {
+      "start": 405.1,
+      "end": 407.74,
+      "urdu": "کہ کفن کے لیے بس ایک چادر",
+      "roman": "ke kafan ke liye bas ek chadar",
+      "paragraph": 13
+    },
+    {
+      "start": 407.74,
+      "end": 411.52,
+      "urdu": "ملی۔ سر ڈھکتے تو پاؤں کھل جاتے؛",
+      "roman": "mili. Sar dhakte to paon khul jaate;",
+      "paragraph": 13
+    },
+    {
+      "start": 411.52,
+      "end": 415.4,
+      "urdu": "پاؤں ڈھکتے تو سر کھل جاتا۔",
+      "roman": "paon dhakte to sar khul jaata.",
+      "paragraph": 13
+    },
+    {
+      "start": 415.4,
+      "end": 418.68,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم نے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam ne",
+      "paragraph": 13
+    },
+    {
+      "start": 418.68,
+      "end": 421.66,
+      "urdu": "سر ڈھکنے اور پاؤں پر اذخر گھاس",
+      "roman": "sar dhakne aur paon par izkhir ghaas",
+      "paragraph": 13
+    },
+    {
+      "start": 421.66,
+      "end": 422.72,
+      "urdu": "رکھنے کا حکم دیا۔",
+      "roman": "rakhne ka hukm diya.",
+      "paragraph": 13
+    },
+    {
+      "start": 422.72,
+      "end": 426.08,
+      "urdu": "اللہ کے دین کے لیے ہجرت کرنے",
+      "roman": "Allah ke deen ke liye hijrat karne",
+      "paragraph": 13
+    },
+    {
+      "start": 426.08,
+      "end": 427.5,
+      "urdu": "والوں کا یہ حال تھا۔",
+      "roman": "walon ka yeh haal tha.",
+      "paragraph": 13
+    },
+    {
+      "start": 427.5,
+      "end": 431.0,
+      "urdu": "دنیا کی کمی ان کے مقام کی",
+      "roman": "Dunya ki kami un ke maqam ki",
+      "paragraph": 13
+    },
+    {
+      "start": 431.0,
+      "end": 431.98,
+      "urdu": "کمی نہیں تھی۔",
+      "roman": "kami nahi thi.",
+      "paragraph": 13
+    },
+    {
+      "start": 431.98,
+      "end": 435.42,
+      "urdu": "ہم کپڑوں اور چیزوں کی کمی پر",
+      "roman": "Hum kapron aur cheezon ki kami par",
+      "paragraph": 13
+    },
+    {
+      "start": 435.42,
+      "end": 436.86,
+      "urdu": "اداس ہوتے ہیں؛",
+      "roman": "udaas hote hain;",
+      "paragraph": 13
+    },
+    {
+      "start": 436.86,
+      "end": 439.66,
+      "urdu": "کبھی اپنی آخرت کے خالی سامان پر",
+      "roman": "kabhi apni akhirat ke khaali saman par",
+      "paragraph": 13
+    },
+    {
+      "start": 439.66,
+      "end": 440.44,
+      "urdu": "بھی نظر ڈالیں۔",
+      "roman": "bhi nazar daalein.",
+      "paragraph": 13
+    },
+    {
+      "start": 440.44,
+      "end": 442.6,
+      "urdu": "کفن کی قیمت نہیں؛",
+      "roman": "Kafan ki qeemat nahi;",
+      "paragraph": 13
+    },
+    {
+      "start": 442.6,
+      "end": 445.54,
+      "urdu": "اللہ کے ہاں قبولیت مانگو۔",
+      "roman": "Allah ke haan qabooliyat maango.",
+      "paragraph": 13
+    },
+    {
+      "start": 445.54,
+      "end": 449.34,
+      "urdu": "اسی کفن کی یاد نے، ایک اور",
+      "roman": "Isi kafan ki yaad ne, ek aur",
+      "paragraph": 14
+    },
+    {
+      "start": 449.34,
+      "end": 452.82,
+      "urdu": "صحابی کا کھانا روک دیا۔",
+      "roman": "Sahabi ka khana rok diya.",
+      "paragraph": 14
+    },
+    {
+      "start": 452.82,
+      "end": 454.28,
+      "urdu": "کھانا آ گیا۔",
+      "roman": "Khana aa gaya.",
+      "paragraph": 15
+    },
+    {
+      "start": 454.28,
+      "end": 457.72,
+      "urdu": "مگر آنسو بہہ نکلے۔",
+      "roman": "Magar aansu beh nikle.",
+      "paragraph": 15
+    },
+    {
+      "start": 457.72,
+      "end": 461.1,
+      "urdu": "سیدنا عبد الرحمن بن عوف رضی اللہ",
+      "roman": "Sayyiduna Abdur Rahman bin Auf radiyallahu",
+      "paragraph": 15
+    },
+    {
+      "start": 461.1,
+      "end": 462.62,
+      "urdu": "عنہ روزے سے تھے۔",
+      "roman": "anhu roze se the.",
+      "paragraph": 15
+    },
+    {
+      "start": 462.62,
+      "end": 467.56,
+      "urdu": "کھانا لایا گیا، مگر انہیں سیدنا مصعب",
+      "roman": "Khana laaya gaya, magar unhein Sayyiduna Musab",
+      "paragraph": 15
+    },
+    {
+      "start": 467.56,
+      "end": 470.12,
+      "urdu": "بن عمیر رضی اللہ عنہ یاد آ",
+      "roman": "bin Umair radiyallahu anhu yaad aa",
+      "paragraph": 15
+    },
+    {
+      "start": 470.12,
+      "end": 472.5,
+      "urdu": "گئے، جن کے کفن کا کپڑا پورا",
+      "roman": "gaye, jin ke kafan ka kapra poora",
+      "paragraph": 15
+    },
+    {
+      "start": 472.5,
+      "end": 474.28,
+      "urdu": "نہیں پڑتا تھا۔",
+      "roman": "nahi parta tha.",
+      "paragraph": 15
+    },
+    {
+      "start": 474.28,
+      "end": 476.78,
+      "urdu": "سیدنا حمزہ رضی اللہ عنہ کو بھی",
+      "roman": "Sayyiduna Hamza radiyallahu anhu ko bhi",
+      "paragraph": 15
+    },
+    {
+      "start": 476.78,
+      "end": 480.16,
+      "urdu": "یاد کیا، اور اپنی انکساری میں انہیں",
+      "roman": "yaad kiya, aur apni inkisari mein unhein",
+      "paragraph": 15
+    },
+    {
+      "start": 480.16,
+      "end": 481.56,
+      "urdu": "اپنے سے بہتر کہا۔",
+      "roman": "apne se behtar kaha.",
+      "paragraph": 15
+    },
+    {
+      "start": 481.56,
+      "end": 485.22,
+      "urdu": "پھر فرمایا کہ اب ہمیں دنیا کی",
+      "roman": "Phir farmaya ke ab humein dunya ki",
+      "paragraph": 15
+    },
+    {
+      "start": 485.22,
+      "end": 486.46,
+      "urdu": "فراخی مل گئی ہے؛",
+      "roman": "farakhi mil gayi hai;",
+      "paragraph": 15
+    },
+    {
+      "start": 486.46,
+      "end": 489.74,
+      "urdu": "مجھے ڈر ہے کہ کہیں ہماری نیکیوں",
+      "roman": "mujhe darr hai ke kahin hamari nekion",
+      "paragraph": 15
+    },
+    {
+      "start": 489.74,
+      "end": 491.7,
+      "urdu": "کا بدلہ دنیا ہی میں نہ مل",
+      "roman": "ka badla dunya hi mein na mil",
+      "paragraph": 15
+    },
+    {
+      "start": 491.7,
+      "end": 495.18,
+      "urdu": "گیا ہو۔ وہ رونے لگے اور کھانا",
+      "roman": "gaya ho. Woh rone lage aur khana",
+      "paragraph": 15
+    },
+    {
+      "start": 495.18,
+      "end": 499.02,
+      "urdu": "چھوڑ دیا۔ یہ دولت کو حرام کہنا",
+      "roman": "chhor diya. Yeh daulat ko haram kehna",
+      "paragraph": 15
+    },
+    {
+      "start": 499.02,
+      "end": 502.34,
+      "urdu": "نہیں؛ یہ اللہ کے انعام پر شکر",
+      "roman": "nahi; yeh Allah ke inaam par shukr",
+      "paragraph": 15
+    },
+    {
+      "start": 502.34,
+      "end": 506.2,
+      "urdu": "اور اپنے انجام کی فکر تھی۔",
+      "roman": "aur apne anjaam ki fikr thi.",
+      "paragraph": 15
+    },
+    {
+      "start": 506.2,
+      "end": 509.42,
+      "urdu": "دسترخوان بھرا ہو، تو آخرت کو بھولنا",
+      "roman": "Dastarkhwan bhara ho, to akhirat ko bhoolna",
+      "paragraph": 15
+    },
+    {
+      "start": 509.42,
+      "end": 509.68,
+      "urdu": "مت۔",
+      "roman": "mat.",
+      "paragraph": 15
+    },
+    {
+      "start": 509.68,
+      "end": 514.54,
+      "urdu": "دولت کی فکر کا جواب، کبھی اپنی",
+      "roman": "Daulat ki fikr ka jawab, kabhi apni",
+      "paragraph": 16
+    },
+    {
+      "start": 514.54,
+      "end": 516.94,
+      "urdu": "پسندیدہ چیز دینے میں ملتا ہے۔",
+      "roman": "pasandeeda cheez dene mein milta hai.",
+      "paragraph": 16
+    },
+    {
+      "start": 516.94,
+      "end": 522.6,
+      "urdu": "پیارا باغ، اللہ کے لیے دے دیا!",
+      "roman": "Pyara baagh, Allah ke liye de diya!",
+      "paragraph": 17
+    },
+    {
+      "start": 522.6,
+      "end": 525.88,
+      "urdu": "سیدنا ابو طلحہ رضی اللہ عنہ کو",
+      "roman": "Sayyiduna Abu Talha radiyallahu anhu ko",
+      "paragraph": 17
+    },
+    {
+      "start": 525.88,
+      "end": 529.1,
+      "urdu": "اپنا بیرحاء باغ بہت عزیز تھا۔",
+      "roman": "apna Bairuha baagh bahut azeez tha.",
+      "paragraph": 17
+    },
+    {
+      "start": 529.1,
+      "end": 532.24,
+      "urdu": "جب وہ آیت نازل ہوئی کہ تم",
+      "roman": "Jab woh ayat nazil hui ke tum",
+      "paragraph": 17
+    },
+    {
+      "start": 532.24,
+      "end": 535.08,
+      "urdu": "نیکی کو نہیں پہنچ سکتے جب تک",
+      "roman": "neki ko nahi pahunch sakte jab tak",
+      "paragraph": 17
+    },
+    {
+      "start": 535.08,
+      "end": 537.86,
+      "urdu": "اپنی پسندیدہ چیز اللہ کی راہ میں",
+      "roman": "apni pasandeeda cheez Allah ki raah mein",
+      "paragraph": 17
+    },
+    {
+      "start": 537.86,
+      "end": 540.2,
+      "urdu": "نہ دو، انہوں نے اپنے دل کا",
+      "roman": "na do, unhon ne apne dil ka",
+      "paragraph": 17
+    },
+    {
+      "start": 540.2,
+      "end": 541.26,
+      "urdu": "فیصلہ کر لیا۔",
+      "roman": "faisla kar liya.",
+      "paragraph": 17
+    },
+    {
+      "start": 541.26,
+      "end": 544.66,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم سے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam se",
+      "paragraph": 17
+    },
+    {
+      "start": 544.66,
+      "end": 547.52,
+      "urdu": "عرض کیا کہ یہ باغ اللہ کے",
+      "roman": "arz kiya ke yeh baagh Allah ke",
+      "paragraph": 17
+    },
+    {
+      "start": 547.52,
+      "end": 548.44,
+      "urdu": "لیے صدقہ ہے؛",
+      "roman": "liye sadaqa hai;",
+      "paragraph": 17
+    },
+    {
+      "start": 548.44,
+      "end": 551.1,
+      "urdu": "میں اس کے اجر کی امید رکھتا",
+      "roman": "main us ke ajr ki umeed rakhta",
+      "paragraph": 17
+    },
+    {
+      "start": 551.1,
+      "end": 554.2,
+      "urdu": "ہوں۔ نبی کریم صلی اللہ علیہ وسلم",
+      "roman": "hoon. Nabi kareem sallallahu alaihi wa sallam",
+      "paragraph": 17
+    },
+    {
+      "start": 554.2,
+      "end": 556.92,
+      "urdu": "نے اس مال کی تعریف کی اور",
+      "roman": "ne is maal ki tareef ki aur",
+      "paragraph": 17
+    },
+    {
+      "start": 556.92,
+      "end": 559.48,
+      "urdu": "قرابت داروں میں دینے کی رہنمائی فرمائی۔",
+      "roman": "qarabatdaron mein dene ki rehnumai farmai.",
+      "paragraph": 17
+    },
+    {
+      "start": 559.48,
+      "end": 562.76,
+      "urdu": "ابو طلحہ رضی اللہ عنہ نے ایسا",
+      "roman": "Abu Talha radiyallahu anhu ne aisa",
+      "paragraph": 17
+    },
+    {
+      "start": 562.76,
+      "end": 565.24,
+      "urdu": "ہی کیا۔ ان کے لیے پسند سے",
+      "roman": "hi kiya. Un ke liye pasand se",
+      "paragraph": 17
+    },
+    {
+      "start": 565.24,
+      "end": 567.3,
+      "urdu": "بڑھ کر اللہ کی رضا تھی۔",
+      "roman": "barh kar Allah ki raza thi.",
+      "paragraph": 17
+    },
+    {
+      "start": 567.3,
+      "end": 570.54,
+      "urdu": "جو چیز دل پکڑ لے، اسے اللہ",
+      "roman": "Jo cheez dil pakar le, use Allah",
+      "paragraph": 17
+    },
+    {
+      "start": 570.54,
+      "end": 571.74,
+      "urdu": "کے لیے چھوڑنا سیکھو۔",
+      "roman": "ke liye chhorna seekho.",
+      "paragraph": 17
+    },
+    {
+      "start": 571.74,
+      "end": 576.46,
+      "urdu": "باغ دینے کے بعد، اب عبادت میں",
+      "roman": "Baagh dene ke baad, ab ibadat mein",
+      "paragraph": 18
+    },
+    {
+      "start": 576.46,
+      "end": 579.84,
+      "urdu": "حقوق کا توازن سنیے۔",
+      "roman": "huqooq ka tawazun suniye.",
+      "paragraph": 18
+    },
+    {
+      "start": 579.84,
+      "end": 583.98,
+      "urdu": "عبادت کے لیے اٹھے، سونے کو کہا!",
+      "roman": "Ibadat ke liye uthe, sone ko kaha!",
+      "paragraph": 19
+    },
+    {
+      "start": 583.98,
+      "end": 587.82,
+      "urdu": "سیدنا سلمان رضی اللہ عنہ، سیدنا ابو",
+      "roman": "Sayyiduna Salman radiyallahu anhu, Sayyiduna Abu",
+      "paragraph": 19
+    },
+    {
+      "start": 587.82,
+      "end": 590.26,
+      "urdu": "درداء رضی اللہ عنہ کے مہمان بنے۔",
+      "roman": "Darda radiyallahu anhu ke mehman bane.",
+      "paragraph": 19
+    },
+    {
+      "start": 590.26,
+      "end": 593.78,
+      "urdu": "ابو درداء رضی اللہ عنہ نفل روزے",
+      "roman": "Abu Darda radiyallahu anhu nafl roze",
+      "paragraph": 19
+    },
+    {
+      "start": 593.78,
+      "end": 596.48,
+      "urdu": "سے تھے؛ سلمان رضی اللہ عنہ کے",
+      "roman": "se the; Salman radiyallahu anhu ke",
+      "paragraph": 19
+    },
+    {
+      "start": 596.48,
+      "end": 598.96,
+      "urdu": "اصرار پر انہوں نے ساتھ کھانا کھایا۔",
+      "roman": "israar par unhon ne saath khana khaya.",
+      "paragraph": 19
+    },
+    {
+      "start": 598.96,
+      "end": 601.92,
+      "urdu": "رات کو ابو درداء رضی اللہ عنہ",
+      "roman": "Raat ko Abu Darda radiyallahu anhu",
+      "paragraph": 19
+    },
+    {
+      "start": 601.92,
+      "end": 604.68,
+      "urdu": "اٹھتے، تو سلمان رضی اللہ عنہ انہیں",
+      "roman": "uthte, to Salman radiyallahu anhu unhein",
+      "paragraph": 19
+    },
+    {
+      "start": 604.68,
+      "end": 605.58,
+      "urdu": "سونے کو کہتے۔",
+      "roman": "sone ko kehte.",
+      "paragraph": 19
+    },
+    {
+      "start": 605.58,
+      "end": 608.82,
+      "urdu": "آخری پہر دونوں نے اٹھ کر نماز",
+      "roman": "Aakhri pehar dono ne uth kar namaz",
+      "paragraph": 19
+    },
+    {
+      "start": 608.82,
+      "end": 611.86,
+      "urdu": "پڑھی۔ پھر سلمان رضی اللہ عنہ نے",
+      "roman": "parhi. Phir Salman radiyallahu anhu ne",
+      "paragraph": 19
+    },
+    {
+      "start": 611.86,
+      "end": 614.9,
+      "urdu": "سمجھایا: تمہارے رب کا تم پر حق",
+      "roman": "samjhaya: Tumhare Rabb ka tum par haq",
+      "paragraph": 19
+    },
+    {
+      "start": 614.9,
+      "end": 617.98,
+      "urdu": "ہے، تمہاری جان کا حق ہے، اور",
+      "roman": "hai, tumhari jaan ka haq hai, aur",
+      "paragraph": 19
+    },
+    {
+      "start": 617.98,
+      "end": 619.32,
+      "urdu": "گھر والوں کا حق ہے؛",
+      "roman": "ghar walon ka haq hai;",
+      "paragraph": 19
+    },
+    {
+      "start": 619.32,
+      "end": 621.96,
+      "urdu": "ہر حق والے کو اس کا حق",
+      "roman": "har haq wale ko us ka haq",
+      "paragraph": 19
+    },
+    {
+      "start": 621.96,
+      "end": 625.44,
+      "urdu": "دو۔ رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "do. Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 19
+    },
+    {
+      "start": 625.44,
+      "end": 628.08,
+      "urdu": "نے سلمان رضی اللہ عنہ کی بات",
+      "roman": "ne Salman radiyallahu anhu ki baat",
+      "paragraph": 19
+    },
+    {
+      "start": 628.08,
+      "end": 631.5,
+      "urdu": "درست فرمائی۔ آخرت کی تیاری میں گھر",
+      "roman": "durust farmai. Akhirat ki tayyari mein ghar",
+      "paragraph": 19
+    },
+    {
+      "start": 631.5,
+      "end": 633.86,
+      "urdu": "والوں کے حقوق بھولنا بھی درست نہیں۔",
+      "roman": "walon ke huqooq bhulana bhi durust nahi.",
+      "paragraph": 19
+    },
+    {
+      "start": 633.86,
+      "end": 637.5,
+      "urdu": "نفل بڑھاؤ، مگر کسی کا فرض حق",
+      "roman": "Nafl barhao, magar kisi ka farz haq",
+      "paragraph": 19
+    },
+    {
+      "start": 637.5,
+      "end": 638.42,
+      "urdu": "مت مارو۔",
+      "roman": "mat maaro.",
+      "paragraph": 19
+    },
+    {
+      "start": 638.42,
+      "end": 642.66,
+      "urdu": "حقوق کی فکر کے ساتھ، اب سچی",
+      "roman": "Huqooq ki fikr ke saath, ab sachchi",
+      "paragraph": 20
+    },
+    {
+      "start": 642.66,
+      "end": 645.42,
+      "urdu": "توبہ کا امتحان آتا ہے۔",
+      "roman": "tauba ka imtihan aata hai.",
+      "paragraph": 20
+    },
+    {
+      "start": 645.42,
+      "end": 650.5,
+      "urdu": "پچاس راتیں۔ پھر توبہ کی خوشخبری!",
+      "roman": "Pachaas raatein. Phir tauba ki khushkhabri!",
+      "paragraph": 21
+    },
+    {
+      "start": 650.5,
+      "end": 654.02,
+      "urdu": "سیدنا کعب بن مالک رضی اللہ عنہ",
+      "roman": "Sayyiduna Kaab bin Malik radiyallahu anhu",
+      "paragraph": 21
+    },
+    {
+      "start": 654.02,
+      "end": 656.96,
+      "urdu": "تبوک کے سفر میں پیچھے رہ گئے۔",
+      "roman": "Tabuk ke safar mein peeche reh gaye.",
+      "paragraph": 21
+    },
+    {
+      "start": 656.96,
+      "end": 660.64,
+      "urdu": "جب رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "Jab Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 21
+    },
+    {
+      "start": 660.64,
+      "end": 663.6,
+      "urdu": "واپس آئے، تو انہوں نے جھوٹا بہانہ",
+      "roman": "wapas aaye, to unhon ne jhoota bahana",
+      "paragraph": 21
+    },
+    {
+      "start": 663.6,
+      "end": 666.84,
+      "urdu": "بنانے کے بجائے اپنی کوتاہی سچ سچ",
+      "roman": "banane ke bajaye apni kotahi sach sach",
+      "paragraph": 21
+    },
+    {
+      "start": 666.84,
+      "end": 669.82,
+      "urdu": "مان لی۔ پھر سخت امتحان آیا۔",
+      "roman": "maan li. Phir sakht imtihan aaya.",
+      "paragraph": 21
+    },
+    {
+      "start": 669.82,
+      "end": 673.2,
+      "urdu": "نبی کریم صلی اللہ علیہ وسلم کے",
+      "roman": "Nabi kareem sallallahu alaihi wa sallam ke",
+      "paragraph": 21
+    },
+    {
+      "start": 673.2,
+      "end": 675.64,
+      "urdu": "حکم سے لوگوں نے ان سے بات",
+      "roman": "hukm se logon ne un se baat",
+      "paragraph": 21
+    },
+    {
+      "start": 675.64,
+      "end": 677.68,
+      "urdu": "کرنا چھوڑ دیا۔",
+      "roman": "karna chhor diya.",
+      "paragraph": 21
+    },
+    {
+      "start": 677.68,
+      "end": 680.12,
+      "urdu": "پچاس راتیں اس حال میں گزریں۔",
+      "roman": "Pachaas raatein is haal mein guzrin.",
+      "paragraph": 21
+    },
+    {
+      "start": 680.12,
+      "end": 684.02,
+      "urdu": "آخر اللہ کی طرف سے توبہ قبول",
+      "roman": "Aakhir Allah ki taraf se tauba qabool",
+      "paragraph": 21
+    },
+    {
+      "start": 684.02,
+      "end": 685.42,
+      "urdu": "ہونے کی خوشخبری آئی۔",
+      "roman": "hone ki khushkhabri aayi.",
+      "paragraph": 21
+    },
+    {
+      "start": 685.42,
+      "end": 688.48,
+      "urdu": "کعب رضی اللہ عنہ کی خوشی کا",
+      "roman": "Kaab radiyallahu anhu ki khushi ka",
+      "paragraph": 21
+    },
+    {
+      "start": 688.48,
+      "end": 691.48,
+      "urdu": "اندازہ کرو! یہ واقعہ ہمیں سکھاتا ہے:",
+      "roman": "andaza karo! Yeh waqia humein sikhata hai:",
+      "paragraph": 21
+    },
+    {
+      "start": 691.48,
+      "end": 694.78,
+      "urdu": "غلطی کے بعد جھوٹ کا سہارا نہیں،",
+      "roman": "Ghalti ke baad jhoot ka sahara nahi,",
+      "paragraph": 21
+    },
+    {
+      "start": 694.78,
+      "end": 698.16,
+      "urdu": "اللہ کی طرف سچی واپسی چاہیے۔",
+      "roman": "Allah ki taraf sachchi wapsi chahiye.",
+      "paragraph": 21
+    },
+    {
+      "start": 698.16,
+      "end": 700.86,
+      "urdu": "توبہ کی بنیاد بہانہ نہیں؛",
+      "roman": "Tauba ki bunyaad bahana nahi;",
+      "paragraph": 21
+    },
+    {
+      "start": 700.86,
+      "end": 702.94,
+      "urdu": "سچا اقرار ہے۔",
+      "roman": "sachcha iqrar hai.",
+      "paragraph": 21
+    },
+    {
+      "start": 702.94,
+      "end": 707.16,
+      "urdu": "اب ایک ماں کی خاموش قربانی، اور",
+      "roman": "Ab ek maa ki khamosh qurbani, aur",
+      "paragraph": 22
+    },
+    {
+      "start": 707.16,
+      "end": 709.74,
+      "urdu": "جہنم سے بچاؤ کا سبق۔",
+      "roman": "Jahannam se bachao ka sabaq.",
+      "paragraph": 22
+    },
+    {
+      "start": 709.74,
+      "end": 714.16,
+      "urdu": "ایک کھجور۔ دو بیٹیاں۔",
+      "roman": "Ek khajoor. Do betiyan.",
+      "paragraph": 23
+    },
+    {
+      "start": 714.16,
+      "end": 717.32,
+      "urdu": "ماں بھوکی رہی۔",
+      "roman": "Maa bhooki rahi.",
+      "paragraph": 23
+    },
+    {
+      "start": 717.32,
+      "end": 720.68,
+      "urdu": "سیدہ عائشہ رضی اللہ عنہا کے پاس",
+      "roman": "Sayyidah Aisha radiyallahu anha ke paas",
+      "paragraph": 23
+    },
+    {
+      "start": 720.68,
+      "end": 723.86,
+      "urdu": "ایک عورت اپنی دو بیٹیوں کے ساتھ",
+      "roman": "ek aurat apni do betiyon ke saath",
+      "paragraph": 23
+    },
+    {
+      "start": 723.86,
+      "end": 725.18,
+      "urdu": "مدد مانگنے آئی۔",
+      "roman": "madad maangne aayi.",
+      "paragraph": 23
+    },
+    {
+      "start": 725.18,
+      "end": 729.22,
+      "urdu": "گھر میں ایک کھجور کے سوا کچھ",
+      "roman": "Ghar mein ek khajoor ke siwa kuch",
+      "paragraph": 23
+    },
+    {
+      "start": 729.22,
+      "end": 732.52,
+      "urdu": "نہ تھا۔ عائشہ رضی اللہ عنہا نے",
+      "roman": "na tha. Aisha radiyallahu anha ne",
+      "paragraph": 23
+    },
+    {
+      "start": 732.52,
+      "end": 733.58,
+      "urdu": "وہ دے دی۔",
+      "roman": "woh de di.",
+      "paragraph": 23
+    },
+    {
+      "start": 733.58,
+      "end": 737.48,
+      "urdu": "ماں نے کھجور دونوں بیٹیوں میں بانٹ",
+      "roman": "Maa ne khajoor dono betiyon mein baant",
+      "paragraph": 23
+    },
+    {
+      "start": 737.48,
+      "end": 740.52,
+      "urdu": "دی اور خود کچھ نہیں کھایا۔",
+      "roman": "di aur khud kuch nahi khaya.",
+      "paragraph": 23
+    },
+    {
+      "start": 740.52,
+      "end": 744.66,
+      "urdu": "جب رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "Jab Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 23
+    },
+    {
+      "start": 744.66,
+      "end": 748.46,
+      "urdu": "تشریف لائے، عائشہ رضی اللہ عنہا نے",
+      "roman": "tashreef laaye, Aisha radiyallahu anha ne",
+      "paragraph": 23
+    },
+    {
+      "start": 748.46,
+      "end": 749.96,
+      "urdu": "یہ واقعہ سنایا۔",
+      "roman": "yeh waqia sunaya.",
+      "paragraph": 23
+    },
+    {
+      "start": 749.96,
+      "end": 753.68,
+      "urdu": "آپ نے بتایا کہ جو بیٹیوں کے",
+      "roman": "Aap ne bataya ke jo betiyon ke",
+      "paragraph": 23
+    },
+    {
+      "start": 753.68,
+      "end": 756.6,
+      "urdu": "ذریعے آزمایا جائے اور ان کے ساتھ",
+      "roman": "zariye aazmaya jaye aur un ke saath",
+      "paragraph": 23
+    },
+    {
+      "start": 756.6,
+      "end": 759.56,
+      "urdu": "اچھا سلوک کرے، وہ اس کے لیے",
+      "roman": "achha sulook kare, woh us ke liye",
+      "paragraph": 23
+    },
+    {
+      "start": 759.56,
+      "end": 762.72,
+      "urdu": "جہنم سے آڑ بنیں گی۔",
+      "roman": "Jahannam se aar banengi.",
+      "paragraph": 23
+    },
+    {
+      "start": 762.72,
+      "end": 766.5,
+      "urdu": "چھوٹا سا کھانا، مگر کتنا بڑا سبق!",
+      "roman": "Chhota sa khana, magar kitna bara sabaq!",
+      "paragraph": 23
+    },
+    {
+      "start": 766.5,
+      "end": 770.42,
+      "urdu": "گھر کے کمزور افراد کے ساتھ ہمارا",
+      "roman": "Ghar ke kamzor afraad ke saath hamara",
+      "paragraph": 23
+    },
+    {
+      "start": 770.42,
+      "end": 772.22,
+      "urdu": "سلوک بھی قیمتی عمل ہے۔",
+      "roman": "sulook bhi qeemti amal hai.",
+      "paragraph": 23
+    },
+    {
+      "start": 772.22,
+      "end": 776.36,
+      "urdu": "بیٹیوں پر مہربانی کو، اپنی آخرت کی",
+      "roman": "Betiyon par meharbani ko, apni akhirat ki",
+      "paragraph": 23
+    },
+    {
+      "start": 776.36,
+      "end": 777.28,
+      "urdu": "تیاری بناؤ۔",
+      "roman": "tayyari banao.",
+      "paragraph": 23
+    },
+    {
+      "start": 777.28,
+      "end": 781.86,
+      "urdu": "ایک کھجور کی سخاوت سے، اب محنت",
+      "roman": "Ek khajoor ki sakhawat se, ab mehnat",
+      "paragraph": 24
+    },
+    {
+      "start": 781.86,
+      "end": 785.76,
+      "urdu": "کی کمائی کے صدقے تک۔",
+      "roman": "ki kamai ke sadaqe tak.",
+      "paragraph": 24
+    },
+    {
+      "start": 785.76,
+      "end": 788.86,
+      "urdu": "لمبے ہاتھ؛ بات ناپ کی نہیں تھی۔",
+      "roman": "Lambe haath; baat naap ki nahi thi.",
+      "paragraph": 25
+    },
+    {
+      "start": 788.86,
+      "end": 792.12,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم نے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam ne",
+      "paragraph": 25
+    },
+    {
+      "start": 792.12,
+      "end": 794.72,
+      "urdu": "اپنی ازواج کو بتایا کہ ان میں",
+      "roman": "apni azwaj ko bataya ke un mein",
+      "paragraph": 25
+    },
+    {
+      "start": 794.72,
+      "end": 797.14,
+      "urdu": "سب سے لمبے ہاتھوں والی سب سے",
+      "roman": "sab se lambe haathon wali sab se",
+      "paragraph": 25
+    },
+    {
+      "start": 797.14,
+      "end": 798.72,
+      "urdu": "پہلے آپ سے جا ملے گی۔",
+      "roman": "pehle aap se ja milegi.",
+      "paragraph": 25
+    },
+    {
+      "start": 798.72,
+      "end": 802.22,
+      "urdu": "سیدہ عائشہ رضی اللہ عنہا بتاتی ہیں",
+      "roman": "Sayyidah Aisha radiyallahu anha batati hain",
+      "paragraph": 25
+    },
+    {
+      "start": 802.22,
+      "end": 804.2,
+      "urdu": "کہ وہ اپنے ہاتھ ناپتی تھیں۔",
+      "roman": "ke woh apne haath naapti thin.",
+      "paragraph": 25
+    },
+    {
+      "start": 804.2,
+      "end": 807.9,
+      "urdu": "پھر معلوم ہوا کہ مراد سیدہ زینب",
+      "roman": "Phir maloom hua ke murad Sayyidah Zainab",
+      "paragraph": 25
+    },
+    {
+      "start": 807.9,
+      "end": 810.6,
+      "urdu": "رضی اللہ عنہا تھیں: وہ اپنے ہاتھ",
+      "roman": "radiyallahu anha thin: Woh apne haath",
+      "paragraph": 25
+    },
+    {
+      "start": 810.6,
+      "end": 813.1,
+      "urdu": "سے کام کرتی تھیں اور اس کمائی",
+      "roman": "se kaam karti thin aur us kamai",
+      "paragraph": 25
+    },
+    {
+      "start": 813.1,
+      "end": 814.26,
+      "urdu": "سے صدقہ دیتی تھیں۔",
+      "roman": "se sadaqa deti thin.",
+      "paragraph": 25
+    },
+    {
+      "start": 814.26,
+      "end": 818.3,
+      "urdu": "یہاں اصل بڑائی جسم کی نہیں، سخاوت",
+      "roman": "Yahan asal barai jism ki nahi, sakhawat",
+      "paragraph": 25
+    },
+    {
+      "start": 818.3,
+      "end": 820.88,
+      "urdu": "کی تھی۔ اپنی محنت کی کمائی سے",
+      "roman": "ki thi. Apni mehnat ki kamai se",
+      "paragraph": 25
+    },
+    {
+      "start": 820.88,
+      "end": 824.12,
+      "urdu": "کسی کی ضرورت پوری کرنا کتنا قیمتی",
+      "roman": "kisi ki zaroorat poori karna kitna qeemti",
+      "paragraph": 25
+    },
+    {
+      "start": 824.12,
+      "end": 827.14,
+      "urdu": "ہے! ہم آج اپنی کمائی کو صرف",
+      "roman": "hai! Hum aaj apni kamai ko sirf",
+      "paragraph": 25
+    },
+    {
+      "start": 827.14,
+      "end": 829.58,
+      "urdu": "اپنی خواہشوں تک رکھتے ہیں، یا کسی",
+      "roman": "apni khwahishon tak rakhte hain, ya kisi",
+      "paragraph": 25
+    },
+    {
+      "start": 829.58,
+      "end": 831.32,
+      "urdu": "اور کا درد بھی ہلکا کرتے ہیں؟",
+      "roman": "aur ka dard bhi halka karte hain?",
+      "paragraph": 25
+    },
+    {
+      "start": 831.32,
+      "end": 834.58,
+      "urdu": "ہاتھ کی اصل بڑائی، کسی کے کام",
+      "roman": "Haath ki asal barai, kisi ke kaam",
+      "paragraph": 25
+    },
+    {
+      "start": 834.58,
+      "end": 835.12,
+      "urdu": "آنے میں ہے۔",
+      "roman": "aane mein hai.",
+      "paragraph": 25
+    },
+    {
+      "start": 835.12,
+      "end": 839.6,
+      "urdu": "سخاوت کا یہی سبق، اسماء رضی اللہ",
+      "roman": "Sakhawat ka yahi sabaq, Asma radiyallahu",
+      "paragraph": 26
+    },
+    {
+      "start": 839.6,
+      "end": 843.54,
+      "urdu": "عنہا کو ایک مختصر نصیحت میں ملا۔",
+      "roman": "anha ko ek mukhtasar naseehat mein mila.",
+      "paragraph": 26
+    },
+    {
+      "start": 843.54,
+      "end": 844.86,
+      "urdu": "تھیلی بند ہے؛",
+      "roman": "Thaili band hai;",
+      "paragraph": 27
+    },
+    {
+      "start": 844.86,
+      "end": 847.62,
+      "urdu": "دل بھی بند ہے؟",
+      "roman": "dil bhi band hai?",
+      "paragraph": 27
+    },
+    {
+      "start": 847.62,
+      "end": 850.5,
+      "urdu": "سیدہ اسماء بنت ابو بکر رضی اللہ",
+      "roman": "Sayyidah Asma bint Abu Bakr radiyallahu",
+      "paragraph": 27
+    },
+    {
+      "start": 850.5,
+      "end": 854.08,
+      "urdu": "عنہا، رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "anha, Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 27
+    },
+    {
+      "start": 854.08,
+      "end": 854.94,
+      "urdu": "کے پاس گئیں۔",
+      "roman": "ke paas gayin.",
+      "paragraph": 27
+    },
+    {
+      "start": 854.94,
+      "end": 858.02,
+      "urdu": "آپ نے انہیں مال روک کر رکھنے",
+      "roman": "Aap ne unhein maal rok kar rakhne",
+      "paragraph": 27
+    },
+    {
+      "start": 858.02,
+      "end": 861.72,
+      "urdu": "سے بچنے کی نصیحت فرمائی: اپنی تھیلی",
+      "roman": "se bachne ki naseehat farmai: Apni thaili",
+      "paragraph": 27
+    },
+    {
+      "start": 861.72,
+      "end": 864.84,
+      "urdu": "بند نہ رکھو، ورنہ اللہ بھی اپنی",
+      "roman": "band na rakho, warna Allah bhi apni",
+      "paragraph": 27
+    },
+    {
+      "start": 864.84,
+      "end": 866.18,
+      "urdu": "عطا روک دے؛",
+      "roman": "ata rok de;",
+      "paragraph": 27
+    },
+    {
+      "start": 866.18,
+      "end": 870.0,
+      "urdu": "اپنی استطاعت کے مطابق خرچ کرو۔",
+      "roman": "apni istitaat ke mutabiq kharch karo.",
+      "paragraph": 27
+    },
+    {
+      "start": 870.0,
+      "end": 872.6,
+      "urdu": "یہ ایک صحابیہ کو ملی ہوئی رہنمائی",
+      "roman": "Yeh ek Sahabiyah ko mili hui rehnumai",
+      "paragraph": 27
+    },
+    {
+      "start": 872.6,
+      "end": 875.14,
+      "urdu": "ہے، مگر اس میں ہمارے دل کے",
+      "roman": "hai, magar is mein hamare dil ke",
+      "paragraph": 27
+    },
+    {
+      "start": 875.14,
+      "end": 876.8,
+      "urdu": "لیے بھی سبق ہے۔",
+      "roman": "liye bhi sabaq hai.",
+      "paragraph": 27
+    },
+    {
+      "start": 876.8,
+      "end": 879.24,
+      "urdu": "صدقہ دینے کے لیے امیر ہونے کا",
+      "roman": "Sadaqa dene ke liye ameer hone ka",
+      "paragraph": 27
+    },
+    {
+      "start": 879.24,
+      "end": 881.08,
+      "urdu": "انتظار ضروری نہیں۔",
+      "roman": "intezar zaroori nahi.",
+      "paragraph": 27
+    },
+    {
+      "start": 881.08,
+      "end": 883.96,
+      "urdu": "اپنی حیثیت کے مطابق نیکی کی جا",
+      "roman": "Apni haisiyat ke mutabiq neki ki ja",
+      "paragraph": 27
+    },
+    {
+      "start": 883.96,
+      "end": 887.52,
+      "urdu": "سکتی ہے۔ بس یہ سوچو: میری کمائی",
+      "roman": "sakti hai. Bas yeh socho: Meri kamai",
+      "paragraph": 27
+    },
+    {
+      "start": 887.52,
+      "end": 890.06,
+      "urdu": "کا کتنا حصہ صرف میری خواہش میں",
+      "roman": "ka kitna hissa sirf meri khwahish mein",
+      "paragraph": 27
+    },
+    {
+      "start": 890.06,
+      "end": 892.96,
+      "urdu": "گیا، اور کتنا اللہ کی رضا کے",
+      "roman": "gaya, aur kitna Allah ki raza ke",
+      "paragraph": 27
+    },
+    {
+      "start": 892.96,
+      "end": 896.16,
+      "urdu": "لیے؟ جتنا دے سکتے ہو، اتنے سے",
+      "roman": "liye? Jitna de sakte ho, utne se",
+      "paragraph": 27
+    },
+    {
+      "start": 896.16,
+      "end": 897.2,
+      "urdu": "آخرت سنوار لو۔",
+      "roman": "akhirat sanwaar lo.",
+      "paragraph": 27
+    },
+    {
+      "start": 897.2,
+      "end": 901.5,
+      "urdu": "اب مال کی تھیلی سے، زندگی کے",
+      "roman": "Ab maal ki thaili se, zindagi ke",
+      "paragraph": 28
+    },
+    {
+      "start": 901.5,
+      "end": 902.96,
+      "urdu": "سفر کی طرف آتے ہیں۔",
+      "roman": "safar ki taraf aate hain.",
+      "paragraph": 28
+    },
+    {
+      "start": 902.96,
+      "end": 907.16,
+      "urdu": "شام ملی؛ صبح کی گارنٹی کہاں ہے؟",
+      "roman": "Shaam mili; subah ki guarantee kahan hai?",
+      "paragraph": 29
+    },
+    {
+      "start": 907.16,
+      "end": 911.12,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم نے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam ne",
+      "paragraph": 29
+    },
+    {
+      "start": 911.12,
+      "end": 914.52,
+      "urdu": "سیدنا عبداللہ بن عمر رضی اللہ عنہ",
+      "roman": "Sayyiduna Abdullah bin Umar radiyallahu anhu",
+      "paragraph": 29
+    },
+    {
+      "start": 914.52,
+      "end": 918.02,
+      "urdu": "کا کندھا پکڑا اور فرمایا: دنیا میں",
+      "roman": "ka kandha pakra aur farmaya: Dunya mein",
+      "paragraph": 29
+    },
+    {
+      "start": 918.02,
+      "end": 921.46,
+      "urdu": "ایسے رہو جیسے اجنبی یا راستے کا",
+      "roman": "aise raho jaise ajnabi ya raaste ka",
+      "paragraph": 29
+    },
+    {
+      "start": 921.46,
+      "end": 925.56,
+      "urdu": "مسافر۔ ابن عمر رضی اللہ عنہ اس",
+      "roman": "musafir. Ibn Umar radiyallahu anhu is",
+      "paragraph": 29
+    },
+    {
+      "start": 925.56,
+      "end": 929.02,
+      "urdu": "نصیحت کو آگے یوں سمجھاتے: شام ہو",
+      "roman": "naseehat ko aage yun samjhate: Shaam ho",
+      "paragraph": 29
+    },
+    {
+      "start": 929.02,
+      "end": 931.9,
+      "urdu": "تو صبح کا انتظار نہ کرو، اور",
+      "roman": "to subah ka intezar na karo, aur",
+      "paragraph": 29
+    },
+    {
+      "start": 931.9,
+      "end": 933.66,
+      "urdu": "صبح ہو تو شام کا۔",
+      "roman": "subah ho to shaam ka.",
+      "paragraph": 29
+    },
+    {
+      "start": 933.66,
+      "end": 937.22,
+      "urdu": "اپنی صحت سے بیماری کے لیے، اور",
+      "roman": "Apni sehat se beemari ke liye, aur",
+      "paragraph": 29
+    },
+    {
+      "start": 937.22,
+      "end": 939.72,
+      "urdu": "زندگی سے موت کے لیے کچھ لے",
+      "roman": "zindagi se maut ke liye kuch le",
+      "paragraph": 29
+    },
+    {
+      "start": 939.72,
+      "end": 942.76,
+      "urdu": "لو۔ یہ کام کاج چھوڑنے کی تعلیم",
+      "roman": "lo. Yeh kaam kaaj chhorne ki taleem",
+      "paragraph": 29
+    },
+    {
+      "start": 942.76,
+      "end": 946.34,
+      "urdu": "نہیں؛ مہلت کو غنیمت سمجھنے کی یاد",
+      "roman": "nahi; mohlat ko ghaneemat samajhne ki",
+      "paragraph": 29
+    },
+    {
+      "start": 946.34,
+      "end": 949.3,
+      "urdu": "دہانی ہے۔ ہم اپنے کل کے لیے",
+      "roman": "yaad-dihani hai. Hum apne kal ke liye",
+      "paragraph": 29
+    },
+    {
+      "start": 949.3,
+      "end": 951.12,
+      "urdu": "بہت منصوبے بناتے ہیں۔",
+      "roman": "bahut mansube banate hain.",
+      "paragraph": 29
+    },
+    {
+      "start": 951.12,
+      "end": 954.66,
+      "urdu": "مگر آج کی نماز، آج کی توبہ،",
+      "roman": "Magar aaj ki namaz, aaj ki tauba,",
+      "paragraph": 29
+    },
+    {
+      "start": 954.66,
+      "end": 957.52,
+      "urdu": "آج کا حق کیوں ٹال دیتے ہیں؟",
+      "roman": "aaj ka haq kyun taal dete hain?",
+      "paragraph": 29
+    },
+    {
+      "start": 957.52,
+      "end": 959.54,
+      "urdu": "کل کا انتظار نہیں؛",
+      "roman": "Kal ka intezar nahi;",
+      "paragraph": 29
+    },
+    {
+      "start": 959.54,
+      "end": 962.06,
+      "urdu": "آج اپنی آخرت بناؤ۔",
+      "roman": "aaj apni akhirat banao.",
+      "paragraph": 29
+    },
+    {
+      "start": 962.06,
+      "end": 964.62,
+      "urdu": "مسافر کی منزل کیا ہو؟",
+      "roman": "Musafir ki manzil kya ho?",
+      "paragraph": 30
+    },
+    {
+      "start": 964.62,
+      "end": 968.38,
+      "urdu": "ربیعہ رضی اللہ عنہ کی تمنا اس",
+      "roman": "Rabiya radiyallahu anhu ki tamanna",
+      "paragraph": 30
+    },
+    {
+      "start": 968.38,
+      "end": 970.1,
+      "urdu": "کا جواب ہے۔",
+      "roman": "iska jawab hai.",
+      "paragraph": 30
+    },
+    {
+      "start": 970.1,
+      "end": 973.28,
+      "urdu": "ربیعہ نے جنت میں رفاقت مانگ لی!",
+      "roman": "Rabiya ne Jannat mein rafaqat maang li!",
+      "paragraph": 31
+    },
+    {
+      "start": 973.28,
+      "end": 977.52,
+      "urdu": "سیدنا ربیعہ بن کعب اسلمی رضی اللہ",
+      "roman": "Sayyiduna Rabiya bin Kaab Aslami radiyallahu",
+      "paragraph": 31
+    },
+    {
+      "start": 977.52,
+      "end": 980.54,
+      "urdu": "عنہ، رسول اللہ صلی اللہ علیہ وسلم",
+      "roman": "anhu, Rasulullah sallallahu alaihi wa sallam",
+      "paragraph": 31
+    },
+    {
+      "start": 980.54,
+      "end": 983.14,
+      "urdu": "کی خدمت میں رات کو پانی اور",
+      "roman": "ki khidmat mein raat ko paani aur",
+      "paragraph": 31
+    },
+    {
+      "start": 983.14,
+      "end": 985.64,
+      "urdu": "دوسری ضرورت کی چیزیں لاتے تھے۔",
+      "roman": "doosri zaroorat ki cheezein laate the.",
+      "paragraph": 31
+    },
+    {
+      "start": 985.64,
+      "end": 988.9,
+      "urdu": "ایک موقع پر آپ نے فرمایا: مانگو۔",
+      "roman": "Ek mauqe par Aap ne farmaya: Maango.",
+      "paragraph": 31
+    },
+    {
+      "start": 988.9,
+      "end": 992.32,
+      "urdu": "انہوں نے جنت میں آپ کی رفاقت",
+      "roman": "Unhon ne Jannat mein Aap ki rafaqat",
+      "paragraph": 31
+    },
+    {
+      "start": 992.32,
+      "end": 995.28,
+      "urdu": "مانگی۔ پوچھا گیا: اس کے سوا کچھ",
+      "roman": "maangi. Poochha gaya: Is ke siwa kuch",
+      "paragraph": 31
+    },
+    {
+      "start": 995.28,
+      "end": 997.86,
+      "urdu": "اور؟ عرض کیا: بس یہی۔",
+      "roman": "aur? Arz kiya: Bas yahi.",
+      "paragraph": 31
+    },
+    {
+      "start": 997.86,
+      "end": 1000.84,
+      "urdu": "پھر نبی کریم صلی اللہ علیہ وسلم",
+      "roman": "Phir Nabi kareem sallallahu alaihi wa sallam",
+      "paragraph": 31
+    },
+    {
+      "start": 1000.84,
+      "end": 1004.06,
+      "urdu": "نے کثرت سے سجدے کرنے کی رہنمائی",
+      "roman": "ne kasrat se sajde karne ki rehnumai",
+      "paragraph": 31
+    },
+    {
+      "start": 1004.06,
+      "end": 1007.5,
+      "urdu": "فرمائی۔ کتنی بلند تمنا، اور اس کے",
+      "roman": "farmai. Kitni buland tamanna, aur us ke",
+      "paragraph": 31
+    },
+    {
+      "start": 1007.5,
+      "end": 1009.18,
+      "urdu": "ساتھ عمل کا راستہ!",
+      "roman": "saath amal ka raasta!",
+      "paragraph": 31
+    },
+    {
+      "start": 1009.18,
+      "end": 1012.5,
+      "urdu": "ہم جنت چاہتے ہیں، مگر نماز کو",
+      "roman": "Hum Jannat chahte hain, magar namaz ko",
+      "paragraph": 31
+    },
+    {
+      "start": 1012.5,
+      "end": 1013.98,
+      "urdu": "بوجھ سمجھتے ہیں۔",
+      "roman": "bojh samajhte hain.",
+      "paragraph": 31
+    },
+    {
+      "start": 1013.98,
+      "end": 1017.34,
+      "urdu": "محبت کا دعویٰ، سجدوں کی پابندی کے",
+      "roman": "Mohabbat ka daawa, sajdon ki pabandi ke",
+      "paragraph": 31
+    },
+    {
+      "start": 1017.34,
+      "end": 1019.5,
+      "urdu": "ساتھ کتنا خوبصورت لگتا ہے۔",
+      "roman": "saath kitna khoobsurat lagta hai.",
+      "paragraph": 31
+    },
+    {
+      "start": 1019.5,
+      "end": 1022.54,
+      "urdu": "جنت کی تمنا ہے، تو سجدوں سے",
+      "roman": "Jannat ki tamanna hai, to sajdon se",
+      "paragraph": 31
+    },
+    {
+      "start": 1022.54,
+      "end": 1023.28,
+      "urdu": "رشتہ جوڑو۔",
+      "roman": "rishta joro.",
+      "paragraph": 31
+    },
+    {
+      "start": 1023.28,
+      "end": 1027.38,
+      "urdu": "بلند تمنا کے ساتھ، مال کے بارے",
+      "roman": "Buland tamanna ke saath, maal ke bare",
+      "paragraph": 32
+    },
+    {
+      "start": 1027.38,
+      "end": 1029.74,
+      "urdu": "میں ایک سخت تنبیہ بھی سنیے۔",
+      "roman": "mein ek sakht tanbeeh bhi suniye.",
+      "paragraph": 32
+    },
+    {
+      "start": 1029.74,
+      "end": 1033.84,
+      "urdu": "امیر، مگر قیامت کو کم اجر؟",
+      "roman": "Ameer, magar Qayamat ko kam ajr?",
+      "paragraph": 33
+    },
+    {
+      "start": 1033.84,
+      "end": 1037.56,
+      "urdu": "ایک رات سیدنا ابو ذر رضی اللہ",
+      "roman": "Ek raat Sayyiduna Abu Dharr radiyallahu",
+      "paragraph": 33
+    },
+    {
+      "start": 1037.56,
+      "end": 1040.62,
+      "urdu": "عنہ نے رسول اللہ صلی اللہ علیہ",
+      "roman": "anhu ne Rasulullah sallallahu alaihi",
+      "paragraph": 33
+    },
+    {
+      "start": 1040.62,
+      "end": 1042.72,
+      "urdu": "وسلم کو اکیلے چلتے دیکھا۔",
+      "roman": "wa sallam ko akele chalte dekha.",
+      "paragraph": 33
+    },
+    {
+      "start": 1042.72,
+      "end": 1045.54,
+      "urdu": "آپ نے انہیں پاس بلایا اور وہ",
+      "roman": "Aap ne unhein paas bulaya aur woh",
+      "paragraph": 33
+    },
+    {
+      "start": 1045.54,
+      "end": 1049.06,
+      "urdu": "ساتھ چلے۔ اسی دوران نبی کریم صلی",
+      "roman": "saath chale. Isi dauran Nabi kareem sallallahu",
+      "paragraph": 33
+    },
+    {
+      "start": 1049.06,
+      "end": 1052.16,
+      "urdu": "اللہ علیہ وسلم نے تنبیہ فرمائی کہ",
+      "roman": "alaihi wa sallam ne tanbeeh farmai ke",
+      "paragraph": 33
+    },
+    {
+      "start": 1052.16,
+      "end": 1055.0,
+      "urdu": "دنیا میں زیادہ مال والے، قیامت کے",
+      "roman": "dunya mein zyada maal wale, Qayamat ke",
+      "paragraph": 33
+    },
+    {
+      "start": 1055.0,
+      "end": 1056.64,
+      "urdu": "دن کم اجر والے ہوں گے؛",
+      "roman": "din kam ajr wale honge;",
+      "paragraph": 33
+    },
+    {
+      "start": 1056.64,
+      "end": 1059.36,
+      "urdu": "سوائے ان کے جنہیں اللہ مال دے",
+      "roman": "siwa un ke jinhein Allah maal de",
+      "paragraph": 33
+    },
+    {
+      "start": 1059.36,
+      "end": 1063.14,
+      "urdu": "اور وہ اسے دائیں، بائیں، آگے، پیچھے",
+      "roman": "aur woh use daayen, baayen, aage, peeche",
+      "paragraph": 33
+    },
+    {
+      "start": 1063.14,
+      "end": 1064.6,
+      "urdu": "نیکی میں خرچ کریں۔",
+      "roman": "neki mein kharch karein.",
+      "paragraph": 33
+    },
+    {
+      "start": 1064.6,
+      "end": 1067.58,
+      "urdu": "یعنی دولت کا ہونا اکیلا کامیابی نہیں؛",
+      "roman": "Yani daulat ka hona akela kamyabi nahi;",
+      "paragraph": 33
+    },
+    {
+      "start": 1067.58,
+      "end": 1069.66,
+      "urdu": "اس کا استعمال اہم ہے۔",
+      "roman": "us ka istemal aham hai.",
+      "paragraph": 33
+    },
+    {
+      "start": 1069.66,
+      "end": 1073.64,
+      "urdu": "ہمارا بینک بیلنس بڑھتا رہے، مگر صدقہ",
+      "roman": "Hamara bank balance barhta rahe, magar sadaqa",
+      "paragraph": 33
+    },
+    {
+      "start": 1073.64,
+      "end": 1076.2,
+      "urdu": "اور حقوق کی ادائیگی نہ بڑھے، تو",
+      "roman": "aur huqooq ki adaigi na barhe, to",
+      "paragraph": 33
+    },
+    {
+      "start": 1076.2,
+      "end": 1077.42,
+      "urdu": "کس چیز پر فخر ہے؟",
+      "roman": "kis cheez par fakhr hai?",
+      "paragraph": 33
+    },
+    {
+      "start": 1077.42,
+      "end": 1080.58,
+      "urdu": "مال گننے سے پہلے، اس کا حساب",
+      "roman": "Maal ginne se pehle, us ka hisaab",
+      "paragraph": 33
+    },
+    {
+      "start": 1080.58,
+      "end": 1081.04,
+      "urdu": "سوچ لو۔",
+      "roman": "soch lo.",
+      "paragraph": 33
+    },
+    {
+      "start": 1081.04,
+      "end": 1085.3,
+      "urdu": "حساب کی فکر کبھی انسان کی راتوں",
+      "roman": "Hisaab ki fikr kabhi insan ki raaton",
+      "paragraph": 34
+    },
+    {
+      "start": 1085.3,
+      "end": 1088.44,
+      "urdu": "کو بھی بدل دیتی ہے۔",
+      "roman": "ko bhi badal deti hai.",
+      "paragraph": 34
+    },
+    {
+      "start": 1088.44,
+      "end": 1090.4,
+      "urdu": "ابن عمر کا خواب؛",
+      "roman": "Ibn Umar ka khwab;",
+      "paragraph": 35
+    },
+    {
+      "start": 1090.4,
+      "end": 1093.42,
+      "urdu": "راتیں بدل گئیں۔",
+      "roman": "raatein badal gayin.",
+      "paragraph": 35
+    },
+    {
+      "start": 1093.42,
+      "end": 1096.52,
+      "urdu": "سیدنا عبداللہ بن عمر رضی اللہ عنہ",
+      "roman": "Sayyiduna Abdullah bin Umar radiyallahu anhu",
+      "paragraph": 35
+    },
+    {
+      "start": 1096.52,
+      "end": 1099.42,
+      "urdu": "نے ایک خواب دیکھا جس میں انہیں",
+      "roman": "ne ek khwab dekha jis mein unhein",
+      "paragraph": 35
+    },
+    {
+      "start": 1099.42,
+      "end": 1101.3,
+      "urdu": "آگ کی طرف لے جایا گیا۔",
+      "roman": "aag ki taraf le jaya gaya.",
+      "paragraph": 35
+    },
+    {
+      "start": 1101.3,
+      "end": 1105.0,
+      "urdu": "وہ اللہ سے پناہ مانگنے لگے۔",
+      "roman": "Woh Allah se panah maangne lage.",
+      "paragraph": 35
+    },
+    {
+      "start": 1105.0,
+      "end": 1107.88,
+      "urdu": "خواب میں ایک فرشتے نے انہیں نہ",
+      "roman": "Khwab mein ek farishte ne unhein na",
+      "paragraph": 35
+    },
+    {
+      "start": 1107.88,
+      "end": 1109.64,
+      "urdu": "ڈرنے کو کہا۔",
+      "roman": "darne ko kaha.",
+      "paragraph": 35
+    },
+    {
+      "start": 1109.64,
+      "end": 1112.5,
+      "urdu": "انہوں نے یہ خواب سیدہ حفصہ رضی",
+      "roman": "Unhon ne yeh khwab Sayyidah Hafsa",
+      "paragraph": 35
+    },
+    {
+      "start": 1112.5,
+      "end": 1113.82,
+      "urdu": "اللہ عنہا کو سنایا؛",
+      "roman": "radiyallahu anha ko sunaya;",
+      "paragraph": 35
+    },
+    {
+      "start": 1113.82,
+      "end": 1117.32,
+      "urdu": "انہوں نے رسول اللہ صلی اللہ علیہ",
+      "roman": "unhon ne Rasulullah sallallahu alaihi",
+      "paragraph": 35
+    },
+    {
+      "start": 1117.32,
+      "end": 1118.64,
+      "urdu": "وسلم سے عرض کیا۔",
+      "roman": "wa sallam se arz kiya.",
+      "paragraph": 35
+    },
+    {
+      "start": 1118.64,
+      "end": 1122.1,
+      "urdu": "آپ نے عبداللہ رضی اللہ عنہ کی",
+      "roman": "Aap ne Abdullah radiyallahu anhu ki",
+      "paragraph": 35
+    },
+    {
+      "start": 1122.1,
+      "end": 1124.92,
+      "urdu": "تعریف فرمائی اور رات کی نماز کی",
+      "roman": "tareef farmai aur raat ki namaz ki",
+      "paragraph": 35
+    },
+    {
+      "start": 1124.92,
+      "end": 1126.1,
+      "urdu": "طرف توجہ دلائی۔",
+      "roman": "taraf tawajjuh dilai.",
+      "paragraph": 35
+    },
+    {
+      "start": 1126.1,
+      "end": 1129.2,
+      "urdu": "اس کے بعد وہ رات کو کم",
+      "roman": "Is ke baad woh raat ko kam",
+      "paragraph": 35
+    },
+    {
+      "start": 1129.2,
+      "end": 1133.26,
+      "urdu": "سوتے تھے۔ انہوں نے نصیحت سنی اور",
+      "roman": "sote the. Unhon ne naseehat suni aur",
+      "paragraph": 35
+    },
+    {
+      "start": 1133.26,
+      "end": 1134.68,
+      "urdu": "اپنا معمول بدل دیا۔",
+      "roman": "apna mamool badal diya.",
+      "paragraph": 35
+    },
+    {
+      "start": 1134.68,
+      "end": 1138.68,
+      "urdu": "ہم کتنی نصیحتیں سن کر بھی وہی",
+      "roman": "Hum kitni naseehatein sun kar bhi wahi",
+      "paragraph": 35
+    },
+    {
+      "start": 1138.68,
+      "end": 1141.32,
+      "urdu": "پرانی زندگی جیتے رہتے ہیں۔",
+      "roman": "purani zindagi jeete rehte hain.",
+      "paragraph": 35
+    },
+    {
+      "start": 1141.32,
+      "end": 1143.76,
+      "urdu": "نصیحت کا اثر آنکھ میں نہیں؛",
+      "roman": "Naseehat ka asar aankh mein nahi;",
+      "paragraph": 35
+    },
+    {
+      "start": 1143.76,
+      "end": 1146.38,
+      "urdu": "بدلے ہوئے عمل میں دکھاؤ۔",
+      "roman": "badle hue amal mein dikhao.",
+      "paragraph": 35
+    },
+    {
+      "start": 1146.38,
+      "end": 1149.96,
+      "urdu": "اب ایک تابعی کا ذکر، جس کی",
+      "roman": "Ab ek Tabi'i ka zikr, jis ki",
+      "paragraph": 36
+    },
+    {
+      "start": 1149.96,
+      "end": 1153.48,
+      "urdu": "پہچان ماں کی خدمت تھی۔",
+      "roman": "pehchan maa ki khidmat thi.",
+      "paragraph": 36
+    },
+    {
+      "start": 1153.48,
+      "end": 1157.24,
+      "urdu": "عمر انہیں ڈھونڈ رہے تھے۔",
+      "roman": "Umar unhein dhoond rahe the.",
+      "paragraph": 37
+    },
+    {
+      "start": 1157.24,
+      "end": 1160.56,
+      "urdu": "کیوں؟ صحیح مسلم میں یہ واقعہ آتا",
+      "roman": "Kyun? Sahih Muslim mein yeh waqia aata",
+      "paragraph": 37
+    },
+    {
+      "start": 1160.56,
+      "end": 1164.66,
+      "urdu": "ہے۔ سیدنا عمر رضی اللہ عنہ، یمن",
+      "roman": "hai. Sayyiduna Umar radiyallahu anhu, Yemen",
+      "paragraph": 37
+    },
+    {
+      "start": 1164.66,
+      "end": 1167.3,
+      "urdu": "سے آنے والوں میں اویس بن عامر",
+      "roman": "se aane walon mein Uwais bin Aamir",
+      "paragraph": 37
+    },
+    {
+      "start": 1167.3,
+      "end": 1169.74,
+      "urdu": "رحمۃ اللہ علیہ کو تلاش کرتے تھے۔",
+      "roman": "rahmatullahi alaih ko talaash karte the.",
+      "paragraph": 37
+    },
+    {
+      "start": 1169.74,
+      "end": 1173.74,
+      "urdu": "رسول اللہ صلی اللہ علیہ وسلم نے",
+      "roman": "Rasulullah sallallahu alaihi wa sallam ne",
+      "paragraph": 37
+    },
+    {
+      "start": 1173.74,
+      "end": 1176.58,
+      "urdu": "ان کی نشانیاں اور اپنی ماں کے",
+      "roman": "un ki nishaniyan aur apni maa ke",
+      "paragraph": 37
+    },
+    {
+      "start": 1176.58,
+      "end": 1179.74,
+      "urdu": "ساتھ ان کا حسن سلوک بتایا تھا۔",
+      "roman": "saath un ka husn-e-sulook bataya tha.",
+      "paragraph": 37
+    },
+    {
+      "start": 1179.74,
+      "end": 1182.62,
+      "urdu": "یہ بھی رہنمائی فرمائی تھی کہ ممکن",
+      "roman": "Yeh bhi rehnumai farmai thi ke mumkin",
+      "paragraph": 37
+    },
+    {
+      "start": 1182.62,
+      "end": 1185.5,
+      "urdu": "ہو تو ان سے اپنے لیے مغفرت",
+      "roman": "ho to un se apne liye maghfirat",
+      "paragraph": 37
+    },
+    {
+      "start": 1185.5,
+      "end": 1186.64,
+      "urdu": "کی دعا کروانا۔",
+      "roman": "ki dua karwana.",
+      "paragraph": 37
+    },
+    {
+      "start": 1186.64,
+      "end": 1190.38,
+      "urdu": "عمر رضی اللہ عنہ ملے، تو اویس",
+      "roman": "Umar radiyallahu anhu mile, to Uwais",
+      "paragraph": 37
+    },
+    {
+      "start": 1190.38,
+      "end": 1192.04,
+      "urdu": "رحمۃ اللہ علیہ نے ان کے لیے",
+      "roman": "rahmatullahi alaih ne un ke liye",
+      "paragraph": 37
+    },
+    {
+      "start": 1192.04,
+      "end": 1194.92,
+      "urdu": "دعا کی۔ پھر عمر رضی اللہ عنہ",
+      "roman": "dua ki. Phir Umar radiyallahu anhu",
+      "paragraph": 37
+    },
+    {
+      "start": 1194.92,
+      "end": 1197.28,
+      "urdu": "نے کوفہ کے حاکم کو خط لکھنے",
+      "roman": "ne Kufa ke haakim ko khat likhne",
+      "paragraph": 37
+    },
+    {
+      "start": 1197.28,
+      "end": 1198.12,
+      "urdu": "کی پیشکش کی۔",
+      "roman": "ki peshkash ki.",
+      "paragraph": 37
+    },
+    {
+      "start": 1198.12,
+      "end": 1202.14,
+      "urdu": "اویس رحمۃ اللہ علیہ نے عام، غریب",
+      "roman": "Uwais rahmatullahi alaih ne aam, ghareeb",
+      "paragraph": 37
+    },
+    {
+      "start": 1202.14,
+      "end": 1203.66,
+      "urdu": "لوگوں میں رہنا پسند کیا۔",
+      "roman": "logon mein rehna pasand kiya.",
+      "paragraph": 37
+    },
+    {
+      "start": 1203.66,
+      "end": 1208.06,
+      "urdu": "کتنا بڑا مقام، اور شہرت کی کتنی",
+      "roman": "Kitna bara maqam, aur shohrat ki kitni",
+      "paragraph": 37
+    },
+    {
+      "start": 1208.06,
+      "end": 1211.02,
+      "urdu": "کم طلب! لوگوں میں نام نہیں؛",
+      "roman": "kam talab! Logon mein naam nahi;",
+      "paragraph": 37
+    },
+    {
+      "start": 1211.02,
+      "end": 1213.62,
+      "urdu": "اللہ کے ہاں قبولیت چاہو۔",
+      "roman": "Allah ke haan qabooliyat chaho.",
+      "paragraph": 37
+    },
+    {
+      "start": 1213.62,
+      "end": 1217.44,
+      "urdu": "شہرت سے بے نیازی کا یہی سبق،",
+      "roman": "Shohrat se be-niyazi ka yahi sabaq,",
+      "paragraph": 38
+    },
+    {
+      "start": 1217.44,
+      "end": 1221.94,
+      "urdu": "امام غزالی رحمۃ اللہ علیہ کے محاسبے",
+      "roman": "Imam Ghazali rahmatullahi alaih ke muhasabe",
+      "paragraph": 38
+    },
+    {
+      "start": 1221.94,
+      "end": 1223.86,
+      "urdu": "میں ملتا ہے۔",
+      "roman": "mein milta hai.",
+      "paragraph": 38
+    },
+    {
+      "start": 1223.86,
+      "end": 1226.98,
+      "urdu": "غزالی کو اپنی نیت کی فکر تھی۔",
+      "roman": "Ghazali ko apni niyyat ki fikr thi.",
+      "paragraph": 39
+    },
+    {
+      "start": 1226.98,
+      "end": 1231.3,
+      "urdu": "امام غزالی رحمۃ اللہ علیہ اپنی کتاب",
+      "roman": "Imam Ghazali rahmatullahi alaih apni kitab",
+      "paragraph": 39
+    },
+    {
+      "start": 1231.3,
+      "end": 1235.12,
+      "urdu": "المنقذ من الضلال میں اپنا محاسبہ لکھتے",
+      "roman": "Al-Munqidh min al-Dalal mein apna muhasaba likhte",
+      "paragraph": 39
+    },
+    {
+      "start": 1235.12,
+      "end": 1238.38,
+      "urdu": "ہیں۔ وہ اپنے پڑھانے اور علم کے",
+      "roman": "hain. Woh apne parhane aur ilm ke",
+      "paragraph": 39
+    },
+    {
+      "start": 1238.38,
+      "end": 1241.18,
+      "urdu": "کام کو پرکھتے ہیں: کیا یہ اللہ",
+      "roman": "kaam ko parkhte hain: Kya yeh Allah",
+      "paragraph": 39
+    },
+    {
+      "start": 1241.18,
+      "end": 1243.88,
+      "urdu": "کے لیے ہے، یا عزت اور شہرت",
+      "roman": "ke liye hai, ya izzat aur shohrat",
+      "paragraph": 39
+    },
+    {
+      "start": 1243.88,
+      "end": 1246.24,
+      "urdu": "کی طلب بھی شامل ہے؟",
+      "roman": "ki talab bhi shaamil hai?",
+      "paragraph": 39
+    },
+    {
+      "start": 1246.24,
+      "end": 1249.16,
+      "urdu": "آخرت کی فکر اور دنیا کی کشش",
+      "roman": "Akhirat ki fikr aur dunya ki kashish",
+      "paragraph": 39
+    },
+    {
+      "start": 1249.16,
+      "end": 1251.96,
+      "urdu": "کے درمیان انہیں سخت کشمکش ہوئی۔",
+      "roman": "ke darmiyan unhein sakht kashmakash hui.",
+      "paragraph": 39
+    },
+    {
+      "start": 1251.96,
+      "end": 1256.38,
+      "urdu": "آخر اللہ سے مدد مانگی اور بغداد",
+      "roman": "Aakhir Allah se madad maangi aur Baghdad",
+      "paragraph": 39
+    },
+    {
+      "start": 1256.38,
+      "end": 1259.02,
+      "urdu": "کی اپنی مشہور جگہ چھوڑ کر روح",
+      "roman": "ki apni mashhoor jagah chhor kar rooh",
+      "paragraph": 39
+    },
+    {
+      "start": 1259.02,
+      "end": 1261.0,
+      "urdu": "کی اصلاح کی طرف متوجہ ہوئے۔",
+      "roman": "ki islaah ki taraf mutawajjih hue.",
+      "paragraph": 39
+    },
+    {
+      "start": 1261.0,
+      "end": 1263.56,
+      "urdu": "ہمیں تعلیم چھوڑنا نہیں؛",
+      "roman": "Humein taleem chhorna nahi;",
+      "paragraph": 39
+    },
+    {
+      "start": 1263.56,
+      "end": 1267.6,
+      "urdu": "اپنی تعلیم، عبادت اور خدمت کی نیت",
+      "roman": "apni taleem, ibadat aur khidmat ki niyyat",
+      "paragraph": 39
+    },
+    {
+      "start": 1267.6,
+      "end": 1268.92,
+      "urdu": "درست کرنا سیکھنا ہے۔",
+      "roman": "durust karna seekhna hai.",
+      "paragraph": 39
+    },
+    {
+      "start": 1268.92,
+      "end": 1272.64,
+      "urdu": "کام نیک ہو، پھر بھی نیت روز",
+      "roman": "Kaam nek ho, phir bhi niyyat roz",
+      "paragraph": 39
+    },
+    {
+      "start": 1272.64,
+      "end": 1273.1,
+      "urdu": "جانچو۔",
+      "roman": "jaancho.",
+      "paragraph": 39
+    },
+    {
+      "start": 1273.1,
+      "end": 1278.62,
+      "urdu": "یا اللہ، ہمیں سچی توبہ، نماز کی",
+      "roman": "Ya Allah, humein sachchi tauba, namaz ki",
+      "paragraph": 40
+    },
+    {
+      "start": 1278.62,
+      "end": 1283.62,
+      "urdu": "پابندی، بندوں کے حقوق اور خالص نیت",
+      "roman": "pabandi, bandon ke huqooq aur khalis niyyat",
+      "paragraph": 40
+    },
+    {
+      "start": 1283.62,
+      "end": 1288.26,
+      "urdu": "نصیب فرما۔ ہمارا خاتمہ ایمان پر فرما،",
+      "roman": "naseeb farma. Hamara khatma imaan par farma,",
+      "paragraph": 40
+    },
+    {
+      "start": 1288.26,
+      "end": 1292.72,
+      "urdu": "قبر کو روشن فرما، اور اپنی رحمت",
+      "roman": "qabr ko roshan farma, aur apni rehmat",
+      "paragraph": 40
+    },
+    {
+      "start": 1292.72,
+      "end": 1296.08,
+      "urdu": "سے آخرت میں نجات عطا فرما۔",
+      "roman": "se akhirat mein nijaat ata farma.",
+      "paragraph": 40
+    },
+    {
+      "start": 1296.08,
+      "end": 1297.61,
+      "urdu": "آمین۔",
+      "roman": "Aameen.",
+      "paragraph": 40
+    }
+  ]
+}
