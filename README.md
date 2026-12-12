@@ -1,0 +1,1 @@
+Fikr e Akhirat: twenty complete waqiyat and closing dua. 1080x1920, H.264, 24fps, original AAC voice. No music or new watermark. See manifest.json for exact source boundaries, output durations, and decode checks. Only this fikr20-shorts branch is used; main and uploads are untouched.
