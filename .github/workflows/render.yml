@@ -28,6 +28,7 @@ jobs:
       - name: Keep reusable renderer and reviewed first-story captions
         run: |
           mkdir -p kahani
+          if [ ! -f kahani/render.py ]; then
           cat > kahani/render.py <<'PY'
           import argparse,json,math,pathlib,re,subprocess,textwrap
           from PIL import Image
@@ -132,6 +133,7 @@ jobs:
                   render(entry)
           
           PY
+          fi
           if [ ! -f kahani/edits.json ]; then
           cat > kahani/edits.json <<'JSON'
           [{"number":1,"title":"Mushkil ko seedhi banao","title_lines":["MUSHKIL KO","SEEDHI BANAO"],"start":64.58,"end":172.48,"roman_words":["gaon","mein","ek","kisan","ke","paas","ek","boodha","gadha","tha","Ek","din","gadha","ek","sookhe","kuen","mein","gir","gaya","Gadha","zor","zor","se","rone","laga","aur","kisan","ka","dil","toot gaya","Kuan","gehra","tha","aur","bahar","nikalne","ka","koi","rasta","nahi","tha","Kisan","ne","sochna","shuru","kiya","ke","gadha","ab","kisi","kaam","ka","nahi","raha","aur","kuen","ko bhi","bhar","dena","","chahiye","Woh","apne","padosiyon","ko","bula","laya","Sab","ne","mil","kar","mitti","aur","patthar","kuen","mein","phenkne","shuru","kiye","Gadha","aur","bhi","zyada","ghabra","gaya","lekin","phir","kuch","ajeeb","hua","Har","baar","jab","mitti","gadhe","ke","upar","girti","gadha","use","jhaad","kar","neeche","girata","","aur","us","mitti","par","qadam","rakh","kar","upar","uthne","lagta","Ghanton","ki","mehnat","ke","baad","gadha","kuen","ki","munder","tak","pahunch","gaya","aur","ek","chhalang","laga","kar","bahar","aa","gaya","Sab","hairan","reh","gaye","Jo","mitti","gadhe","ko","dafnane","ke","liye","dali","gayi","thi","usi","ne","use","upar","uthane","ka","zariya","bana","diya","Dosto","zindagi","bhi","aise","hi","hai","Aap","par","bhi","mitti","gire","gi","koi","bura","waqt","koi","nuqsan","koi","dhoka","koi","girawat","Sawal","yeh","nahi","ke","mitti","giregi ya","","nahi","sawal","yeh","hai","ke","aap","us","mitti","ko","jhaad","kar","upar","uthte","hain","ya","usi","ke","neeche","dab","jate","hain","Har","mushkil","ek","seedhi","ban","sakti","hai","agar","aap","us","par","qadam","rakhna","seekh lein","Aaj","ke","din","ke","liye","teen","cheezein","yaad","rakhiye","Pehli","jab","mushkil","aaye","to","foran","fail","hone","ka","faisla","mat","kijiye","Gadhe ne","bhi","ghabra","kar","ro","kar","wahin","kuen mein","sukoon","nahi","dhoonda","us","ne","halaat","ko","samajh","kar","qadam","uthaya","Doosri","har","mitti","ko","ek","seedhi","samajhiye","","Har","museebat","ka","ek","hissa","hota","hai","aur","har","hissa","aap","ko","upar","le ja","sakta","hai","Teesri","mushkil","waqt","mein","doosron","ki awaaz","zaroor","sunein","lekin","apna","faisla","khud","karein"],"source_word_count":298,"prepend":[{"start":64.58,"end":65.16,"text":"Purane"}],"review":"Roman Urdu corrected using source word timings and full short-file listening; final export verification pending"}]
@@ -142,6 +144,44 @@ jobs:
           FIRST: ${{ inputs.first }}
           LAST: ${{ inputs.last }}
         run: python kahani/render.py --first "$FIRST" --last "$LAST"
+      - name: Measure final audio and extract review frames
+        run: |
+          python - <<'PY'
+          import json,subprocess,re,pathlib,csv
+          P=pathlib.Path
+          for e in json.load(open('kahani/edits.json')):
+              n=e['number']; stem=f'{n:02d}'; d=e['end']-e['start']; short=d<180
+              f=P('shorts' if short else 'videos')/f"kahani-{'short' if short else 'video'}-{stem}.mp4"
+              if not f.exists(): continue
+              dest=P('kahani/review')/stem;dest.mkdir(parents=True,exist_ok=True)
+              def run(args):
+                  return subprocess.run(args,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+              result=run(['ffmpeg','-hide_banner','-i',str(f),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
+              levels=json.loads(re.findall(r'\{[^{}]+\}',result.stderr)[-1])
+              detect=run(['ffmpeg','-hide_banner','-i',str(f),'-vf','blackdetect=d=0.1:pix_th=0.02,freezedetect=n=-60dB:d=2','-an','-f','null','-'])
+              qa=dict(story=n,final_integrated_lufs=levels['input_i'],final_true_peak_dbfs=levels['input_tp'],decode_ok=True,detector_events=[s for s in detect.stderr.splitlines() if 'black_start:' in s or 'freeze_start:' in s or 'freeze_end:' in s],human_review='Pending screenshots and full export review')
+              (dest/'qa.json').write_text(json.dumps(qa,indent=2))
+              for label,s in [('title',0.7),('middle',d/2),('end',d-1.2)]:
+                  run(['ffmpeg','-loglevel','error','-y','-ss',str(s),'-i',str(f),'-frames:v','1',str(dest/(label+'.png'))])
+              srt=P(f'kahani/captions-{stem}.srt').read_text()
+              cues=[]
+              def sec(s):
+                  h,m,z=s.replace(',','.').split(':');return int(h)*3600+int(m)*60+float(z)
+              for block in srt.strip().split('\n\n'):
+                  rows=block.splitlines()
+                  if len(rows)<3:continue
+                  a,b=rows[1].split(' --> ');cues.append((sec(a),sec(b),' '.join(rows[2:])))
+              with open(f'kahani/scene-plan-{stem}.csv','w') as out:
+                  w=csv.writer(out);w.writerow(['Start','End','Asset URL','Provenance / license','Motion / transition','Caption text'])
+                  for i in range(int(d//3)+1):
+                      a=i*3;b=min(d,a+3)
+                      if a>=b:continue
+                      asset='https://github.com/mohdsohailbaig786-lab/file-bhejo/blob/main/kahani/assets/Kahani%20original%20symbolic%20scene%20atlas.png#panel-'+str(i%4+1)
+                      cap=' / '.join(c[2] for c in cues if c[0]<b and c[1]>a)
+                      w.writerow([a,round(b,3),asset,'Original task-created symbolic artwork; no third-party stock license','Slow Ken Burns; 0.6s dissolve into next scene',cap])
+              print(json.dumps(qa),flush=True)
+          
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: rendered-kahani-batch
@@ -152,11 +192,13 @@ jobs:
             kahani/*.srt
             kahani/transcription-*.txt
             kahani/export-*.json
+            kahani/review/
+            kahani/scene-plan-*.csv
       - name: Persist renderer captions and videos
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add kahani/render.py kahani/edits.json kahani/*.ass kahani/*.srt kahani/transcription-*.txt kahani/export-*.json kahani/scene-plan-*.md shorts
+          git add kahani/render.py kahani/edits.json kahani/*.ass kahani/*.srt kahani/transcription-*.txt kahani/export-*.json kahani/scene-plan-*.md kahani/scene-plan-*.csv kahani/review shorts
           git diff --cached --quiet || git commit -m 'Render reviewed kahani batch - export verification pending'
           git pull --rebase
           git push
