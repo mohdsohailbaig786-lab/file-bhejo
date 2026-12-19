@@ -37,9 +37,11 @@ jobs:
         run: |
           python -u - <<'PY'
           from faster_whisper import WhisperModel
-          import json,dataclasses
+          import json,dataclasses,wave,numpy as np
           m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
-          segs,info=m.transcribe('kahani-analysis/decoded.wav',language='ur',beam_size=5,word_timestamps=True,vad_filter=True)
+          with wave.open('kahani-analysis/decoded.wav') as w:
+              audio=np.frombuffer(w.readframes(w.getnframes()),dtype=np.int16).astype(np.float32)/32768
+          segs,info=m.transcribe(audio,language='ur',beam_size=5,word_timestamps=True,vad_filter=True)
           rows=[]
           with open('kahani-analysis/transcript.txt','w') as f:
               for s in segs:
@@ -57,3 +59,4 @@ jobs:
           path: |
             kahani-analysis/*.json
             kahani-analysis/*.txt
+
