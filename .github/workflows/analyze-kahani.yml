@@ -1,0 +1,59 @@
+name: Analyze kahani audio
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install analysis tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install faster-whisper==1.2.1
+      - name: Measure and decode original
+        run: |
+          mkdir -p kahani-analysis
+          ffprobe -v error -show_format -show_streams -of json uploads/me.mp3 > kahani-analysis/ffprobe.json
+          ffmpeg -v error -i uploads/me.mp3 -ac 1 -ar 16000 kahani-analysis/decoded.wav
+          python - <<'PY'
+          import wave,json,hashlib
+          p='kahani-analysis/'
+          with wave.open(p+'decoded.wav') as w:
+              d=dict(frames=w.getnframes(),sample_rate=w.getframerate(),channels=w.getnchannels(),decoded_seconds=w.getnframes()/w.getframerate())
+          d['source_sha256']=hashlib.sha256(open('uploads/me.mp3','rb').read()).hexdigest()
+          open(p+'facts.json','w').write(json.dumps(d,indent=2))
+          print(json.dumps(d,indent=2))
+          PY
+          cat kahani-analysis/facts.json >> "$GITHUB_STEP_SUMMARY"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add kahani-analysis/*.json
+          git diff --cached --quiet || (git commit -m 'Measure original kahani audio' && git push)
+      - name: Transcribe entire audio for review
+        run: |
+          python -u - <<'PY'
+          from faster_whisper import WhisperModel
+          import json,dataclasses
+          m=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=4)
+          segs,info=m.transcribe('kahani-analysis/decoded.wav',language='ur',beam_size=5,word_timestamps=True,vad_filter=True)
+          rows=[]
+          with open('kahani-analysis/transcript.txt','w') as f:
+              for s in segs:
+                  rows.append(dataclasses.asdict(s))
+                  line=f'{s.start:.3f} --> {s.end:.3f} | {s.text}'
+                  print(line,flush=True)
+                  f.write(line+'\n')
+          open('kahani-analysis/transcript.json','w').write(json.dumps(rows,ensure_ascii=False,indent=2))
+          PY
+          git add kahani-analysis/transcript.*
+          git diff --cached --quiet || (git commit -m 'Add machine transcript for human review' && git push)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kahani-analysis
+          path: |
+            kahani-analysis/*.json
+            kahani-analysis/*.txt
