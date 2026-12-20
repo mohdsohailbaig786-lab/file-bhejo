@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,DejaVu Sans,64,&H0092CDE9,&H00FFFFFF,&H00100C08,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,135,135,0,1
+Style: Title,DejaVu Sans,82,&H0092CDE9,&H00FFFFFF,&H00100C08,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,5,120,120,0,1
+Style: Brand,DejaVu Sans,30,&H00E1E9EB,&H00FFFFFF,&H00100C08,&H80000000,0,0,0,0,100,100,1,0,1,2,1,5,100,100,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:13.58,Brand,,0,0,0,,{\an8\pos(540,135)}Fikr_e_Akhirat_77
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,{\fad(120,250)\pos(540,840)}KUMHAR KA\NTOOTA GHARA
+Dialogue: 2,0:01:10.88,0:01:13.58,Title,,0,0,0,,{\fad(250,100)\fs44\pos(540,830)}Fikr_e_Akhirat_77\N{\fs64}Subscribe karo
+Dialogue: 1,0:00:00.00,0:00:02.78,Caption,,0,0,0,,{\pos(540,1370)}{\k22}Ek {\k38}kumhar {\k16}ki {\k36}kahani {\k166}suniye.
+Dialogue: 1,0:00:02.78,0:00:04.50,Caption,,0,0,0,,{\pos(540,1370)}{\k52}Shehar {\k14}ke {\k50}kinare {\k26}ek {\k30}buzurg
+Dialogue: 1,0:00:04.50,0:00:06.24,Caption,,0,0,0,,{\pos(540,1370)}{\k38}kumhar {\k28}rehte {\k52}the {\k44}jin ka {\k12}naam
+Dialogue: 1,0:00:06.24,0:00:08.36,Caption,,0,0,0,,{\pos(540,1370)}{\k36}Chachu {\k98}tha. {\k18}Un {\k16}ke {\k32}haath {\k12}mein
+Dialogue: 1,0:00:08.36,0:00:10.54,Caption,,0,0,0,,{\pos(540,1370)}{\k54}itni {\k40}mitti {\k14}ki {\k46}khushboo {\k64}thi
+Dialogue: 1,0:00:10.54,0:00:12.32,Caption,,0,0,0,,{\pos(540,1370)}{\k18}ke {\k46}door {\k20}se {\k36}pehchan {\k28}lete {\k30}the
+Dialogue: 1,0:00:12.32,0:00:13.70,Caption,,0,0,0,,{\pos(540,1370)}{\k18}ke {\k38}kaun {\k16}sa {\k32}matka {\k22}kis {\k12}ne
+Dialogue: 1,0:00:13.70,0:00:16.02,Caption,,0,0,0,,{\pos(540,1370)}{\k132}banaya. {\k52}Ek {\k16}din {\k18}ek {\k14}nau
+Dialogue: 1,0:00:16.02,0:00:17.00,Caption,,0,0,0,,{\pos(540,1370)}{\k26}jawan {\k10}un {\k10}ke {\k20}paas {\k22}aaya {\k10}aur
+Dialogue: 1,0:00:17.00,0:00:19.18,Caption,,0,0,0,,{\pos(540,1370)}{\k140}poochha, {\k52}Chacha {\k26}aap
+Dialogue: 1,0:00:19.18,0:00:20.92,Caption,,0,0,0,,{\pos(540,1370)}{\k56}itne {\k34}sabr {\k16}se {\k20}kaam {\k22}kyun {\k26}karte
+Dialogue: 1,0:00:20.92,0:00:22.50,Caption,,0,0,0,,{\pos(540,1370)}{\k20}hain? {\k66}Har {\k26}matka {\k16}ek {\k18}baar {\k12}mein
+Dialogue: 1,0:00:22.50,0:00:24.04,Caption,,0,0,0,,{\pos(540,1370)}{\k22}achha {\k20}kyun {\k10}nahi {\k102}banta?
+Dialogue: 1,0:00:24.04,0:00:25.88,Caption,,0,0,0,,{\pos(540,1370)}{\k52}Chachu {\k78}muskuraye {\k34}aur {\k20}unhein
+Dialogue: 1,0:00:25.88,0:00:27.68,Caption,,0,0,0,,{\pos(540,1370)}{\k12}ek {\k38}matka {\k40}dikhaya {\k66}jo {\k24}shayad
+Dialogue: 1,0:00:27.68,0:00:29.24,Caption,,0,0,0,,{\pos(540,1370)}{\k26}kabhi {\k24}pehle {\k22}kaam {\k12}ka {\k52}tha. {\k20}Us
+Dialogue: 1,0:00:29.24,0:00:31.12,Caption,,0,0,0,,{\pos(540,1370)}{\k10}mein {\k54}chhoti si {\k28}darar {\k96}thi.
+Dialogue: 1,0:00:31.12,0:00:33.28,Caption,,0,0,0,,{\pos(540,1370)}{\k38}Chachu {\k8}ne {\k56}kaha, {\k78}Yeh {\k36}matka
+Dialogue: 1,0:00:33.28,0:00:34.54,Caption,,0,0,0,,{\pos(540,1370)}{\k10}main {\k12}ne {\k24}ek {\k18}saal {\k34}pehle {\k28}banaya
+Dialogue: 1,0:00:34.54,0:00:36.18,Caption,,0,0,0,,{\pos(540,1370)}{\k62}tha. {\k26}Jab {\k14}main {\k10}ne {\k12}ise {\k40}pakaya,
+Dialogue: 1,0:00:36.18,0:00:37.78,Caption,,0,0,0,,{\pos(540,1370)}{\k76}tab {\k12}hi {\k24}mujhe {\k14}pata {\k18}chal {\k16}gaya
+Dialogue: 1,0:00:37.78,0:00:39.90,Caption,,0,0,0,,{\pos(540,1370)}{\k18}ke {\k44}mitti {\k30}thori {\k38}geeli {\k82}thi.
+Dialogue: 1,0:00:39.90,0:00:41.06,Caption,,0,0,0,,{\pos(540,1370)}{\k26}Main {\k16}ne {\k16}ise {\k40}phenka {\k18}nahi
+Dialogue: 1,0:00:41.06,0:00:43.36,Caption,,0,0,0,,{\pos(540,1370)}{\k80}diya. {\k88}Main {\k14}ne {\k48}sabr
+Dialogue: 1,0:00:43.36,0:00:44.96,Caption,,0,0,0,,{\pos(540,1370)}{\k30}kiya {\k52}aur {\k42}dobara {\k20}bana {\k16}kar
+Dialogue: 1,0:00:44.96,0:00:46.82,Caption,,0,0,0,,{\pos(540,1370)}{\k96}dekha. {\k26}Nau {\k24}jawan {\k12}ne {\k28}poochha,
+Dialogue: 1,0:00:46.82,0:00:49.10,Caption,,0,0,0,,{\pos(540,1370)}{\k74}To {\k26}phir {\k24}ab {\k22}woh {\k42}kaam {\k14}ka {\k26}kyun
+Dialogue: 1,0:00:49.10,0:00:50.76,Caption,,0,0,0,,{\pos(540,1370)}{\k72}nahi? {\k56}Chachu {\k8}ne {\k30}kaha,
+Dialogue: 1,0:00:50.76,0:00:53.22,Caption,,0,0,0,,{\pos(540,1370)}{\k88}Kaam {\k20}ka {\k84}hai, {\k28}bas {\k26}ab
+Dialogue: 1,0:00:53.22,0:00:54.60,Caption,,0,0,0,,{\pos(540,1370)}{\k18}yeh {\k34}sirf {\k38}pani {\k30}rakhne {\k18}ke liye
+Dialogue: 1,0:00:54.60,0:00:56.32,Caption,,0,0,0,,{\pos(540,1370)}{\k16}nahi, {\k74}balke {\k56}sajawat {\k26}ke liye
+Dialogue: 1,0:00:56.32,0:00:58.30,Caption,,0,0,0,,{\pos(540,1370)}{\k28}rakha {\k84}hai. {\k56}Zindagi {\k10}mein {\k20}bhi
+Dialogue: 1,0:00:58.30,0:01:00.00,Caption,,0,0,0,,{\pos(540,1370)}{\k26}aisa {\k24}hota {\k20}hai. {\k60}Jo {\k40}girta
+Dialogue: 1,0:01:00.00,0:01:01.84,Caption,,0,0,0,,{\pos(540,1370)}{\k22}rahe, {\k34}woh {\k34}khatam {\k24}nahi {\k70}hota,
+Dialogue: 1,0:01:01.84,0:01:03.08,Caption,,0,0,0,,{\pos(540,1370)}{\k26}woh {\k10}sirf {\k24}apni {\k38}shakal {\k26}badal
+Dialogue: 1,0:01:03.08,0:01:05.20,Caption,,0,0,0,,{\pos(540,1370)}{\k30}leta {\k20}hai. {\k108}Sabaq {\k22}yeh {\k32}hai
+Dialogue: 1,0:01:05.20,0:01:07.12,Caption,,0,0,0,,{\pos(540,1370)}{\k42}ke {\k44}ghalti {\k14}ko {\k58}aakhri {\k34}faisla
+Dialogue: 1,0:01:07.12,0:01:09.40,Caption,,0,0,0,,{\pos(540,1370)}{\k24}mat {\k46}samajhiye. {\k76}Sabr {\k42}aur {\k40}sahi
+Dialogue: 1,0:01:09.40,0:01:11.30,Caption,,0,0,0,,{\pos(540,1370)}{\k26}tarah {\k52}dobara {\k42}koshish {\k12}se {\k58}har
+Dialogue: 1,0:01:11.30,0:01:12.96,Caption,,0,0,0,,{\pos(540,1370)}{\k38}toota {\k18}hua {\k38}hissa {\k32}phir {\k16}se {\k24}kaam
+Dialogue: 1,0:01:12.96,0:01:13.58,Caption,,0,0,0,,{\pos(540,1370)}{\k10}ka {\k12}ban {\k32}sakta {\k8}hai.
