@@ -1,0 +1,37 @@
+name: Render story 25 local clips
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: story-25-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install pillow
+      - name: Render local committed footage
+        run: python kahani/render25.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kahani-story-25
+          path: |
+            shorts/kahani-short-25*
+            shorts/review-25/
+            kahani/export-25.json
+            kahani/loudness-25.json
+      - name: Persist output and edit files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add shorts/kahani-short-25.mp4 shorts/kahani-short-25-cover.png shorts/review-25 kahani/captions-25.ass kahani/captions-25.srt kahani/transcription-25.txt kahani/edit-25.json kahani/export-25.json kahani/loudness-25.json kahani/boundary-review/25-start-check.mp3 kahani/boundary-review/25-end-check.mp3
+          git diff --cached --quiet || git commit -m 'Render story 25 from committed licensed footage'
+          git pull --rebase origin main
+          git push origin HEAD:main
