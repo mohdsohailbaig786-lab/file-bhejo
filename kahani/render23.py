@@ -46,7 +46,7 @@ def measure(path):
  r=cap(['ffmpeg','-hide_banner','-i',str(path),'-af','loudnorm=I=-14:TP=-1.5:LRA=7:print_format=json','-f','null','-'])
  return json.loads(re.findall(r'{[^{}]+}',r.stderr)[-1])
 m=measure(base)
-norm=f"loudnorm=I=-14:TP=-2:LRA=7:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,aresample=192000,alimiter=limit=0.6:level=false:attack=5:release=50,aresample=48000,afade=t=in:d=0.02,afade=t=out:st={D-0.03}:d=0.03"
+norm=f"loudnorm=I=-14:TP=-2:LRA=7:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,aresample=192000,alimiter=limit=0.6:level=false:attack=5:release=50,aresample=48000,volume=2dB,afade=t=in:d=0.02,afade=t=out:st={D-0.03}:d=0.03"
 target=out/'kahani-short-23.mp4'
 ff('-i',base,'-c:v','copy','-af',norm,'-c:a','aac','-b:a','128k','-ar',48000,'-t',D,'-movflags','+faststart',target)
 (root/'loudness-23.json').write_text(json.dumps(measure(target),indent=2))
