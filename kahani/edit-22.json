@@ -1,0 +1,167 @@
+{
+  "story": 22,
+  "title": "Farhan: waqt ki qadr",
+  "source_start": 2139.5,
+  "source_end": 2197.85,
+  "phrases": [
+    [
+      0,
+      2.25,
+      "Ab waqt ki qeemat ke bare mein ek kahani."
+    ],
+    [
+      2.25,
+      4.97,
+      "Farhan ek daftar mein kaam karta tha"
+    ],
+    [
+      4.97,
+      7.71,
+      "aur us ke paas har din aath ghante the."
+    ],
+    [
+      7.71,
+      8.97,
+      "Lekin woh aksar kehta tha"
+    ],
+    [
+      8.97,
+      10.39,
+      "mere paas waqt nahi hai."
+    ],
+    [
+      10.39,
+      12.65,
+      "Woh subah ki chai pe ghanta guzarta"
+    ],
+    [
+      12.65,
+      15.03,
+      "phir mobile par ghanton scroll karta"
+    ],
+    [
+      15.03,
+      18.17,
+      "aur shaam ko thak kar sab kuch kal par chhor deta."
+    ],
+    [
+      18.17,
+      20.59,
+      "Ek din us ke boss ne use ek chhoti si ghari di."
+    ],
+    [
+      20.59,
+      21.95,
+      "Boss ne kaha"
+    ],
+    [
+      21.95,
+      23.93,
+      "is mein ek hafte ka hisaab likho"
+    ],
+    [
+      23.93,
+      26.81,
+      "ke tum apna waqt kahan guzar rahe ho."
+    ],
+    [
+      26.81,
+      28.43,
+      "Farhan ne pehle to bahana banaya"
+    ],
+    [
+      28.43,
+      30.49,
+      "lekin phir us ne sach likhna shuru kiya."
+    ],
+    [
+      30.49,
+      31.93,
+      "Us ne dekha"
+    ],
+    [
+      31.93,
+      35.03,
+      "ke roz ke do ghante bekaar ki cheezon mein jate hain."
+    ],
+    [
+      35.03,
+      37.31,
+      "Us ne ek chhota sa badlav kiya."
+    ],
+    [
+      37.31,
+      39.35,
+      "Woh bekaar ke do ghanton mein se"
+    ],
+    [
+      39.35,
+      40.85,
+      "ek ghanta seekhne mein lagane laga."
+    ],
+    [
+      40.85,
+      42.91,
+      "Pehle hafte mein us ne"
+    ],
+    [
+      42.91,
+      44.91,
+      "ek nayi zubaan ke kuch lafz yaad kiye."
+    ],
+    [
+      44.91,
+      46.43,
+      "Teen mahine baad"
+    ],
+    [
+      46.43,
+      48.61,
+      "woh ek behtar kaam par tha."
+    ],
+    [
+      48.61,
+      49.87,
+      "Sabaq yeh hai ke"
+    ],
+    [
+      49.87,
+      51.69,
+      "waqt sab ke paas barabar hota hai"
+    ],
+    [
+      51.69,
+      53.81,
+      "lekin us ka hisaab sab nahi rakhte."
+    ],
+    [
+      53.81,
+      56.17,
+      "Jo log apne waqt ka hisaab rakhte hain"
+    ],
+    [
+      56.17,
+      58.35,
+      "woh zindagi mein sab se aage nikalte hain."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-22/story-22-clock.mp4",
+    "assets": [
+      {
+        "file": "story-22-clock.mp4",
+        "url": "https://www.pexels.com/video/racking-focus-on-an-old-clock-4169072/"
+      },
+      {
+        "file": "story-22-coffee.mp4",
+        "url": "https://www.pexels.com/video/close-up-view-of-a-coffee-in-a-cup-4975681/"
+      },
+      {
+        "file": "story-22-writing.mp4",
+        "url": "https://www.pexels.com/video/close-up-view-of-a-person-writing-notes-on-her-notebook-6929056/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative time, break and writing footage; not actual Farhan. Coffee stands for a break, not literal chai. Notebook theme text is unrelated and blurred. All stock audio removed; original narration bed retained."
+  }
+}

@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.25,Default,,0,0,0,,{\kf225}Ab waqt ki qeemat ke bare\Nmein ek kahani.
+Dialogue: 1,0:00:02.25,0:00:04.97,Default,,0,0,0,,{\kf272}Farhan ek daftar mein kaam\Nkarta tha
+Dialogue: 1,0:00:04.97,0:00:07.71,Default,,0,0,0,,{\kf274}aur us ke paas har din aath\Nghante the.
+Dialogue: 1,0:00:07.71,0:00:08.97,Default,,0,0,0,,{\kf126}Lekin woh aksar kehta tha
+Dialogue: 1,0:00:08.97,0:00:10.39,Default,,0,0,0,,{\kf142}mere paas waqt nahi hai.
+Dialogue: 1,0:00:10.39,0:00:12.65,Default,,0,0,0,,{\kf226}Woh subah ki chai pe ghanta\Nguzarta
+Dialogue: 1,0:00:12.65,0:00:15.03,Default,,0,0,0,,{\kf238}phir mobile par ghanton\Nscroll karta
+Dialogue: 1,0:00:15.03,0:00:18.17,Default,,0,0,0,,{\kf314}aur shaam ko thak kar sab\Nkuch kal par chhor deta.
+Dialogue: 1,0:00:18.17,0:00:20.59,Default,,0,0,0,,{\kf242}Ek din us ke boss ne use ek\Nchhoti si ghari di.
+Dialogue: 1,0:00:20.59,0:00:21.95,Default,,0,0,0,,{\kf136}Boss ne kaha
+Dialogue: 1,0:00:21.95,0:00:23.93,Default,,0,0,0,,{\kf198}is mein ek hafte ka hisaab\Nlikho
+Dialogue: 1,0:00:23.93,0:00:26.81,Default,,0,0,0,,{\kf288}ke tum apna waqt kahan guzar\Nrahe ho.
+Dialogue: 1,0:00:26.81,0:00:28.43,Default,,0,0,0,,{\kf162}Farhan ne pehle to bahana\Nbanaya
+Dialogue: 1,0:00:28.43,0:00:30.49,Default,,0,0,0,,{\kf206}lekin phir us ne sach likhna\Nshuru kiya.
+Dialogue: 1,0:00:30.49,0:00:31.93,Default,,0,0,0,,{\kf144}Us ne dekha
+Dialogue: 1,0:00:31.93,0:00:35.03,Default,,0,0,0,,{\kf310}ke roz ke do ghante bekaar\Nki cheezon mein jate hain.
+Dialogue: 1,0:00:35.03,0:00:37.31,Default,,0,0,0,,{\kf228}Us ne ek chhota sa badlav\Nkiya.
+Dialogue: 1,0:00:37.31,0:00:39.35,Default,,0,0,0,,{\kf204}Woh bekaar ke do ghanton\Nmein se
+Dialogue: 1,0:00:39.35,0:00:40.85,Default,,0,0,0,,{\kf150}ek ghanta seekhne mein\Nlagane laga.
+Dialogue: 1,0:00:40.85,0:00:42.91,Default,,0,0,0,,{\kf206}Pehle hafte mein us ne
+Dialogue: 1,0:00:42.91,0:00:44.91,Default,,0,0,0,,{\kf200}ek nayi zubaan ke kuch lafz\Nyaad kiye.
+Dialogue: 1,0:00:44.91,0:00:46.43,Default,,0,0,0,,{\kf152}Teen mahine baad
+Dialogue: 1,0:00:46.43,0:00:48.61,Default,,0,0,0,,{\kf218}woh ek behtar kaam par tha.
+Dialogue: 1,0:00:48.61,0:00:49.87,Default,,0,0,0,,{\kf126}Sabaq yeh hai ke
+Dialogue: 1,0:00:49.87,0:00:51.69,Default,,0,0,0,,{\kf182}waqt sab ke paas barabar\Nhota hai
+Dialogue: 1,0:00:51.69,0:00:53.81,Default,,0,0,0,,{\kf212}lekin us ka hisaab sab nahi\Nrakhte.
+Dialogue: 1,0:00:53.81,0:00:56.17,Default,,0,0,0,,{\kf236}Jo log apne waqt ka hisaab\Nrakhte hain
+Dialogue: 1,0:00:56.17,0:00:58.35,Default,,0,0,0,,{\kf218}woh zindagi mein sab se aage\Nnikalte hain.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,FARHAN:\NWAQT KI QADR
+Dialogue: 2,0:00:55.65,0:00:58.35,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
