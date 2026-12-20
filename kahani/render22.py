@@ -28,7 +28,7 @@ sequence=[0,2,0,1,0,0,0,2,2,2,0,2,2,2,0,0,2,0,0]
 for i,n in enumerate(sequence):
  clip=cache/f'scene{i}.mp4'
  vf="scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,format=yuv420p"
- if n==2:vf+=',gblur=sigma=3'
+ if n==2:vf+=',setpts=1.5*PTS,gblur=sigma=12,fps=30'
  ff('-stream_loop',-1,'-i',files[n],'-t',3.6,'-an','-vf',vf,'-c:v','libx264','-preset','fast','-crf',23,clip);clips.append(clip)
 args=[]
 for c in clips:args+=['-i',c]
