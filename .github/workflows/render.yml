@@ -145,9 +145,12 @@ jobs:
           LAST: ${{ inputs.last }}
         run: python kahani/render.py --first "$FIRST" --last "$LAST"
       - name: Measure final audio and extract review frames
+        env:
+          FIRST: ${{ inputs.first }}
+          LAST: ${{ inputs.last }}
         run: |
           python - <<'PY'
-          import json,subprocess,re,pathlib,csv
+          import json,subprocess,re,pathlib,csv,os
           P=pathlib.Path
           for e in json.load(open('kahani/edits.json')):
               n=e['number']; stem=f'{n:02d}'; d=e['end']-e['start']; short=d<180
@@ -156,6 +159,11 @@ jobs:
               dest=P('kahani/review')/stem;dest.mkdir(parents=True,exist_ok=True)
               def run(args):
                   return subprocess.run(args,check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True)
+              for label,s in [('title',0.7),('middle',d/2),('middle2',d*0.72),('end',d-1.2)]:
+                  target=dest/(label+'.png')
+                  if not target.exists() or int(os.environ['FIRST'])<=n<=int(os.environ['LAST']):
+                      run(['ffmpeg','-loglevel','error','-y','-ss',str(s),'-i',str(f),'-frames:v','1',str(target)])
+              if not int(os.environ['FIRST'])<=n<=int(os.environ['LAST']) and (dest/'qa.json').exists(): continue
               result=run(['ffmpeg','-hide_banner','-i',str(f),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
               levels=json.loads(re.findall(r'\{[^{}]+\}',result.stderr)[-1])
               detect=run(['ffmpeg','-hide_banner','-i',str(f),'-vf','blackdetect=d=0.1:pix_th=0.02,freezedetect=n=-60dB:d=2','-an','-f','null','-'])
@@ -163,8 +171,6 @@ jobs:
                   run(['ffmpeg','-loglevel','error','-y','-sseof','-12','-i',str(f),'-vn','-c:a','libmp3lame','-b:a','64k',str(dest/'export-audio-tail.mp3')])
               qa=dict(story=n,final_integrated_lufs=levels['input_i'],final_true_peak_dbfs=levels['input_tp'],decode_ok=True,detector_events=[s for s in detect.stderr.splitlines() if 'black_start:' in s or 'freeze_start:' in s or 'freeze_end:' in s],human_review='Pending screenshots and full export review')
               (dest/'qa.json').write_text(json.dumps(qa,indent=2))
-              for label,s in [('title',0.7),('middle',d/2),('end',d-1.2)]:
-                  run(['ffmpeg','-loglevel','error','-y','-ss',str(s),'-i',str(f),'-frames:v','1',str(dest/(label+'.png'))])
               srt=P(f'kahani/captions-{stem}.srt').read_text()
               cues=[]
               def sec(s):
