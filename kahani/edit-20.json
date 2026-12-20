@@ -1,0 +1,197 @@
+{
+  "story": 20,
+  "title": "Saeed ki imandari",
+  "channel": "Fikr_e_Akhirat_77",
+  "source_start": 2014.73,
+  "source_end": 2078.05,
+  "boundary_status": "PENDING padded-tail review; final hai not yet confirmed in cut",
+  "phrases": [
+    [
+      0,
+      1.26,
+      "Ab ek kahani Saeed ki,"
+    ],
+    [
+      1.26,
+      3.92,
+      "jo ek chhoti si kirana dukan chalata tha."
+    ],
+    [
+      4.46,
+      5.7,
+      "Mohalle ke log use ek"
+    ],
+    [
+      5.7,
+      7.26,
+      "sachcha aadmi kehte the."
+    ],
+    [
+      7.26,
+      9.5,
+      "Woh kisi se zyada munafa nahi leta tha,"
+    ],
+    [
+      9.5,
+      12.16,
+      "aur har cheez ka hisaab saaf rakhta tha."
+    ],
+    [
+      12.16,
+      13.9,
+      "Ek din ek bachcha dukan par aaya"
+    ],
+    [
+      13.9,
+      15.64,
+      "aur ek sau rupaye ka note de kar"
+    ],
+    [
+      15.64,
+      16.94,
+      "do sau rupaye ka samaan liya."
+    ],
+    [
+      16.94,
+      19.48,
+      "Bachcha jaldi mein baqi paise le kar bhaag gaya."
+    ],
+    [
+      20.04,
+      21.48,
+      "Saeed ne dekha ke bachche ne"
+    ],
+    [
+      21.48,
+      22.5,
+      "zyada paise le liye hain."
+    ],
+    [
+      22.5,
+      23.94,
+      "Dukan mein koi nahi tha."
+    ],
+    [
+      24.3,
+      25.46,
+      "Kuch der woh khamosh raha."
+    ],
+    [
+      25.46,
+      27.34,
+      "Phir us ne apne dil se poochha,"
+    ],
+    [
+      27.34,
+      29.38,
+      "kya yeh meri zimmedari nahi hai"
+    ],
+    [
+      29.38,
+      31.5,
+      "ke main ise sahi baqi wapas karoon?"
+    ],
+    [
+      31.5,
+      33.18,
+      "Us ne bachche ko dhoonda"
+    ],
+    [
+      33.18,
+      34.42,
+      "aur us ka kaam poora kiya."
+    ],
+    [
+      35.02,
+      36.3,
+      "Bachcha bohat hairan hua."
+    ],
+    [
+      36.3,
+      37.88,
+      "Us ne kaha, chacha, aap ne"
+    ],
+    [
+      37.88,
+      39.88,
+      "to mujhe zyada paise wapas kiye the."
+    ],
+    [
+      40.36,
+      42,
+      "Saeed ne muskura kar kaha,"
+    ],
+    [
+      42,
+      43.6,
+      "beta, aap ke paise bhi"
+    ],
+    [
+      43.6,
+      44.78,
+      "aap ke haq mein honge"
+    ],
+    [
+      44.78,
+      46.68,
+      "aur mere paise mere haq mein."
+    ],
+    [
+      46.68,
+      48.74,
+      "Un ko sahi rakhna hi asli kamai hai."
+    ],
+    [
+      49.36,
+      50.8,
+      "Sabaq yeh hai ke"
+    ],
+    [
+      50.8,
+      52.32,
+      "kirdar ki asli pehchan"
+    ],
+    [
+      52.32,
+      53.66,
+      "chhoti cheezon mein hoti hai."
+    ],
+    [
+      53.66,
+      55.66,
+      "Woh asal ghar mein aur"
+    ],
+    [
+      55.66,
+      57.26,
+      "akela hone par bhi nazar aati hai."
+    ],
+    [
+      57.26,
+      58.96,
+      "Sachchai aur imandari"
+    ],
+    [
+      58.96,
+      60.62,
+      "waqti nuqsan de sakti hai,"
+    ],
+    [
+      60.62,
+      62.02,
+      "lekin wohi aap ki"
+    ],
+    [
+      62.02,
+      63.32,
+      "izzat ki bunyad banti"
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-19/853782-hd_1280_720_30fps.mp4",
+    "source": "https://www.pexels.com/video/blurry-footage-of-people-inside-a-grocery-store-853782/",
+    "license": "https://www.pexels.com/license/",
+    "fallback": "Original symbolic notes and ledger; cash clip 6700265 could not be downloaded by direct CDN or selected-size route. Do not use stale grocery download as cash footage."
+  },
+  "transcription_note": "Faithful narration preserves the spoken 100/200 rupee inconsistency. Listening verification is required for final timing."
+}
