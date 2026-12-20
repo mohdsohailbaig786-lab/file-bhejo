@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,DejaVu Sans,64,&H0092CDE9,&H00FFFFFF,&H00100C08,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,5,135,135,0,1
+Style: Title,DejaVu Sans,82,&H0092CDE9,&H00FFFFFF,&H00100C08,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,5,120,120,0,1
+Style: Brand,DejaVu Sans,30,&H00E1E9EB,&H00FFFFFF,&H00100C08,&H80000000,0,0,0,0,100,100,1,0,1,2,1,5,100,100,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:13.82,Brand,,0,0,0,,{\an8\pos(540,135)}Fikr_e_Akhirat_77
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,{\fad(120,250)\pos(540,840)}ZOYA KI\NHIMMAT
+Dialogue: 2,0:01:11.12,0:01:13.82,Title,,0,0,0,,{\fad(250,100)\fs44\pos(540,830)}Fikr_e_Akhirat_77\N{\fs64}Subscribe karo
+Dialogue: 1,0:00:00.12,0:00:02.28,Caption,,0,0,0,,{\pos(540,1370)}{\k48}kahani {\k62}jo {\k12}ek {\k40}larki {\k38}Zoya {\k16}ki
+Dialogue: 1,0:00:02.28,0:00:04.34,Caption,,0,0,0,,{\pos(540,1370)}{\k90}hai. {\k52}Zoya {\k16}ke {\k32}walid {\k16}ka
+Dialogue: 1,0:00:04.34,0:00:06.32,Caption,,0,0,0,,{\pos(540,1370)}{\k44}inteqal {\k26}tab {\k22}hua {\k50}jab {\k30}woh {\k26}sirf
+Dialogue: 1,0:00:06.32,0:00:08.40,Caption,,0,0,0,,{\pos(540,1370)}{\k34}das {\k24}saal {\k16}ki {\k94}thi. {\k26}Ghar {\k14}ki
+Dialogue: 1,0:00:08.40,0:00:09.82,Caption,,0,0,0,,{\pos(540,1370)}{\k48}zimmedari {\k46}achanak {\k12}us {\k14}ki {\k22}maa
+Dialogue: 1,0:00:09.82,0:00:11.40,Caption,,0,0,0,,{\pos(540,1370)}{\k12}ke {\k34}kandhon {\k12}par {\k10}aa {\k90}gayi.
+Dialogue: 1,0:00:11.40,0:00:12.70,Caption,,0,0,0,,{\pos(540,1370)}{\k52}Maa ne {\k36}Lahore {\k20}ki {\k22}ek
+Dialogue: 1,0:00:12.70,0:00:14.32,Caption,,0,0,0,,{\pos(540,1370)}{\k68}chhoti si {\k44}silai {\k12}ki {\k38}dukan
+Dialogue: 1,0:00:14.32,0:00:16.04,Caption,,0,0,0,,{\pos(540,1370)}{\k16}mein {\k32}kaam {\k22}shuru {\k76}kiya {\k26}aur
+Dialogue: 1,0:00:16.04,0:00:17.86,Caption,,0,0,0,,{\pos(540,1370)}{\k26}raat {\k16}ko {\k22}ghar {\k42}par {\k52}kapre {\k24}seeti
+Dialogue: 1,0:00:17.86,0:00:19.78,Caption,,0,0,0,,{\pos(540,1370)}{\k70}thi. {\k52}Zoya {\k10}ne {\k28}school {\k32}jaana
+Dialogue: 1,0:00:19.78,0:00:21.40,Caption,,0,0,0,,{\pos(540,1370)}{\k22}band {\k24}nahi {\k24}kiya, {\k52}lekin {\k40}har
+Dialogue: 1,0:00:21.40,0:00:23.06,Caption,,0,0,0,,{\pos(540,1370)}{\k34}shaam {\k50}woh {\k30}maa {\k16}ka {\k36}haath
+Dialogue: 1,0:00:23.06,0:00:25.36,Caption,,0,0,0,,{\pos(540,1370)}{\k30}batati {\k80}thi. {\k52}Zoya {\k16}ko {\k34}kai {\k18}baar
+Dialogue: 1,0:00:25.36,0:00:27.06,Caption,,0,0,0,,{\pos(540,1370)}{\k34}lagta {\k14}tha {\k16}ke {\k50}yeh {\k14}sab {\k42}kitna
+Dialogue: 1,0:00:27.06,0:00:29.04,Caption,,0,0,0,,{\pos(540,1370)}{\k38}mushkil {\k14}hai. {\k100}Dost {\k18}jab {\k28}khel
+Dialogue: 1,0:00:29.04,0:00:30.52,Caption,,0,0,0,,{\pos(540,1370)}{\k14}ke {\k10}liye {\k38}bulate, {\k44}to {\k14}woh {\k28}kehti
+Dialogue: 1,0:00:30.52,0:00:32.30,Caption,,0,0,0,,{\pos(540,1370)}{\k10}ke {\k26}mujhe {\k34}parhna {\k18}hai. {\k90}Log
+Dialogue: 1,0:00:32.30,0:00:34.18,Caption,,0,0,0,,{\pos(540,1370)}{\k34}kehte {\k20}the {\k46}is {\k38}larki {\k14}ka {\k36}kya
+Dialogue: 1,0:00:34.18,0:00:36.32,Caption,,0,0,0,,{\pos(540,1370)}{\k22}bane {\k50}ga. {\k64}Lekin {\k38}Zoya {\k14}ne {\k26}apne
+Dialogue: 1,0:00:36.32,0:00:37.76,Caption,,0,0,0,,{\pos(540,1370)}{\k16}dil {\k16}mein {\k28}ek {\k32}baat {\k44}likh {\k8}li
+Dialogue: 1,0:00:37.76,0:00:39.84,Caption,,0,0,0,,{\pos(540,1370)}{\k22}thi. {\k92}Mujhe {\k36}aisi {\k40}zindagi {\k18}nahi
+Dialogue: 1,0:00:39.84,0:00:41.84,Caption,,0,0,0,,{\pos(540,1370)}{\k48}chahiye {\k18}jo {\k42}sirf {\k52}guzar {\k40}jaye.
+Dialogue: 1,0:00:41.84,0:00:43.80,Caption,,0,0,0,,{\pos(540,1370)}{\k78}Mujhe {\k28}aisi {\k34}zindagi {\k56}chahiye
+Dialogue: 1,0:00:43.80,0:00:46.04,Caption,,0,0,0,,{\pos(540,1370)}{\k24}jo {\k28}kisi {\k12}ki {\k40}madad {\k42}kare. {\k78}Woh
+Dialogue: 1,0:00:46.04,0:00:47.88,Caption,,0,0,0,,{\pos(540,1370)}{\k34}parhti {\k20}rahi. {\k78}Har {\k52}imtehan
+Dialogue: 1,0:00:47.88,0:00:49.58,Caption,,0,0,0,,{\pos(540,1370)}{\k12}mein {\k14}woh {\k42}mehnat {\k32}karti {\k70}rahi.
+Dialogue: 1,0:00:49.58,0:00:50.76,Caption,,0,0,0,,{\pos(540,1370)}{\k48}Aakhir {\k24}mein {\k34}us {\k12}ne
+Dialogue: 1,0:00:50.76,0:00:52.76,Caption,,0,0,0,,{\pos(540,1370)}{\k58}scholarship {\k32}hasil {\k16}ki {\k64}aur {\k30}aaj
+Dialogue: 1,0:00:52.76,0:00:54.24,Caption,,0,0,0,,{\pos(540,1370)}{\k38}woh {\k14}ek {\k30}school {\k14}mein {\k40}bachon {\k12}ko
+Dialogue: 1,0:00:54.24,0:00:56.00,Caption,,0,0,0,,{\pos(540,1370)}{\k50}parhati {\k14}hai, {\k70}jin {\k10}mein {\k32}aksar
+Dialogue: 1,0:00:56.00,0:00:57.14,Caption,,0,0,0,,{\pos(540,1370)}{\k14}woh {\k28}bache {\k26}hote {\k8}hain {\k38}jo
+Dialogue: 1,0:00:57.14,0:00:58.48,Caption,,0,0,0,,{\pos(540,1370)}{\k58}ghareebi {\k12}se {\k22}guzar {\k20}rahe {\k22}hote
+Dialogue: 1,0:00:58.48,0:01:00.44,Caption,,0,0,0,,{\pos(540,1370)}{\k16}hain. {\k128}Sabaq {\k18}yeh {\k18}hai {\k16}ke
+Dialogue: 1,0:01:00.44,0:01:02.16,Caption,,0,0,0,,{\pos(540,1370)}{\k98}mushkil {\k46}halaat {\k12}aap {\k16}ka
+Dialogue: 1,0:01:02.16,0:01:03.60,Caption,,0,0,0,,{\pos(540,1370)}{\k54}mustaqbil {\k32}tay {\k22}nahi {\k36}karte.
+Dialogue: 1,0:01:03.60,0:01:05.90,Caption,,0,0,0,,{\pos(540,1370)}{\k90}Aap {\k20}ka {\k62}faisla {\k28}aur {\k14}aap {\k16}ka
+Dialogue: 1,0:01:05.90,0:01:07.16,Caption,,0,0,0,,{\pos(540,1370)}{\k32}sabr {\k22}tay {\k32}karta {\k12}hai {\k14}ke {\k14}aap
+Dialogue: 1,0:01:07.16,0:01:09.04,Caption,,0,0,0,,{\pos(540,1370)}{\k36}kahan {\k14}tak {\k28}jayein {\k72}ge {\k22}aur {\k16}jab
+Dialogue: 1,0:01:09.04,0:01:10.22,Caption,,0,0,0,,{\pos(540,1370)}{\k10}aap {\k28}kisi {\k20}aur {\k24}ke liye {\k36}roshni
+Dialogue: 1,0:01:10.22,0:01:11.96,Caption,,0,0,0,,{\pos(540,1370)}{\k32}bante {\k12}hain {\k14}to {\k62}aap {\k18}ki {\k36}apni
+Dialogue: 1,0:01:11.96,0:01:13.70,Caption,,0,0,0,,{\pos(540,1370)}{\k56}roshni {\k30}aur {\k24}bhi {\k24}tez {\k12}ho {\k28}jaati
+Dialogue: 1,0:01:13.70,0:01:13.82,Caption,,0,0,0,,{\pos(540,1370)}{\k12}hai.
