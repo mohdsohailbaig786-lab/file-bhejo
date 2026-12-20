@@ -1,0 +1,28 @@
+name: Review story 20 ending
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: kahani-render
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Prepare uncut story transition
+        run: |
+          mkdir -p kahani/boundary-review
+          ffmpeg -v error -y -i uploads/me.mp3 -ac 1 -ar 48000 /tmp/source.wav
+          ffmpeg -v error -y -ss 2071.73 -i /tmp/source.wav -t 12 kahani/boundary-review/story-20-transition.wav
+          printf '%s
+' 'Source excerpt begins at 2071.730 seconds and lasts 12 seconds. Draft story-20 boundary 2078.050 is local 6.320. This is listening evidence, not an approved cut.' > kahani/boundary-review/story-20-transition.txt
+      - name: Persist boundary evidence
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add kahani/boundary-review/story-20-transition.*
+          git diff --staged --quiet || git commit -m 'Prepare uncut story 20 transition for listening review'
+          git pull --rebase origin main
+          git push
