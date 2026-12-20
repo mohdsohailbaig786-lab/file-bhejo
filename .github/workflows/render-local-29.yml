@@ -1,0 +1,39 @@
+name: Render story 29 local clips
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: story-29-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install pillow
+      - name: Render local committed footage
+        run: |
+          python kahani/render29.py
+          ffmpeg -hide_banner -loglevel error -y -ss 26 -i shorts/kahani-short-28.mp4 -frames:v 1 shorts/review-28/middle-1.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kahani-story-29
+          path: |
+            shorts/kahani-short-29*
+            shorts/review-29/
+            kahani/export-29.json
+            kahani/loudness-29.json
+      - name: Persist output and edit files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898292+github-actions[bot]@users.noreply.github.com'
+          git add shorts/review-28/middle-1.png shorts/kahani-short-29.mp4 shorts/kahani-short-29-cover.png shorts/review-29 kahani/captions-29.ass kahani/captions-29.srt kahani/transcription-29.txt kahani/edit-29.json kahani/export-29.json kahani/loudness-29.json kahani/boundary-review/29-start-check.mp3 kahani/boundary-review/29-end-check.mp3
+          git diff --cached --quiet || git commit -m 'Render story 29 from committed licensed footage'
+          git pull --rebase origin main
+          git push origin HEAD:main
