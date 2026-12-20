@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.66,Default,,0,0,0,,{\kf266}Ab ek kahani Nadia ki jise\Nschool mein
+Dialogue: 1,0:00:02.66,0:00:04.98,Default,,0,0,0,,{\kf232}stage par bolne se bohot darr\Nlagta tha.
+Dialogue: 1,0:00:04.98,0:00:07.94,Default,,0,0,0,,{\kf296}Jab bhi teacher kisi ko class ke\Nsaamne bolne ko kehti,
+Dialogue: 1,0:00:07.94,0:00:11.02,Default,,0,0,0,,{\kf308}Nadia ki hatheliyan paseene se\Nbhar jaati thi.
+Dialogue: 1,0:00:11.02,0:00:14.24,Default,,0,0,0,,{\kf322}Ek din use school ke annual\Nfunction mein
+Dialogue: 1,0:00:14.24,0:00:16.08,Default,,0,0,0,,{\kf184}ek chhoti si speech deni thi.
+Dialogue: 1,0:00:16.08,0:00:18.98,Default,,0,0,0,,{\kf290}Woh raat bhar bistar par\Nkarwatein badalti rahi.
+Dialogue: 1,0:00:18.98,0:00:20.42,Default,,0,0,0,,{\kf144}Us ne sochna shuru kiya,
+Dialogue: 1,0:00:20.70,0:00:22.50,Default,,0,0,0,,{\kf180}main kyun itni kamzor hoon?
+Dialogue: 1,0:00:22.50,0:00:24.34,Default,,0,0,0,,{\kf184}Us ne ek raasta chuna.
+Dialogue: 1,0:00:24.84,0:00:27.80,Default,,0,0,0,,{\kf296}Woh har roz shaam ko ghar ke\Naaine ke saamne
+Dialogue: 1,0:00:27.80,0:00:29.64,Default,,0,0,0,,{\kf184}khari hoti aur apni speech\Nbolti.
+Dialogue: 1,0:00:29.64,0:00:31.88,Default,,0,0,0,,{\kf224}Pehle din us ki awaaz kaanpti\Nthi.
+Dialogue: 1,0:00:31.88,0:00:35.24,Default,,0,0,0,,{\kf336}Doosre hafte mein woh ruk ruk\Nkar bolti thi.
+Dialogue: 1,0:00:35.24,0:00:37.96,Default,,0,0,0,,{\kf272}Teesre hafte mein us ne kaaghaz\Ndekhna chhor diya.
+Dialogue: 1,0:00:37.96,0:00:40.96,Default,,0,0,0,,{\kf300}Us ne apni Ammi ko bhi apne\Nsaamne bitha kar sunaya.
+Dialogue: 1,0:00:40.96,0:00:42.28,Default,,0,0,0,,{\kf132}Ammi ne kaha,
+Dialogue: 1,0:00:42.28,0:00:43.96,Default,,0,0,0,,{\kf168}tum to kamaal bolti ho.
+Dialogue: 1,0:00:44.78,0:00:46.78,Default,,0,0,0,,{\kf200}Function ke din Nadia stage par\Ngayi.
+Dialogue: 1,0:00:46.78,0:00:48.42,Default,,0,0,0,,{\kf164}Us ne do lafz bole,
+Dialogue: 1,0:00:48.42,0:00:49.94,Default,,0,0,0,,{\kf152}phir ek lamha ruki,
+Dialogue: 1,0:00:49.94,0:00:52.92,Default,,0,0,0,,{\kf298}aur phir poori speech bina ruke\Npesh ki.
+Dialogue: 1,0:00:52.92,0:00:55.16,Default,,0,0,0,,{\kf224}Hall mein taaliyan goonj gayi.
+Dialogue: 1,0:00:55.16,0:00:56.70,Default,,0,0,0,,{\kf154}Nadia ne socha,
+Dialogue: 1,0:00:56.70,0:00:58.94,Default,,0,0,0,,{\kf224}jis darr se main itna bhaagti\Nthi,
+Dialogue: 1,0:00:58.94,0:01:00.14,Default,,0,0,0,,{\kf120}woh sirf mere andar tha,
+Dialogue: 1,0:01:00.53,0:01:00.94,Default,,0,0,0,,{\kf41}baahar nahi.
+Dialogue: 1,0:01:01.70,0:01:02.66,Default,,0,0,0,,{\kf96}Sabaq yeh hai
+Dialogue: 1,0:01:02.66,0:01:05.10,Default,,0,0,0,,{\kf244}ke darr aksar sirf ek soch hota\Nhai.
+Dialogue: 1,0:01:05.10,0:01:07.80,Default,,0,0,0,,{\kf270}Use chhota karne ka sab se achha\Ntareeqa hai
+Dialogue: 1,0:01:07.80,0:01:09.80,Default,,0,0,0,,{\kf200}ke aap us ke saamne khare hon
+Dialogue: 1,0:01:09.80,0:01:11.40,Default,,0,0,0,,{\kf160}aur chhote chhote qadam\Nuthayein.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,NADIA:\NSTAGE KE DARR SE AAGE
+Dialogue: 2,0:01:08.70,0:01:11.40,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo

@@ -1,0 +1,188 @@
+{
+  "story": 32,
+  "title": "Nadia: stage ke darr se aage",
+  "source_start": 2753.61,
+  "source_end": 2825.01,
+  "phrases": [
+    [
+      0,
+      2.66,
+      "Ab ek kahani Nadia ki jise school mein"
+    ],
+    [
+      2.66,
+      4.98,
+      "stage par bolne se bohot darr lagta tha."
+    ],
+    [
+      4.98,
+      7.94,
+      "Jab bhi teacher kisi ko class ke saamne bolne ko kehti,"
+    ],
+    [
+      7.94,
+      11.02,
+      "Nadia ki hatheliyan paseene se bhar jaati thi."
+    ],
+    [
+      11.02,
+      14.24,
+      "Ek din use school ke annual function mein"
+    ],
+    [
+      14.24,
+      16.08,
+      "ek chhoti si speech deni thi."
+    ],
+    [
+      16.08,
+      18.98,
+      "Woh raat bhar bistar par karwatein badalti rahi."
+    ],
+    [
+      18.98,
+      20.42,
+      "Us ne sochna shuru kiya,"
+    ],
+    [
+      20.7,
+      22.5,
+      "main kyun itni kamzor hoon?"
+    ],
+    [
+      22.5,
+      24.34,
+      "Us ne ek raasta chuna."
+    ],
+    [
+      24.84,
+      27.8,
+      "Woh har roz shaam ko ghar ke aaine ke saamne"
+    ],
+    [
+      27.8,
+      29.64,
+      "khari hoti aur apni speech bolti."
+    ],
+    [
+      29.64,
+      31.88,
+      "Pehle din us ki awaaz kaanpti thi."
+    ],
+    [
+      31.88,
+      35.24,
+      "Doosre hafte mein woh ruk ruk kar bolti thi."
+    ],
+    [
+      35.24,
+      37.96,
+      "Teesre hafte mein us ne kaaghaz dekhna chhor diya."
+    ],
+    [
+      37.96,
+      40.96,
+      "Us ne apni Ammi ko bhi apne saamne bitha kar sunaya."
+    ],
+    [
+      40.96,
+      42.28,
+      "Ammi ne kaha,"
+    ],
+    [
+      42.28,
+      43.96,
+      "tum to kamaal bolti ho."
+    ],
+    [
+      44.78,
+      46.78,
+      "Function ke din Nadia stage par gayi."
+    ],
+    [
+      46.78,
+      48.42,
+      "Us ne do lafz bole,"
+    ],
+    [
+      48.42,
+      49.94,
+      "phir ek lamha ruki,"
+    ],
+    [
+      49.94,
+      52.92,
+      "aur phir poori speech bina ruke pesh ki."
+    ],
+    [
+      52.92,
+      55.16,
+      "Hall mein taaliyan goonj gayi."
+    ],
+    [
+      55.16,
+      56.7,
+      "Nadia ne socha,"
+    ],
+    [
+      56.7,
+      58.94,
+      "jis darr se main itna bhaagti thi,"
+    ],
+    [
+      58.94,
+      60.14,
+      "woh sirf mere andar tha,"
+    ],
+    [
+      60.53,
+      60.94,
+      "baahar nahi."
+    ],
+    [
+      61.7,
+      62.66,
+      "Sabaq yeh hai"
+    ],
+    [
+      62.66,
+      65.1,
+      "ke darr aksar sirf ek soch hota hai."
+    ],
+    [
+      65.1,
+      67.8,
+      "Use chhota karne ka sab se achha tareeqa hai"
+    ],
+    [
+      67.8,
+      69.8,
+      "ke aap us ke saamne khare hon"
+    ],
+    [
+      69.8,
+      71.4,
+      "aur chhote chhote qadam uthayein."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-23/story-23-microphone.mp4",
+    "assets": [
+      {
+        "file": "kahani/footage/story-23/story-23-microphone.mp4",
+        "url": "https://www.pexels.com/video/professional-microphones-in-a-recording-studio-12330883/"
+      },
+      {
+        "file": "14879057_1920_1080_30fps.mp4",
+        "url": "https://www.pexels.com/video/elegant-empty-concert-hall-interior-view-35122004/",
+        "trim": "Use1.2\u20134.8s only, exclude initial dark lighting change."
+      },
+      {
+        "file": "kahani/footage/story-31/19193293-hd_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/living-room-19193293/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative microphone, empty hall and quiet room; not actual Nadia or school. No recognizable people or religious figures. Original source bed retained, stock audio removed, no added music."
+  }
+}
