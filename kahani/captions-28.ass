@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.40,Default,,0,0,0,,{\kf140}Yeh kahani Asif ki,
+Dialogue: 1,0:00:01.40,0:00:03.66,Default,,0,0,0,,{\kf226}jo ek ghareeb mohalle mein\Nrehta tha.
+Dialogue: 1,0:00:03.66,0:00:06.12,Default,,0,0,0,,{\kf246}Un ke ghar mein bijli aksar\Nnahi hoti thi.
+Dialogue: 1,0:00:06.12,0:00:08.98,Default,,0,0,0,,{\kf286}Asif ko school ki kitabein\Nkhareedne ke liye bhi
+Dialogue: 1,0:00:08.98,0:00:10.88,Default,,0,0,0,,{\kf190}pehle paise jama karne parte\Nthe.
+Dialogue: 1,0:00:10.88,0:00:14.76,Default,,0,0,0,,{\kf388}Woh raat ko gali ke ek lamp\Npost ke neeche baith kar\Nparhta tha.
+Dialogue: 1,0:00:14.76,0:00:17.56,Default,,0,0,0,,{\kf280}Log kehte the is larke ko\Nkya milega?
+Dialogue: 1,0:00:17.56,0:00:20.86,Default,,0,0,0,,{\kf330}Asif ne kabhi behas nahi ki,\Nwoh sirf parhta raha.
+Dialogue: 1,0:00:21.56,0:00:25.56,Default,,0,0,0,,{\kf400}Matric ke imtihan mein us ne\Napne school mein sab se\Nzyada number hasil kiye.
+Dialogue: 1,0:00:25.56,0:00:29.00,Default,,0,0,0,,{\kf344}Phir ek scholarship mili aur\Nus ne engineering ki parhai\Nshuru ki.
+Dialogue: 1,0:00:29.48,0:00:32.42,Default,,0,0,0,,{\kf294}Woh college ke baad bhi ek\Nchhoti si naukri karta raha
+Dialogue: 1,0:00:32.42,0:00:34.64,Default,,0,0,0,,{\kf222}aur raat ko apne sabaq\Ndohrata raha.
+Dialogue: 1,0:00:34.64,0:00:37.44,Default,,0,0,0,,{\kf280}Har saal us ne khud ko thora\Naur behtar banaya.
+Dialogue: 1,0:00:37.44,0:00:41.06,Default,,0,0,0,,{\kf362}Aaj Asif ek bare pul ki\Ntameer mein kaam karte hain.
+Dialogue: 1,0:00:41.06,0:00:43.99,Default,,0,0,0,,{\kf293}Woh kehte hain mere paas\Nkuch nahi tha
+Dialogue: 1,0:00:43.99,0:00:47.28,Default,,0,0,0,,{\kf329}lekin mere paas mehnat thi\Naur ek aisi zid thi
+Dialogue: 1,0:00:47.28,0:00:49.00,Default,,0,0,0,,{\kf172}ke main apne ghar ki roshni\Nbanunga.
+Dialogue: 1,0:00:49.56,0:00:53.10,Default,,0,0,0,,{\kf354}Sabaq yeh hai ke ghareebi\Naap ki manzil tay nahi\Nkarti.
+Dialogue: 1,0:00:53.10,0:00:56.74,Default,,0,0,0,,{\kf364}Aap ki mehnat aur sabr aap\Nke raaste ko roshan karte\Nhain.
+Dialogue: 1,0:00:56.74,0:00:59.82,Default,,0,0,0,,{\kf308}Jo bhi halaat hon, seekhna\Nkabhi mat chhoro.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,ASIF:\NANDHERE MEIN\NTALEEM
+Dialogue: 2,0:00:57.12,0:00:59.82,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo

@@ -1,0 +1,127 @@
+{
+  "story": 28,
+  "title": "Asif: andhere mein taleem",
+  "source_start": 2504.45,
+  "source_end": 2564.27,
+  "phrases": [
+    [
+      0,
+      1.4,
+      "Yeh kahani Asif ki,"
+    ],
+    [
+      1.4,
+      3.66,
+      "jo ek ghareeb mohalle mein rehta tha."
+    ],
+    [
+      3.66,
+      6.12,
+      "Un ke ghar mein bijli aksar nahi hoti thi."
+    ],
+    [
+      6.12,
+      8.98,
+      "Asif ko school ki kitabein khareedne ke liye bhi"
+    ],
+    [
+      8.98,
+      10.88,
+      "pehle paise jama karne parte the."
+    ],
+    [
+      10.88,
+      14.76,
+      "Woh raat ko gali ke ek lamp post ke neeche baith kar parhta tha."
+    ],
+    [
+      14.76,
+      17.56,
+      "Log kehte the is larke ko kya milega?"
+    ],
+    [
+      17.56,
+      20.86,
+      "Asif ne kabhi behas nahi ki, woh sirf parhta raha."
+    ],
+    [
+      21.56,
+      25.56,
+      "Matric ke imtihan mein us ne apne school mein sab se zyada number hasil kiye."
+    ],
+    [
+      25.56,
+      29,
+      "Phir ek scholarship mili aur us ne engineering ki parhai shuru ki."
+    ],
+    [
+      29.48,
+      32.42,
+      "Woh college ke baad bhi ek chhoti si naukri karta raha"
+    ],
+    [
+      32.42,
+      34.64,
+      "aur raat ko apne sabaq dohrata raha."
+    ],
+    [
+      34.64,
+      37.44,
+      "Har saal us ne khud ko thora aur behtar banaya."
+    ],
+    [
+      37.44,
+      41.06,
+      "Aaj Asif ek bare pul ki tameer mein kaam karte hain."
+    ],
+    [
+      41.06,
+      43.99,
+      "Woh kehte hain mere paas kuch nahi tha"
+    ],
+    [
+      43.99,
+      47.28,
+      "lekin mere paas mehnat thi aur ek aisi zid thi"
+    ],
+    [
+      47.28,
+      49,
+      "ke main apne ghar ki roshni banunga."
+    ],
+    [
+      49.56,
+      53.1,
+      "Sabaq yeh hai ke ghareebi aap ki manzil tay nahi karti."
+    ],
+    [
+      53.1,
+      56.74,
+      "Aap ki mehnat aur sabr aap ke raaste ko roshan karte hain."
+    ],
+    [
+      56.74,
+      59.82,
+      "Jo bhi halaat hon, seekhna kabhi mat chhoro."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-28/13096728-hd_1080_1920_24fps.mp4",
+    "assets": [
+      {
+        "file": "13096728-hd_1080_1920_24fps.mp4",
+        "url": "https://www.pexels.com/video/turning-pages-of-book-13096728/"
+      },
+      {
+        "file": "17423719_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/serene-night-streetlight-illuminating-trees-40791745/"
+      },
+      {
+        "file": "16706394_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/serene-bridge-over-calm-river-in-lush-forest-39263709/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative studying, streetlamp and bridge; not actual Asif or his construction project. Bridge static composition receives gentle animated zoom. No faces or religious figures. Stock audio removed; existing source bed retained; no music added."
+  }
+}
