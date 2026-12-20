@@ -3,7 +3,7 @@
   "source_start": 1942.45,
   "source_end": 2014.73,
   "seconds": 72.28,
-  "bytes": 13521870,
+  "bytes": 14051840,
   "probe": {
     "streams": [
       {
@@ -40,7 +40,7 @@
         "start_time": "0.000000",
         "duration_ts": 1110528,
         "duration": "72.300000",
-        "bit_rate": "1356387",
+        "bit_rate": "1415028",
         "bits_per_raw_sample": "8",
         "nb_frames": "2169",
         "extradata_size": 51,
@@ -134,8 +134,8 @@
       "format_long_name": "QuickTime / MOV",
       "start_time": "0.000000",
       "duration": "72.300000",
-      "size": "13521870",
-      "bit_rate": "1496195",
+      "size": "14051840",
+      "bit_rate": "1554837",
       "probe_score": 100,
       "tags": {
         "major_brand": "isom",
@@ -158,7 +158,8 @@
     "target_offset": "1.58"
   },
   "verification": "PENDING full playback; not approved as finished",
-  "visuals": "75 percent driving clip; symbolic fallback where additional browser clip transfers failed. Driving footage reused; review narrative matching before final acceptance.",
+  "visuals": "Committed driving and interior clips only, repeated in four-scene cycle; no web footage downloads. Narrative matching and repetition require final review.",
+  "interior_source": "https://www.pexels.com/video/colorful-auto-rickshaw-interior-view-35601781/",
   "clip_source": "https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/",
   "license": "https://www.pexels.com/license/",
   "network_media_downloads": false
