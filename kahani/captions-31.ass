@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.80,Default,,0,0,0,,{\kf180}Ab ek kahani Abbu ke khat ki.
+Dialogue: 1,0:00:01.80,0:00:05.60,Default,,0,0,0,,{\kf380}Ek naujawan Salman shehar mein\Nnaukri karne aaya,
+Dialogue: 1,0:00:05.60,0:00:08.26,Default,,0,0,0,,{\kf266}jahan kiraye ka chhota sa kamra\Ntha
+Dialogue: 1,0:00:08.26,0:00:10.16,Default,,0,0,0,,{\kf190}aur kaam bhi mushkil tha.
+Dialogue: 1,0:00:10.16,0:00:11.28,Default,,0,0,0,,{\kf112}Woh akela tha
+Dialogue: 1,0:00:11.28,0:00:14.02,Default,,0,0,0,,{\kf274}aur kai raatein use ghar ki\Nyaad satati thi.
+Dialogue: 1,0:00:14.02,0:00:17.34,Default,,0,0,0,,{\kf332}Har mahine us ke Abbu ek chhota\Nsa khat bhejte.
+Dialogue: 1,0:00:17.34,0:00:19.78,Default,,0,0,0,,{\kf244}Khat mein koi bari baat nahi\Nhoti thi.
+Dialogue: 1,0:00:19.78,0:00:22.82,Default,,0,0,0,,{\kf304}Likha hota, beta apna khayal\Nrakhna.
+Dialogue: 1,0:00:22.82,0:00:25.14,Default,,0,0,0,,{\kf232}Daal chawal kam mat khana
+Dialogue: 1,0:00:25.14,0:00:25.96,Default,,0,0,0,,{\kf82}aur yaad rakhna,
+Dialogue: 1,0:00:25.96,0:00:29.54,Default,,0,0,0,,{\kf358}tum jahan bhi ho hamari dua\Ntumhare saath hai.
+Dialogue: 1,0:00:29.54,0:00:31.26,Default,,0,0,0,,{\kf172}Salman ek baar jhunjhla gaya
+Dialogue: 1,0:00:31.26,0:00:34.08,Default,,0,0,0,,{\kf282}aur socha ke kaash woh wapas\Nchala jaye.
+Dialogue: 1,0:00:34.08,0:00:37.32,Default,,0,0,0,,{\kf324}Lekin phir us ne Abbu ka khat\Ndobara parha.
+Dialogue: 1,0:00:37.32,0:00:41.46,Default,,0,0,0,,{\kf414}Use yaad aaya ke Abbu ne kabhi\Nbhi shikayat nahi ki thi.
+Dialogue: 1,0:00:41.46,0:00:43.92,Default,,0,0,0,,{\kf246}Unhon ne kabhi nahi kaha ke\Nghar aa jao.
+Dialogue: 1,0:00:43.92,0:00:46.96,Default,,0,0,0,,{\kf304}Woh sirf kehte the ke himmat\Nmat haarna.
+Dialogue: 1,0:00:46.96,0:00:49.26,Default,,0,0,0,,{\kf230}Salman ne ek saal mehnat ki,
+Dialogue: 1,0:00:49.26,0:00:51.00,Default,,0,0,0,,{\kf174}phir ek behtar kaam mila.
+Dialogue: 1,0:00:51.00,0:00:52.68,Default,,0,0,0,,{\kf168}Jab woh pehli tankhwah ghar\Nbheja,
+Dialogue: 1,0:00:52.68,0:00:55.12,Default,,0,0,0,,{\kf244}to Abbu ne phone par bas itna\Nkaha,
+Dialogue: 1,0:00:55.12,0:00:56.68,Default,,0,0,0,,{\kf156}Shabash beta.
+Dialogue: 1,0:00:57.26,0:01:00.58,Default,,0,0,0,,{\kf332}Sabaq yeh hai ke ghar ke bare\Napni mohabbat lafzon se nahi,
+Dialogue: 1,0:01:00.58,0:01:02.84,Default,,0,0,0,,{\kf226}dua aur yaad se dikhate hain.
+Dialogue: 1,0:01:02.84,0:01:05.90,Default,,0,0,0,,{\kf306}Aur jo log aap ko sab se zyada\Nyaad karte hain,
+Dialogue: 1,0:01:05.90,0:01:08.50,Default,,0,0,0,,{\kf260}woh hamesha aap ki himmat ka\Nsabab hote hain.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,ABBU KA KHAT
+Dialogue: 2,0:01:05.80,0:01:08.50,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo

@@ -1,0 +1,158 @@
+{
+  "story": 31,
+  "title": "Abbu ka khat",
+  "source_start": 2685.11,
+  "source_end": 2753.61,
+  "phrases": [
+    [
+      0,
+      1.8,
+      "Ab ek kahani Abbu ke khat ki."
+    ],
+    [
+      1.8,
+      5.6,
+      "Ek naujawan Salman shehar mein naukri karne aaya,"
+    ],
+    [
+      5.6,
+      8.26,
+      "jahan kiraye ka chhota sa kamra tha"
+    ],
+    [
+      8.26,
+      10.16,
+      "aur kaam bhi mushkil tha."
+    ],
+    [
+      10.16,
+      11.28,
+      "Woh akela tha"
+    ],
+    [
+      11.28,
+      14.02,
+      "aur kai raatein use ghar ki yaad satati thi."
+    ],
+    [
+      14.02,
+      17.34,
+      "Har mahine us ke Abbu ek chhota sa khat bhejte."
+    ],
+    [
+      17.34,
+      19.78,
+      "Khat mein koi bari baat nahi hoti thi."
+    ],
+    [
+      19.78,
+      22.82,
+      "Likha hota, beta apna khayal rakhna."
+    ],
+    [
+      22.82,
+      25.14,
+      "Daal chawal kam mat khana"
+    ],
+    [
+      25.14,
+      25.96,
+      "aur yaad rakhna,"
+    ],
+    [
+      25.96,
+      29.54,
+      "tum jahan bhi ho hamari dua tumhare saath hai."
+    ],
+    [
+      29.54,
+      31.26,
+      "Salman ek baar jhunjhla gaya"
+    ],
+    [
+      31.26,
+      34.08,
+      "aur socha ke kaash woh wapas chala jaye."
+    ],
+    [
+      34.08,
+      37.32,
+      "Lekin phir us ne Abbu ka khat dobara parha."
+    ],
+    [
+      37.32,
+      41.46,
+      "Use yaad aaya ke Abbu ne kabhi bhi shikayat nahi ki thi."
+    ],
+    [
+      41.46,
+      43.92,
+      "Unhon ne kabhi nahi kaha ke ghar aa jao."
+    ],
+    [
+      43.92,
+      46.96,
+      "Woh sirf kehte the ke himmat mat haarna."
+    ],
+    [
+      46.96,
+      49.26,
+      "Salman ne ek saal mehnat ki,"
+    ],
+    [
+      49.26,
+      51,
+      "phir ek behtar kaam mila."
+    ],
+    [
+      51,
+      52.68,
+      "Jab woh pehli tankhwah ghar bheja,"
+    ],
+    [
+      52.68,
+      55.12,
+      "to Abbu ne phone par bas itna kaha,"
+    ],
+    [
+      55.12,
+      56.68,
+      "Shabash beta."
+    ],
+    [
+      57.26,
+      60.58,
+      "Sabaq yeh hai ke ghar ke bare apni mohabbat lafzon se nahi,"
+    ],
+    [
+      60.58,
+      62.84,
+      "dua aur yaad se dikhate hain."
+    ],
+    [
+      62.84,
+      65.9,
+      "Aur jo log aap ko sab se zyada yaad karte hain,"
+    ],
+    [
+      65.9,
+      68.5,
+      "woh hamesha aap ki himmat ka sabab hote hain."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-31/7317430-hd_1080_1920_25fps.mp4",
+    "assets": [
+      {
+        "file": "7317430-hd_1080_1920_25fps.mp4",
+        "url": "https://www.pexels.com/video/brown-enveloped-with-lettter-inside-7317430/"
+      },
+      {
+        "file": "19193293-hd_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/living-room-19193293/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative letter opening and lonely room, not actual Salman or father. No faces or religious figures. Existing source music retained; stock sound removed; no music added. Room stock is slow lighting movement, enhanced by gentle zoom."
+  }
+}
