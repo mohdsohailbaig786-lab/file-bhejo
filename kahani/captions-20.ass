@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.26,Default,,0,0,0,,{\kf126}Ab ek kahani Saeed ki,
+Dialogue: 1,0:00:01.26,0:00:03.92,Default,,0,0,0,,{\kf266}jo ek chhoti si kirana dukan\Nchalata tha.
+Dialogue: 1,0:00:04.46,0:00:05.70,Default,,0,0,0,,{\kf124}Mohalle ke log use ek
+Dialogue: 1,0:00:05.70,0:00:07.26,Default,,0,0,0,,{\kf156}sachcha aadmi kehte the.
+Dialogue: 1,0:00:07.26,0:00:09.50,Default,,0,0,0,,{\kf224}Woh kisi se zyada munafa\Nnahi leta tha,
+Dialogue: 1,0:00:09.50,0:00:12.16,Default,,0,0,0,,{\kf266}aur har cheez ka hisaab saaf\Nrakhta tha.
+Dialogue: 1,0:00:12.16,0:00:13.90,Default,,0,0,0,,{\kf174}Ek din ek bachcha dukan par\Naaya
+Dialogue: 1,0:00:13.90,0:00:15.64,Default,,0,0,0,,{\kf174}aur ek sau rupaye ka note de\Nkar
+Dialogue: 1,0:00:15.64,0:00:16.94,Default,,0,0,0,,{\kf130}do sau rupaye ka samaan\Nliya.
+Dialogue: 1,0:00:16.94,0:00:19.48,Default,,0,0,0,,{\kf254}Bachcha jaldi mein baqi\Npaise le kar bhaag gaya.
+Dialogue: 1,0:00:20.04,0:00:21.48,Default,,0,0,0,,{\kf144}Saeed ne dekha ke bachche ne
+Dialogue: 1,0:00:21.48,0:00:22.50,Default,,0,0,0,,{\kf102}zyada paise le liye hain.
+Dialogue: 1,0:00:22.50,0:00:23.94,Default,,0,0,0,,{\kf144}Dukan mein koi nahi tha.
+Dialogue: 1,0:00:24.30,0:00:25.46,Default,,0,0,0,,{\kf116}Kuch der woh khamosh raha.
+Dialogue: 1,0:00:25.46,0:00:27.34,Default,,0,0,0,,{\kf188}Phir us ne apne dil se\Npoochha,
+Dialogue: 1,0:00:27.34,0:00:29.38,Default,,0,0,0,,{\kf204}kya yeh meri zimmedari nahi\Nhai
+Dialogue: 1,0:00:29.38,0:00:31.50,Default,,0,0,0,,{\kf212}ke main ise sahi baqi wapas\Nkaroon?
+Dialogue: 1,0:00:31.50,0:00:33.18,Default,,0,0,0,,{\kf168}Us ne bachche ko dhoonda
+Dialogue: 1,0:00:33.18,0:00:34.42,Default,,0,0,0,,{\kf124}aur us ka kaam poora kiya.
+Dialogue: 1,0:00:35.02,0:00:36.30,Default,,0,0,0,,{\kf128}Bachcha bohat hairan hua.
+Dialogue: 1,0:00:36.30,0:00:37.88,Default,,0,0,0,,{\kf158}Us ne kaha, chacha, aap ne
+Dialogue: 1,0:00:37.88,0:00:39.88,Default,,0,0,0,,{\kf200}to mujhe zyada paise wapas\Nkiye the.
+Dialogue: 1,0:00:40.36,0:00:42.00,Default,,0,0,0,,{\kf164}Saeed ne muskura kar kaha,
+Dialogue: 1,0:00:42.00,0:00:43.60,Default,,0,0,0,,{\kf160}beta, aap ke paise bhi
+Dialogue: 1,0:00:43.60,0:00:44.78,Default,,0,0,0,,{\kf118}aap ke haq mein honge
+Dialogue: 1,0:00:44.78,0:00:46.68,Default,,0,0,0,,{\kf190}aur mere paise mere haq\Nmein.
+Dialogue: 1,0:00:46.68,0:00:48.74,Default,,0,0,0,,{\kf206}Un ko sahi rakhna hi asli\Nkamai hai.
+Dialogue: 1,0:00:49.36,0:00:50.80,Default,,0,0,0,,{\kf144}Sabaq yeh hai ke
+Dialogue: 1,0:00:50.80,0:00:52.32,Default,,0,0,0,,{\kf152}kirdar ki asli pehchan
+Dialogue: 1,0:00:52.32,0:00:53.66,Default,,0,0,0,,{\kf134}chhoti cheezon mein hoti\Nhai.
+Dialogue: 1,0:00:53.66,0:00:55.66,Default,,0,0,0,,{\kf200}Woh asal ghar mein aur
+Dialogue: 1,0:00:55.66,0:00:57.26,Default,,0,0,0,,{\kf160}akela hone par bhi nazar\Naati hai.
+Dialogue: 1,0:00:57.26,0:00:58.96,Default,,0,0,0,,{\kf170}Sachchai aur imandari
+Dialogue: 1,0:00:58.96,0:01:00.62,Default,,0,0,0,,{\kf166}waqti nuqsan de sakti hai,
+Dialogue: 1,0:01:00.62,0:01:02.02,Default,,0,0,0,,{\kf140}lekin wohi aap ki
+Dialogue: 1,0:01:02.02,0:01:03.42,Default,,0,0,0,,{\kf140}izzat ki bunyad banti hai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,SAEED KI\NIMANDARI
+Dialogue: 2,0:01:00.72,0:01:03.42,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
