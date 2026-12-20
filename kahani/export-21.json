@@ -1,7 +1,7 @@
 {
   "story": 21,
-  "seconds": 61.65,
-  "bytes": 11993515,
+  "seconds": 61.35,
+  "bytes": 11929447,
   "probe": {
     "streams": [
       {
@@ -30,15 +30,15 @@
         "nal_length_size": "4",
         "id": "0x1",
         "r_frame_rate": "30/1",
-        "avg_frame_rate": "1850000/61667",
+        "avg_frame_rate": "1841000/61367",
         "time_base": "1/16000",
         "start_pts": 0,
         "start_time": "0.000000",
-        "duration_ts": 986656,
-        "duration": "61.666000",
-        "bit_rate": "1413118",
+        "duration_ts": 981856,
+        "duration": "61.366000",
+        "bit_rate": "1412204",
         "bits_per_raw_sample": "8",
-        "nb_frames": "1850",
+        "nb_frames": "1841",
         "extradata_size": 51,
         "disposition": {
           "default": 1,
@@ -88,10 +88,10 @@
         "time_base": "1/48000",
         "start_pts": 0,
         "start_time": "0.000000",
-        "duration_ts": 2959200,
-        "duration": "61.650000",
-        "bit_rate": "132520",
-        "nb_frames": "2889",
+        "duration_ts": 2944800,
+        "duration": "61.350000",
+        "bit_rate": "132686",
+        "nb_frames": "2875",
         "extradata_size": 5,
         "disposition": {
           "default": 1,
@@ -129,9 +129,9 @@
       "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
       "format_long_name": "QuickTime / MOV",
       "start_time": "0.000000",
-      "duration": "61.666000",
-      "size": "11993515",
-      "bit_rate": "1555932",
+      "duration": "61.366000",
+      "size": "11929447",
+      "bit_rate": "1555186",
       "probe_score": 100,
       "tags": {
         "major_brand": "isom",
