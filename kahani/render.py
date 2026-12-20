@@ -78,7 +78,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     (ROOT/f'captions-{stem}.srt').write_text('\n'.join(srt))
     (ROOT/f'transcription-{stem}.txt').write_text(' '.join(w['t'] for w in words)+'\n')
     wav=CACHE/f'audio-{stem}.wav'
-    ff('-ss',start,'-i','uploads/me.mp3','-t',duration,'-ac',1,'-ar',48000,wav)
+    decoded=CACHE/'source-complete.wav'
+    if not decoded.exists(): ff('-i','uploads/me.mp3','-ac',1,'-ar',48000,decoded)
+    ff('-ss',start,'-i',decoded,'-t',duration,wav)
+    if no==5:
+        boundary=ROOT/'review'/'boundary-05-06.mp3'; boundary.parent.mkdir(exist_ok=True)
+        ff('-ss',578,'-i',decoded,'-t',18,'-c:a','libmp3lame','-b:a','64k',boundary)
     measure=capture(['ffmpeg','-hide_banner','-i',str(wav),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
     level=json.loads(re.findall(r'\{[^{}]+\}',measure.stderr)[-1])
     norm=f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={level['input_i']}:measured_TP={level['input_tp']}:measured_LRA={level['input_lra']}:measured_thresh={level['input_thresh']}:offset={level['target_offset']}:linear=true,afade=t=in:st=0:d=0.02,afade=t=out:st={duration-0.04}:d=0.04"
