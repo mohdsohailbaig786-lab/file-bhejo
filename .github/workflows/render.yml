@@ -159,6 +159,8 @@ jobs:
               result=run(['ffmpeg','-hide_banner','-i',str(f),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
               levels=json.loads(re.findall(r'\{[^{}]+\}',result.stderr)[-1])
               detect=run(['ffmpeg','-hide_banner','-i',str(f),'-vf','blackdetect=d=0.1:pix_th=0.02,freezedetect=n=-60dB:d=2','-an','-f','null','-'])
+              if n==5:
+                  run(['ffmpeg','-loglevel','error','-y','-sseof','-12','-i',str(f),'-vn','-c:a','libmp3lame','-b:a','64k',str(dest/'export-audio-tail.mp3')])
               qa=dict(story=n,final_integrated_lufs=levels['input_i'],final_true_peak_dbfs=levels['input_tp'],decode_ok=True,detector_events=[s for s in detect.stderr.splitlines() if 'black_start:' in s or 'freeze_start:' in s or 'freeze_end:' in s],human_review='Pending screenshots and full export review')
               (dest/'qa.json').write_text(json.dumps(qa,indent=2))
               for label,s in [('title',0.7),('middle',d/2),('end',d-1.2)]:
