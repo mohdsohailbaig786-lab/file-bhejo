@@ -30,10 +30,10 @@ jobs:
             vf='crop=620:650:330:70,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,format=yuv420p'
             ff('-ss',ss,'-i',src,'-t',3.6,'-an','-vf',vf,'-c:v','libx264','-preset','fast','-crf',23,p)
             clips.append(p)
-          atlas=Image.open(root/'assets/Kahani original symbolic scene atlas.png').convert('RGB')
-          tile=cache/'symbolic-19.png';atlas.crop((0,0,1024,1024)).save(tile)
-          p=cache/'symbolic-19.mp4'
-          ff('-i',tile,'-vf',"scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='1.03+on*0.0004':d=108:s=1080x1920:fps=30,setsar=1,format=yuv420p",'-frames:v',108,'-an','-c:v','libx264','-preset','fast','-crf',23,p)
+          interior=root/'footage/story-19/15087083_720_1280_24fps.mp4'
+          assert interior.exists()
+          p=cache/'interior-19.mp4'
+          ff('-i',interior,'-t',3.6,'-vf','crop=700:730:10:550,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,format=yuv420p','-an','-c:v','libx264','-preset','fast','-crf',23,p)
           clips.append(p)
           args=[]
           for p in clips: args+=['-i',p]
@@ -49,13 +49,15 @@ jobs:
           vf="colorbalance=rs=-0.03:gs=0.015:bs=0.035:rh=0.035:gh=0.02:bh=-0.02,eq=saturation=0.88:contrast=1.04,vignette=PI/5,drawtext=text='Manazir tamseeli hain':fontcolor=white:fontsize=28:x=(w-tw)/2:y=230:enable='lt(t,4)',ass=kahani/edit-kit-19/captions.ass"
           target=out/'kahani-short-19.mp4'
           ff('-stream_loop',-1,'-i',bg,'-i',audio,'-map','0:v','-map','1:a','-t',72.28,'-vf',vf,'-af',norm,'-r',30,'-c:v','libx264','-preset','fast','-crf',23,'-maxrate','1400k','-bufsize','2800k','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-ar',48000,'-movflags','+faststart',target)
+          audit=cap(['ffmpeg','-hide_banner','-i',str(target),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
+          (root/'loudness-19.json').write_text(json.dumps(json.loads(re.findall(r'{[^{}]+}',audit.stderr)[-1]),indent=2))
           probe=json.loads(cap(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(target)]).stdout)
           assert abs(float(probe['format']['duration'])-72.28)<0.08
           assert target.stat().st_size<100000000
           frames=out/'review-19';frames.mkdir(exist_ok=True)
           for name,t in [('title',0.8),('middle-1',25),('middle-2',48),('end',71)]:ff('-ss',t,'-i',target,'-frames:v',1,frames/(name+'.png'))
           ff('-ss',0.8,'-i',target,'-frames:v',1,out/'kahani-short-19-cover.png')
-          report={'story':19,'source_start':1942.45,'source_end':2014.73,'seconds':72.28,'bytes':target.stat().st_size,'probe':probe,'input_loudness':level,'verification':'PENDING full playback; not approved as finished','visuals':'75 percent driving clip; symbolic fallback where additional browser clip transfers failed. Driving footage reused; review narrative matching before final acceptance.','clip_source':'https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/','license':'https://www.pexels.com/license/','network_media_downloads':False}
+          report={'story':19,'source_start':1942.45,'source_end':2014.73,'seconds':72.28,'bytes':target.stat().st_size,'probe':probe,'input_loudness':level,'verification':'PENDING full playback; not approved as finished','visuals':'Committed driving and interior clips only, repeated in four-scene cycle; no web footage downloads. Narrative matching and repetition require final review.','interior_source':'https://www.pexels.com/video/colorful-auto-rickshaw-interior-view-35601781/','clip_source':'https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/','license':'https://www.pexels.com/license/','network_media_downloads':False}
           (root/'export-19.json').write_text(json.dumps(report,indent=2))
           print(json.dumps(report))
           PY
@@ -71,7 +73,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add shorts/kahani-short-19.mp4 shorts/kahani-short-19-cover.png shorts/review-19 kahani/export-19.json
+          git add shorts/kahani-short-19.mp4 shorts/kahani-short-19-cover.png shorts/review-19 kahani/export-19.json kahani/loudness-19.json
           git diff --staged --quiet || git commit -m 'Render story 19 local-footage draft pending full verification'
           git pull --rebase origin main
           git push
