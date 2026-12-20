@@ -1,7 +1,7 @@
 {
   "story": 32,
   "seconds": 71.4,
-  "bytes": 13958964,
+  "bytes": 13956883,
   "probe": {
     "streams": [
       {
@@ -38,7 +38,7 @@
         "start_time": "0.000000",
         "duration_ts": 1142400,
         "duration": "71.400000",
-        "bit_rate": "1416601",
+        "bit_rate": "1416370",
         "bits_per_raw_sample": "8",
         "nb_frames": "2142",
         "extradata_size": 51,
@@ -132,8 +132,8 @@
       "format_long_name": "QuickTime / MOV",
       "start_time": "0.000000",
       "duration": "71.400000",
-      "size": "13958964",
-      "bit_rate": "1564029",
+      "size": "13956883",
+      "bit_rate": "1563796",
       "probe_score": 100,
       "tags": {
         "major_brand": "isom",
@@ -162,6 +162,6 @@
       }
     ],
     "license": "Pexels License https://www.pexels.com/license/",
-    "note": "Illustrative microphone, empty hall and quiet room; not actual Nadia or school. No recognizable people or religious figures. Original source bed retained, stock audio removed, no added music."
+    "note": "Illustrative microphone, empty hall and quiet room; not actual Nadia or school. No recognizable people or religious figures. Original source bed retained, stock audio removed, no added music. Tight grille-only microphone crop used to exclude all body branding after playback review."
   }
 }
