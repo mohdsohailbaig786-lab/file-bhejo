@@ -1,0 +1,156 @@
+{
+  "story": 27,
+  "title": "Tariq: naukri ke baad naya raasta",
+  "source_start": 2447.15,
+  "source_end": 2504.45,
+  "phrases": [
+    [
+      0,
+      1.18,
+      "Ab ek kahani Tariq ki,"
+    ],
+    [
+      1.18,
+      4.14,
+      "jo 45 saal ki umar mein ek factory mein kaam karte the."
+    ],
+    [
+      4.62,
+      5.92,
+      "Achanak factory band ho gayi"
+    ],
+    [
+      5.92,
+      7.56,
+      "aur Tariq ki naukri chali gayi."
+    ],
+    [
+      7.56,
+      9.48,
+      "Ghar mein teen bachche the"
+    ],
+    [
+      9.48,
+      11.48,
+      "aur sab ko lagta tha ke ab kya hoga."
+    ],
+    [
+      12.3,
+      14.14,
+      "Tariq kai raat jaag kar sochte rahe."
+    ],
+    [
+      14.14,
+      17.48,
+      "Unhein laga ke unki zindagi ki kahani yahin khatam ho gayi hai."
+    ],
+    [
+      18.28,
+      21.9,
+      "Lekin ek subah Tariq ne apni biwi ke saath chai pi aur kaha"
+    ],
+    [
+      22.26,
+      23.56,
+      "hum khatam nahi huye,"
+    ],
+    [
+      23.56,
+      24.98,
+      "sirf ek baab band hua hai."
+    ],
+    [
+      24.98,
+      27.1,
+      "Un ke paas ek purani cycle thi."
+    ],
+    [
+      27.1,
+      29.7,
+      "Woh us par sabziyan rakh kar mohalle mein bechne lage."
+    ],
+    [
+      29.7,
+      31.72,
+      "Pehle din bohat kam bikri hui."
+    ],
+    [
+      31.72,
+      33.74,
+      "Doosre din thori zyada."
+    ],
+    [
+      33.74,
+      36.1,
+      "Tariq har roz logon ke chehre parhte"
+    ],
+    [
+      36.1,
+      37.48,
+      "aur unki zaroorat samajhte."
+    ],
+    [
+      38.32,
+      42.04,
+      "Chhe mahine ke andar unki chhoti si sabzi ki dukan ban gayi."
+    ],
+    [
+      42.04,
+      43.74,
+      "Aaj un ke paas do naukar hain"
+    ],
+    [
+      43.74,
+      46.06,
+      "aur Tariq khud har subah sabzi mandi jate hain."
+    ],
+    [
+      46.66,
+      49.18,
+      "Sabaq yeh hai ke naukri ka khatam hona"
+    ],
+    [
+      49.5,
+      50.9,
+      "zindagi ka khatam hona nahi hota."
+    ],
+    [
+      50.9,
+      53.28,
+      "Naye raaste hamesha maujood hote hain."
+    ],
+    [
+      53.28,
+      55.96,
+      "Jo log haar ko sirf ek mor samajhte hain,"
+    ],
+    [
+      55.96,
+      57.3,
+      "woh aage ka raasta bana lete hain."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-27/story-27-peppers.mp4",
+    "assets": [
+      {
+        "file": "story-27-peppers.mp4",
+        "url": "https://www.pexels.com/video/boxes-of-different-type-of-peppers-6279746/"
+      },
+      {
+        "file": "5228664-hd_1280_720_24fps.mp4",
+        "url": "https://www.pexels.com/video/close-up-of-a-bicycle-wheel-5228664/"
+      },
+      {
+        "file": "10039758-hd_1280_720_24fps.mp4",
+        "url": "https://www.pexels.com/video/lettuce-and-potatoes-on-market-stall-10039758/"
+      },
+      {
+        "file": "../story-25/story-25-tea.mp4",
+        "url": "https://www.pexels.com/video/close-up-of-person-pouring-tea-into-glass-9888679/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative market produce, bicycle wheel and tea, not actual Tariq or his shop. No recognizable faces or religious figures. All stock audio removed. Source bed retained; no music added."
+  }
+}

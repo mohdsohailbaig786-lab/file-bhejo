@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.18,Default,,0,0,0,,{\kf118}Ab ek kahani Tariq ki,
+Dialogue: 1,0:00:01.18,0:00:04.14,Default,,0,0,0,,{\kf296}jo 45 saal ki umar mein ek\Nfactory mein kaam karte the.
+Dialogue: 1,0:00:04.62,0:00:05.92,Default,,0,0,0,,{\kf130}Achanak factory band ho gayi
+Dialogue: 1,0:00:05.92,0:00:07.56,Default,,0,0,0,,{\kf164}aur Tariq ki naukri chali\Ngayi.
+Dialogue: 1,0:00:07.56,0:00:09.48,Default,,0,0,0,,{\kf192}Ghar mein teen bachche the
+Dialogue: 1,0:00:09.48,0:00:11.48,Default,,0,0,0,,{\kf200}aur sab ko lagta tha ke ab\Nkya hoga.
+Dialogue: 1,0:00:12.30,0:00:14.14,Default,,0,0,0,,{\kf184}Tariq kai raat jaag kar\Nsochte rahe.
+Dialogue: 1,0:00:14.14,0:00:17.48,Default,,0,0,0,,{\kf334}Unhein laga ke unki zindagi\Nki kahani yahin khatam ho\Ngayi hai.
+Dialogue: 1,0:00:18.28,0:00:21.90,Default,,0,0,0,,{\kf362}Lekin ek subah Tariq ne apni\Nbiwi ke saath chai pi aur\Nkaha
+Dialogue: 1,0:00:22.26,0:00:23.56,Default,,0,0,0,,{\kf130}hum khatam nahi huye,
+Dialogue: 1,0:00:23.56,0:00:24.98,Default,,0,0,0,,{\kf142}sirf ek baab band hua hai.
+Dialogue: 1,0:00:24.98,0:00:27.10,Default,,0,0,0,,{\kf212}Un ke paas ek purani cycle\Nthi.
+Dialogue: 1,0:00:27.10,0:00:29.70,Default,,0,0,0,,{\kf260}Woh us par sabziyan rakh kar\Nmohalle mein bechne lage.
+Dialogue: 1,0:00:29.70,0:00:31.72,Default,,0,0,0,,{\kf202}Pehle din bohat kam bikri\Nhui.
+Dialogue: 1,0:00:31.72,0:00:33.74,Default,,0,0,0,,{\kf202}Doosre din thori zyada.
+Dialogue: 1,0:00:33.74,0:00:36.10,Default,,0,0,0,,{\kf236}Tariq har roz logon ke\Nchehre parhte
+Dialogue: 1,0:00:36.10,0:00:37.48,Default,,0,0,0,,{\kf138}aur unki zaroorat samajhte.
+Dialogue: 1,0:00:38.32,0:00:42.04,Default,,0,0,0,,{\kf372}Chhe mahine ke andar unki\Nchhoti si sabzi ki dukan ban\Ngayi.
+Dialogue: 1,0:00:42.04,0:00:43.74,Default,,0,0,0,,{\kf170}Aaj un ke paas do naukar\Nhain
+Dialogue: 1,0:00:43.74,0:00:46.06,Default,,0,0,0,,{\kf232}aur Tariq khud har subah\Nsabzi mandi jate hain.
+Dialogue: 1,0:00:46.66,0:00:49.18,Default,,0,0,0,,{\kf252}Sabaq yeh hai ke naukri ka\Nkhatam hona
+Dialogue: 1,0:00:49.50,0:00:50.90,Default,,0,0,0,,{\kf140}zindagi ka khatam hona nahi\Nhota.
+Dialogue: 1,0:00:50.90,0:00:53.28,Default,,0,0,0,,{\kf238}Naye raaste hamesha maujood\Nhote hain.
+Dialogue: 1,0:00:53.28,0:00:55.96,Default,,0,0,0,,{\kf268}Jo log haar ko sirf ek mor\Nsamajhte hain,
+Dialogue: 1,0:00:55.96,0:00:57.30,Default,,0,0,0,,{\kf134}woh aage ka raasta bana lete\Nhain.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,TARIQ:\NNAUKRI KE BAAD\NNAYA RAASTA
+Dialogue: 2,0:00:54.60,0:00:57.30,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
