@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:03.10,Default,,0,0,0,,{\kf310}Aur ek kahani Yusuf ki jo ek\Nbus driver tha.
+Dialogue: 1,0:00:03.10,0:00:05.02,Default,,0,0,0,,{\kf192}Woh har subah kaam par jane\Nse pehle
+Dialogue: 1,0:00:05.02,0:00:07.50,Default,,0,0,0,,{\kf248}bus ko ek khas tarah se\Ncheck karta tha.
+Dialogue: 1,0:00:07.50,0:00:09.82,Default,,0,0,0,,{\kf232}Tyres dekhta, brakes ko\Nparakhta
+Dialogue: 1,0:00:09.82,0:00:11.66,Default,,0,0,0,,{\kf184}aur engine ki awaaz sunta.
+Dialogue: 1,0:00:11.66,0:00:14.60,Default,,0,0,0,,{\kf294}Us ke sathi kehte the yaar\Nitna waqt kyun lagate ho?
+Dialogue: 1,0:00:14.60,0:00:15.94,Default,,0,0,0,,{\kf134}Bus to pehle hi chal rahi\Nhai.
+Dialogue: 1,0:00:15.94,0:00:18.00,Default,,0,0,0,,{\kf206}Yusuf sirf muskurata aur\Nkehta
+Dialogue: 1,0:00:18.00,0:00:20.06,Default,,0,0,0,,{\kf206}jab kaam ki buniyad pakki ho
+Dialogue: 1,0:00:20.06,0:00:22.32,Default,,0,0,0,,{\kf226}to safar mein darr nahi\Nlagta.
+Dialogue: 1,0:00:22.32,0:00:24.70,Default,,0,0,0,,{\kf238}Ek din shehar ke ek bare mor\Npar
+Dialogue: 1,0:00:24.70,0:00:25.98,Default,,0,0,0,,{\kf128}achanak barish ho gayi.
+Dialogue: 1,0:00:25.98,0:00:27.60,Default,,0,0,0,,{\kf162}Sab gariyan phisal rahi thi.
+Dialogue: 1,0:00:27.60,0:00:30.56,Default,,0,0,0,,{\kf296}Lekin Yusuf ki bus mein koi\Nmasla nahi tha.
+Dialogue: 1,0:00:30.56,0:00:33.80,Default,,0,0,0,,{\kf324}Kyunke us ne hafte bhar ki\Nchhoti chhoti cheezon ka\Ndhyan rakha tha.
+Dialogue: 1,0:00:33.80,0:00:36.94,Default,,0,0,0,,{\kf314}Us ne safar ko mehfooz aur\Naaram se mukammal kiya.
+Dialogue: 1,0:00:36.94,0:00:38.24,Default,,0,0,0,,{\kf130}Musafiron ne ek doosre se\Nkaha
+Dialogue: 1,0:00:38.24,0:00:41.44,Default,,0,0,0,,{\kf320}is driver par bharosa kiya\Nja sakta hai.
+Dialogue: 1,0:00:41.44,0:00:43.84,Default,,0,0,0,,{\kf240}Yusuf ki aadat ne use izzat\Naur bharosa diya.
+Dialogue: 1,0:00:43.84,0:00:46.68,Default,,0,0,0,,{\kf284}Aage chal kar company ne use\Ntraining ke kaam par bhi\Nrakh liya
+Dialogue: 1,0:00:46.68,0:00:48.78,Default,,0,0,0,,{\kf210}taake woh naye driver\Nsikhaye.
+Dialogue: 1,0:00:48.78,0:00:51.06,Default,,0,0,0,,{\kf228}Sabaq yeh hai ke discipline\Naur
+Dialogue: 1,0:00:51.06,0:00:53.64,Default,,0,0,0,,{\kf258}chhoti chhoti aadatein hi\Naap ki pehchan banati hain.
+Dialogue: 1,0:00:53.64,0:00:56.66,Default,,0,0,0,,{\kf302}Jo log roz ka kaam poora\Ndhyan se karte hain
+Dialogue: 1,0:00:56.66,0:00:58.68,Default,,0,0,0,,{\kf202}woh mushkil waqt mein bhi\Nbharosemand rehte hain.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,YUSUF:\NZIMMEDARI AUR\NBHAROSA
+Dialogue: 2,0:00:55.98,0:00:58.68,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo

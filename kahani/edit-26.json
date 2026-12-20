@@ -1,0 +1,152 @@
+{
+  "story": 26,
+  "title": "Yusuf: zimmedari aur bharosa",
+  "source_start": 2388.47,
+  "source_end": 2447.15,
+  "phrases": [
+    [
+      0,
+      3.1,
+      "Aur ek kahani Yusuf ki jo ek bus driver tha."
+    ],
+    [
+      3.1,
+      5.02,
+      "Woh har subah kaam par jane se pehle"
+    ],
+    [
+      5.02,
+      7.5,
+      "bus ko ek khas tarah se check karta tha."
+    ],
+    [
+      7.5,
+      9.82,
+      "Tyres dekhta, brakes ko parakhta"
+    ],
+    [
+      9.82,
+      11.66,
+      "aur engine ki awaaz sunta."
+    ],
+    [
+      11.66,
+      14.6,
+      "Us ke sathi kehte the yaar itna waqt kyun lagate ho?"
+    ],
+    [
+      14.6,
+      15.94,
+      "Bus to pehle hi chal rahi hai."
+    ],
+    [
+      15.94,
+      18,
+      "Yusuf sirf muskurata aur kehta"
+    ],
+    [
+      18,
+      20.06,
+      "jab kaam ki buniyad pakki ho"
+    ],
+    [
+      20.06,
+      22.32,
+      "to safar mein darr nahi lagta."
+    ],
+    [
+      22.32,
+      24.7,
+      "Ek din shehar ke ek bare mor par"
+    ],
+    [
+      24.7,
+      25.98,
+      "achanak barish ho gayi."
+    ],
+    [
+      25.98,
+      27.6,
+      "Sab gariyan phisal rahi thi."
+    ],
+    [
+      27.6,
+      30.56,
+      "Lekin Yusuf ki bus mein koi masla nahi tha."
+    ],
+    [
+      30.56,
+      33.8,
+      "Kyunke us ne hafte bhar ki chhoti chhoti cheezon ka dhyan rakha tha."
+    ],
+    [
+      33.8,
+      36.94,
+      "Us ne safar ko mehfooz aur aaram se mukammal kiya."
+    ],
+    [
+      36.94,
+      38.24,
+      "Musafiron ne ek doosre se kaha"
+    ],
+    [
+      38.24,
+      41.44,
+      "is driver par bharosa kiya ja sakta hai."
+    ],
+    [
+      41.44,
+      43.84,
+      "Yusuf ki aadat ne use izzat aur bharosa diya."
+    ],
+    [
+      43.84,
+      46.68,
+      "Aage chal kar company ne use training ke kaam par bhi rakh liya"
+    ],
+    [
+      46.68,
+      48.78,
+      "taake woh naye driver sikhaye."
+    ],
+    [
+      48.78,
+      51.06,
+      "Sabaq yeh hai ke discipline aur"
+    ],
+    [
+      51.06,
+      53.64,
+      "chhoti chhoti aadatein hi aap ki pehchan banati hain."
+    ],
+    [
+      53.64,
+      56.66,
+      "Jo log roz ka kaam poora dhyan se karte hain"
+    ],
+    [
+      56.66,
+      58.68,
+      "woh mushkil waqt mein bhi bharosemand rehte hain."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-26/story-26-bus.mp4",
+    "assets": [
+      {
+        "file": "story-26-bus.mp4",
+        "url": "https://www.pexels.com/video/a-man-driving-a-bus-on-the-highway-18693520/"
+      },
+      {
+        "file": "story-26-tyre.mp4",
+        "url": "https://www.pexels.com/video/person-put-air-into-the-car-tire-8316564/"
+      },
+      {
+        "file": "../story-25/story-25-rain.mp4",
+        "url": "https://www.pexels.com/video/close-up-of-raindrops-on-glass-12742709/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative bus road POV (cropped to exclude steering-wheel brand), car tyre maintenance (early seconds avoid glove brand), and rainy window. Not actual Yusuf or his bus. No faces or religious figures. All stock audio removed. Preserve source narration and any existing bed; no music added."
+  }
+}
