@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add kahani/stock-review kahani/stock-manifest.json
+          git add kahani/stock-manifest.json kahani/stock-review/story-21-boundary.wav
           git diff --staged --quiet || git commit -m "Collect licensed stock footage candidates for stories 19-21"
           git pull --rebase origin main
           git push
