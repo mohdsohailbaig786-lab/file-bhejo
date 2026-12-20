@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.30,Default,,0,0,0,,{\kf130}To ek kahani Rehan ki
+Dialogue: 1,0:00:01.30,0:00:04.20,Default,,0,0,0,,{\kf290}jo ek chhote shehar ke\Nschool mein parhta tha.
+Dialogue: 1,0:00:04.20,0:00:06.48,Default,,0,0,0,,{\kf228}Rehan ki awaaz bohat pyari\Nthi
+Dialogue: 1,0:00:06.48,0:00:07.98,Default,,0,0,0,,{\kf150}lekin jab woh pehli baar
+Dialogue: 1,0:00:07.98,0:00:09.58,Default,,0,0,0,,{\kf160}school ke function mein\Ngaane laga
+Dialogue: 1,0:00:09.58,0:00:11.28,Default,,0,0,0,,{\kf170}to kuch bachon ne hans diya.
+Dialogue: 1,0:00:11.28,0:00:13.28,Default,,0,0,0,,{\kf200}Ek teacher ne bhi kaha
+Dialogue: 1,0:00:13.28,0:00:15.58,Default,,0,0,0,,{\kf230}beta tum gaane ki koshish\Nmat karo
+Dialogue: 1,0:00:15.58,0:00:17.30,Default,,0,0,0,,{\kf172}yeh tumhara kaam nahi hai.
+Dialogue: 1,0:00:17.30,0:00:19.48,Default,,0,0,0,,{\kf218}Rehan ka dil toot gaya.
+Dialogue: 1,0:00:19.48,0:00:23.58,Default,,0,0,0,,{\kf410}Woh ghar aaya aur kai din\Ntak kuch nahi gaya.
+Dialogue: 1,0:00:23.58,0:00:25.88,Default,,0,0,0,,{\kf230}Lekin Rehan ke andar ek\Nawaaz thi
+Dialogue: 1,0:00:25.88,0:00:27.08,Default,,0,0,0,,{\kf120}jo kehti thi
+Dialogue: 1,0:00:27.08,0:00:29.68,Default,,0,0,0,,{\kf260}mujhe ek mauqa aur dena hai.
+Dialogue: 1,0:00:29.68,0:00:32.24,Default,,0,0,0,,{\kf256}Woh raat ko chhat par ja kar\Ngaata
+Dialogue: 1,0:00:32.24,0:00:33.70,Default,,0,0,0,,{\kf146}woh apne aap ko sunta
+Dialogue: 1,0:00:33.70,0:00:35.74,Default,,0,0,0,,{\kf204}aur apni ghaltiyan\Npehchanta.
+Dialogue: 1,0:00:35.74,0:00:37.58,Default,,0,0,0,,{\kf184}Us ne ek purane radio se
+Dialogue: 1,0:00:37.58,0:00:38.84,Default,,0,0,0,,{\kf126}gaane sunne shuru kiye
+Dialogue: 1,0:00:38.84,0:00:41.52,Default,,0,0,0,,{\kf268}aur har lafz ko dobara gaya.
+Dialogue: 1,0:00:41.52,0:00:43.38,Default,,0,0,0,,{\kf186}Ek saal baad us ne
+Dialogue: 1,0:00:43.38,0:00:45.58,Default,,0,0,0,,{\kf220}ek mohalle ki mehfil mein\Napna gaana pesh kiya.
+Dialogue: 1,0:00:45.58,0:00:48.26,Default,,0,0,0,,{\kf268}Is baar kisi ne nahi hansa.
+Dialogue: 1,0:00:48.26,0:00:50.22,Default,,0,0,0,,{\kf196}Log khamosh ho gaye
+Dialogue: 1,0:00:50.22,0:00:51.62,Default,,0,0,0,,{\kf140}phir taliyan bajane lage.
+Dialogue: 1,0:00:51.62,0:00:53.62,Default,,0,0,0,,{\kf200}Woh awaaz dil tak pohanchi
+Dialogue: 1,0:00:53.62,0:00:56.18,Default,,0,0,0,,{\kf256}kyunke us mein mehnat aur\Nyaqeen
+Dialogue: 1,0:00:56.18,0:00:58.28,Default,,0,0,0,,{\kf210}dono shamil the.
+Dialogue: 1,0:00:58.28,0:00:59.58,Default,,0,0,0,,{\kf130}Sabaq yeh hai ke
+Dialogue: 1,0:00:59.58,0:01:01.98,Default,,0,0,0,,{\kf240}doosre aap ki qabiliyat ko\Nkam samajh sakte hain
+Dialogue: 1,0:01:01.98,0:01:04.94,Default,,0,0,0,,{\kf296}lekin aap ko apne aap par\Nyaqeen rakhna hai.
+Dialogue: 1,0:01:04.94,0:01:06.52,Default,,0,0,0,,{\kf158}Jo aap ke andar hai
+Dialogue: 1,0:01:06.52,0:01:08.71,Default,,0,0,0,,{\kf219}woh waqt ke sath bahar aata\Nhai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,REHAN:\NAPNI AWAAZ\NPAR YAQEEN
+Dialogue: 2,0:01:06.01,0:01:08.71,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
