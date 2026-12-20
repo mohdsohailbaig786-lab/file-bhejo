@@ -1,12 +1,12 @@
 {
   "input_i": "-14.72",
-  "input_tp": "0.34",
-  "input_lra": "2.60",
-  "input_thresh": "-25.10",
-  "output_i": "-14.08",
+  "input_tp": "-1.81",
+  "input_lra": "2.50",
+  "input_thresh": "-25.11",
+  "output_i": "-14.05",
   "output_tp": "-1.50",
-  "output_lra": "2.50",
-  "output_thresh": "-24.46",
+  "output_lra": "2.40",
+  "output_thresh": "-24.45",
   "normalization_type": "dynamic",
-  "target_offset": "0.08"
+  "target_offset": "0.05"
 }

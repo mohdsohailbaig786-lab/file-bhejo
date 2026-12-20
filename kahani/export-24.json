@@ -1,7 +1,7 @@
 {
   "story": 24,
   "seconds": 59.22,
-  "bytes": 11548172,
+  "bytes": 11547243,
   "probe": {
     "streams": [
       {
@@ -38,7 +38,7 @@
         "start_time": "0.000000",
         "duration_ts": 947728,
         "duration": "59.233000",
-        "bit_rate": "1417008",
+        "bit_rate": "1416591",
         "bits_per_raw_sample": "8",
         "nb_frames": "1777",
         "extradata_size": 55,
@@ -92,7 +92,7 @@
         "start_time": "0.000000",
         "duration_ts": 2842560,
         "duration": "59.220000",
-        "bit_rate": "132397",
+        "bit_rate": "132694",
         "nb_frames": "2774",
         "extradata_size": 5,
         "disposition": {
@@ -132,8 +132,8 @@
       "format_long_name": "QuickTime / MOV",
       "start_time": "0.000000",
       "duration": "59.233000",
-      "size": "11548172",
-      "bit_rate": "1559694",
+      "size": "11547243",
+      "bit_rate": "1559568",
       "probe_score": 100,
       "tags": {
         "major_brand": "isom",
