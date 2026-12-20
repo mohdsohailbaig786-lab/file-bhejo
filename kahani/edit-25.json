@@ -1,0 +1,162 @@
+{
+  "story": 25,
+  "title": "Sakina: shukr se nayi shuruat",
+  "source_start": 2325.27,
+  "source_end": 2388.57,
+  "phrases": [
+    [
+      0,
+      1.18,
+      "Ab ek kahani Sakina ki"
+    ],
+    [
+      1.18,
+      3.68,
+      "chhoti si chai ki dukan chalati thi."
+    ],
+    [
+      3.68,
+      6.56,
+      "Ek barish ki raat dukan mein pani bhar gaya"
+    ],
+    [
+      6.56,
+      9.08,
+      "aur sab saman kharab ho gaya."
+    ],
+    [
+      9.08,
+      10.98,
+      "Sakina subah jab dukan par pohanchi"
+    ],
+    [
+      10.98,
+      13.04,
+      "to us ka dil bhari tha."
+    ],
+    [
+      13.04,
+      15.48,
+      "Us ne ek kursi par baith kar aankhein band kar lein."
+    ],
+    [
+      15.48,
+      17.9,
+      "Use laga ke ab sab khatam ho gaya."
+    ],
+    [
+      17.9,
+      20.2,
+      "Phir us ne ek purani aadat yaad ki."
+    ],
+    [
+      20.2,
+      23.4,
+      "Woh har raat sone se pehle teen cheezein likhti thi"
+    ],
+    [
+      23.4,
+      25.26,
+      "jin ke liye woh shukrguzar thi."
+    ],
+    [
+      25.26,
+      27.2,
+      "Us din us ne sochne ki koshish ki."
+    ],
+    [
+      27.2,
+      30.56,
+      "Us ne socha mere paas ek chhoti si jagah hai"
+    ],
+    [
+      30.56,
+      32.24,
+      "jahan main kaam kar sakti hoon."
+    ],
+    [
+      32.24,
+      33.74,
+      "Mere hath sehatmand hain."
+    ],
+    [
+      33.74,
+      36.58,
+      "Mohalle ke log abhi bhi mujhe pehchante hain"
+    ],
+    [
+      36.58,
+      38.2,
+      "aur mujhe madad ki umeed hai."
+    ],
+    [
+      38.2,
+      40.56,
+      "Us ne apni list mein nayi cheezein likhein."
+    ],
+    [
+      40.56,
+      42.36,
+      "Phir woh dukan saaf karne lagi."
+    ],
+    [
+      42.36,
+      44.9,
+      "Kuch dost aaye aur hath batane lage."
+    ],
+    [
+      44.9,
+      47.92,
+      "Teen hafton mein dukan phir se khul gayi"
+    ],
+    [
+      47.92,
+      50.18,
+      "aur chai ki khushboo lauti."
+    ],
+    [
+      50.18,
+      53.14,
+      "Sabaq yeh hai ke shukrguzari mushkil waqt mein"
+    ],
+    [
+      53.14,
+      55.1,
+      "sab se taqatwar cheez hai."
+    ],
+    [
+      55.1,
+      57.76,
+      "Jo cheezein aap ke paas hain unhein pehchaniye"
+    ],
+    [
+      57.76,
+      60.14,
+      "kyunke wahi aap ki asli buniyad hai."
+    ],
+    [
+      60.14,
+      63.3,
+      "Shukr aap ko dobara khare hone ki himmat deta hai."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-25/story-25-tea.mp4",
+    "assets": [
+      {
+        "file": "story-25-tea.mp4",
+        "url": "https://www.pexels.com/video/close-up-of-person-pouring-tea-into-glass-9888679/"
+      },
+      {
+        "file": "story-25-rain.mp4",
+        "url": "https://www.pexels.com/video/close-up-of-raindrops-on-glass-12742709/"
+      },
+      {
+        "file": "story-25-journal.mp4",
+        "url": "https://www.pexels.com/video/video-of-a-person-writing-6566559/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative tea pouring, rainy window and journaling, not actual Sakina or her shop. No recognizable faces or religious figures. All stock audio removed; preserve source narration and any existing bed, add no music."
+  }
+}

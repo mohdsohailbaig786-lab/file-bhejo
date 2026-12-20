@@ -1,0 +1,39 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.18,Default,,0,0,0,,{\kf118}Ab ek kahani Sakina ki
+Dialogue: 1,0:00:01.18,0:00:03.68,Default,,0,0,0,,{\kf250}chhoti si chai ki dukan\Nchalati thi.
+Dialogue: 1,0:00:03.68,0:00:06.56,Default,,0,0,0,,{\kf288}Ek barish ki raat dukan mein\Npani bhar gaya
+Dialogue: 1,0:00:06.56,0:00:09.08,Default,,0,0,0,,{\kf252}aur sab saman kharab ho\Ngaya.
+Dialogue: 1,0:00:09.08,0:00:10.98,Default,,0,0,0,,{\kf190}Sakina subah jab dukan par\Npohanchi
+Dialogue: 1,0:00:10.98,0:00:13.04,Default,,0,0,0,,{\kf206}to us ka dil bhari tha.
+Dialogue: 1,0:00:13.04,0:00:15.48,Default,,0,0,0,,{\kf244}Us ne ek kursi par baith kar\Naankhein band kar lein.
+Dialogue: 1,0:00:15.48,0:00:17.90,Default,,0,0,0,,{\kf242}Use laga ke ab sab khatam ho\Ngaya.
+Dialogue: 1,0:00:17.90,0:00:20.20,Default,,0,0,0,,{\kf230}Phir us ne ek purani aadat\Nyaad ki.
+Dialogue: 1,0:00:20.20,0:00:23.40,Default,,0,0,0,,{\kf320}Woh har raat sone se pehle\Nteen cheezein likhti thi
+Dialogue: 1,0:00:23.40,0:00:25.26,Default,,0,0,0,,{\kf186}jin ke liye woh shukrguzar\Nthi.
+Dialogue: 1,0:00:25.26,0:00:27.20,Default,,0,0,0,,{\kf194}Us din us ne sochne ki\Nkoshish ki.
+Dialogue: 1,0:00:27.20,0:00:30.56,Default,,0,0,0,,{\kf336}Us ne socha mere paas ek\Nchhoti si jagah hai
+Dialogue: 1,0:00:30.56,0:00:32.24,Default,,0,0,0,,{\kf168}jahan main kaam kar sakti\Nhoon.
+Dialogue: 1,0:00:32.24,0:00:33.74,Default,,0,0,0,,{\kf150}Mere hath sehatmand hain.
+Dialogue: 1,0:00:33.74,0:00:36.58,Default,,0,0,0,,{\kf284}Mohalle ke log abhi bhi\Nmujhe pehchante hain
+Dialogue: 1,0:00:36.58,0:00:38.20,Default,,0,0,0,,{\kf162}aur mujhe madad ki umeed\Nhai.
+Dialogue: 1,0:00:38.20,0:00:40.56,Default,,0,0,0,,{\kf236}Us ne apni list mein nayi\Ncheezein likhein.
+Dialogue: 1,0:00:40.56,0:00:42.36,Default,,0,0,0,,{\kf180}Phir woh dukan saaf karne\Nlagi.
+Dialogue: 1,0:00:42.36,0:00:44.90,Default,,0,0,0,,{\kf254}Kuch dost aaye aur hath\Nbatane lage.
+Dialogue: 1,0:00:44.90,0:00:47.92,Default,,0,0,0,,{\kf302}Teen hafton mein dukan phir\Nse khul gayi
+Dialogue: 1,0:00:47.92,0:00:50.18,Default,,0,0,0,,{\kf226}aur chai ki khushboo lauti.
+Dialogue: 1,0:00:50.18,0:00:53.14,Default,,0,0,0,,{\kf296}Sabaq yeh hai ke shukrguzari\Nmushkil waqt mein
+Dialogue: 1,0:00:53.14,0:00:55.10,Default,,0,0,0,,{\kf196}sab se taqatwar cheez hai.
+Dialogue: 1,0:00:55.10,0:00:57.76,Default,,0,0,0,,{\kf266}Jo cheezein aap ke paas hain\Nunhein pehchaniye
+Dialogue: 1,0:00:57.76,0:01:00.14,Default,,0,0,0,,{\kf238}kyunke wahi aap ki asli\Nbuniyad hai.
+Dialogue: 1,0:01:00.14,0:01:03.30,Default,,0,0,0,,{\kf316}Shukr aap ko dobara khare\Nhone ki himmat deta hai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,SAKINA:\NSHUKR SE\NNAYI SHURUAT
+Dialogue: 2,0:01:00.60,0:01:03.30,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
