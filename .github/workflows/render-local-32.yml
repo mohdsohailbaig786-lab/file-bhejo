@@ -1,0 +1,37 @@
+name: Render story 32 local clips
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: story-32-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install pillow
+      - name: Render local committed footage
+        run: python kahani/render32.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kahani-story-32
+          path: |
+            shorts/kahani-short-32*
+            shorts/review-32/
+            kahani/export-32.json
+            kahani/loudness-32.json
+      - name: Persist output and edit files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898322+github-actions[bot]@users.noreply.github.com'
+          git add shorts/kahani-short-32.mp4 shorts/kahani-short-32-cover.png shorts/review-32 kahani/captions-32.ass kahani/captions-32.srt kahani/transcription-32.txt kahani/edit-32.json kahani/export-32.json kahani/loudness-32.json kahani/boundary-review/32-start-check.mp3 kahani/boundary-review/32-end-check.mp3
+          git diff --cached --quiet || git commit -m 'Render story 32 from committed licensed footage'
+          git pull --rebase origin main
+          git push origin HEAD:main
