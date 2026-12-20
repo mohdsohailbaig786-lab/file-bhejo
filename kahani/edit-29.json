@@ -1,0 +1,178 @@
+{
+  "story": 29,
+  "title": "Gul Khan: mehnat ki izzat",
+  "source_start": 2564.27,
+  "source_end": 2626.83,
+  "phrases": [
+    [
+      0,
+      1.32,
+      "Yeh kahani Gul Khan ki,"
+    ],
+    [
+      1.32,
+      4.6,
+      "jo ek purane bazaar mein jooton ki marammat karta tha."
+    ],
+    [
+      4.6,
+      6.56,
+      "Woh subah sab se pehle dukan kholta"
+    ],
+    [
+      6.56,
+      8.86,
+      "aur raat sab se aakhir mein band karta."
+    ],
+    [
+      8.86,
+      11.94,
+      "Us ke haath par sookhi mitti aur chamri ke nishan the."
+    ],
+    [
+      12.36,
+      13.4,
+      "Log aksar kehte the"
+    ],
+    [
+      13.4,
+      14.88,
+      "Gul Khan itni mehnat kyun?"
+    ],
+    [
+      14.88,
+      16.1,
+      "Joote to bik hi jate hain."
+    ],
+    [
+      16.1,
+      17.78,
+      "Gul Khan ka jawab hota"
+    ],
+    [
+      17.78,
+      19.84,
+      "mere paas sirf ek hi cheez hai"
+    ],
+    [
+      19.84,
+      21.2,
+      "aur woh meri mehnat hai."
+    ],
+    [
+      21.2,
+      22.52,
+      "Main use bechne ke liye nahi"
+    ],
+    [
+      22.52,
+      24.66,
+      "balke izzat se jeene ke liye karta hoon."
+    ],
+    [
+      25.18,
+      27.88,
+      "Ek din ek bachcha apne purane joote le kar aaya"
+    ],
+    [
+      27.88,
+      29.82,
+      "jo ek saal se toot chuke the."
+    ],
+    [
+      29.82,
+      32.04,
+      "Gul Khan ne unhein bilkul naya bana diya."
+    ],
+    [
+      32.04,
+      33.48,
+      "Bachche ki maa ne poocha"
+    ],
+    [
+      33.48,
+      34.44,
+      "kitne paise doon?"
+    ],
+    [
+      34.94,
+      37.26,
+      "Gul Khan ne kaha aap ka shukriya kaafi hai."
+    ],
+    [
+      37.26,
+      39,
+      "Bachche ne woh joote pehne"
+    ],
+    [
+      39,
+      40.14,
+      "aur khushi se bhaag gaya."
+    ],
+    [
+      40.14,
+      42.08,
+      "Yeh baat mohalle mein phail gayi"
+    ],
+    [
+      42.08,
+      44.02,
+      "aur log door door se un ke paas aane lage."
+    ],
+    [
+      44.74,
+      46.84,
+      "Gul Khan ne kabhi kaam ko chhota nahi samjha."
+    ],
+    [
+      46.84,
+      49.6,
+      "Unki mehnat ne unhein itna bharosemand bana diya"
+    ],
+    [
+      49.6,
+      52.28,
+      "ke aaj un ke bete bhi un ke saath kaam karte hain."
+    ],
+    [
+      52.84,
+      53.84,
+      "Sabaq yeh hai"
+    ],
+    [
+      53.84,
+      56.18,
+      "ke mehnat ka asal inaam wohi izzat hai"
+    ],
+    [
+      56.18,
+      57.86,
+      "jo aap ke kaam se milti hai."
+    ],
+    [
+      57.86,
+      59.56,
+      "Kaam chhota ho ya bara"
+    ],
+    [
+      59.56,
+      62.56,
+      "use poori lagan se karne wala hamesha aage nikalta hai."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-29/15717711_1080_1920_30fps.mp4",
+    "assets": [
+      {
+        "file": "15717711_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/shoemaker-crafting-leather-shoe-with-skill-37101643/"
+      },
+      {
+        "file": "5756315-hd_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/a-shoemaker-polishing-the-leather-5756315/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative hands stitching and polishing shoes, not actual Gul Khan. No faces or religious figures; stock audio removed; existing source bed retained. No music added."
+  }
+}

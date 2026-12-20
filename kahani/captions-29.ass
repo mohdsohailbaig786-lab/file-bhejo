@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.32,Default,,0,0,0,,{\kf132}Yeh kahani Gul Khan ki,
+Dialogue: 1,0:00:01.32,0:00:04.60,Default,,0,0,0,,{\kf328}jo ek purane bazaar mein\Njooton ki marammat karta tha.
+Dialogue: 1,0:00:04.60,0:00:06.56,Default,,0,0,0,,{\kf196}Woh subah sab se pehle dukan\Nkholta
+Dialogue: 1,0:00:06.56,0:00:08.86,Default,,0,0,0,,{\kf230}aur raat sab se aakhir mein\Nband karta.
+Dialogue: 1,0:00:08.86,0:00:11.94,Default,,0,0,0,,{\kf308}Us ke haath par sookhi mitti\Naur chamri ke nishan the.
+Dialogue: 1,0:00:12.36,0:00:13.40,Default,,0,0,0,,{\kf104}Log aksar kehte the
+Dialogue: 1,0:00:13.40,0:00:14.88,Default,,0,0,0,,{\kf148}Gul Khan itni mehnat kyun?
+Dialogue: 1,0:00:14.88,0:00:16.10,Default,,0,0,0,,{\kf122}Joote to bik hi jate hain.
+Dialogue: 1,0:00:16.10,0:00:17.78,Default,,0,0,0,,{\kf168}Gul Khan ka jawab hota
+Dialogue: 1,0:00:17.78,0:00:19.84,Default,,0,0,0,,{\kf206}mere paas sirf ek hi cheez\Nhai
+Dialogue: 1,0:00:19.84,0:00:21.20,Default,,0,0,0,,{\kf136}aur woh meri mehnat hai.
+Dialogue: 1,0:00:21.20,0:00:22.52,Default,,0,0,0,,{\kf132}Main use bechne ke liye nahi
+Dialogue: 1,0:00:22.52,0:00:24.66,Default,,0,0,0,,{\kf214}balke izzat se jeene ke liye\Nkarta hoon.
+Dialogue: 1,0:00:25.18,0:00:27.88,Default,,0,0,0,,{\kf270}Ek din ek bachcha apne purane\Njoote le kar aaya
+Dialogue: 1,0:00:27.88,0:00:29.82,Default,,0,0,0,,{\kf194}jo ek saal se toot chuke the.
+Dialogue: 1,0:00:29.82,0:00:32.04,Default,,0,0,0,,{\kf222}Gul Khan ne unhein bilkul\Nnaya bana diya.
+Dialogue: 1,0:00:32.04,0:00:33.48,Default,,0,0,0,,{\kf144}Bachche ki maa ne poocha
+Dialogue: 1,0:00:33.48,0:00:34.44,Default,,0,0,0,,{\kf96}kitne paise doon?
+Dialogue: 1,0:00:34.94,0:00:37.26,Default,,0,0,0,,{\kf232}Gul Khan ne kaha aap ka\Nshukriya kaafi hai.
+Dialogue: 1,0:00:37.26,0:00:39.00,Default,,0,0,0,,{\kf174}Bachche ne woh joote pehne
+Dialogue: 1,0:00:39.00,0:00:40.14,Default,,0,0,0,,{\kf114}aur khushi se bhaag gaya.
+Dialogue: 1,0:00:40.14,0:00:42.08,Default,,0,0,0,,{\kf194}Yeh baat mohalle mein phail\Ngayi
+Dialogue: 1,0:00:42.08,0:00:44.02,Default,,0,0,0,,{\kf194}aur log door door se un ke\Npaas aane lage.
+Dialogue: 1,0:00:44.74,0:00:46.84,Default,,0,0,0,,{\kf210}Gul Khan ne kabhi kaam ko\Nchhota nahi samjha.
+Dialogue: 1,0:00:46.84,0:00:49.60,Default,,0,0,0,,{\kf276}Unki mehnat ne unhein itna\Nbharosemand bana diya
+Dialogue: 1,0:00:49.60,0:00:52.28,Default,,0,0,0,,{\kf268}ke aaj un ke bete bhi un ke\Nsaath kaam karte hain.
+Dialogue: 1,0:00:52.84,0:00:53.84,Default,,0,0,0,,{\kf100}Sabaq yeh hai
+Dialogue: 1,0:00:53.84,0:00:56.18,Default,,0,0,0,,{\kf234}ke mehnat ka asal inaam wohi\Nizzat hai
+Dialogue: 1,0:00:56.18,0:00:57.86,Default,,0,0,0,,{\kf168}jo aap ke kaam se milti hai.
+Dialogue: 1,0:00:57.86,0:00:59.56,Default,,0,0,0,,{\kf170}Kaam chhota ho ya bara
+Dialogue: 1,0:00:59.56,0:01:02.56,Default,,0,0,0,,{\kf300}use poori lagan se karne wala\Nhamesha aage nikalta hai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,GUL KHAN:\NMEHNAT KI IZZAT
+Dialogue: 2,0:00:59.86,0:01:02.56,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
