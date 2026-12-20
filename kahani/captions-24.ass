@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.34,Default,,0,0,0,,{\kf234}Ek kahani jo ek bamboo ke\Ndarakht ki hai
+Dialogue: 1,0:00:02.34,0:00:05.86,Default,,0,0,0,,{\kf352}jise log aksar sabr ki\Nmisaal ke taur par sunate\Nhain.
+Dialogue: 1,0:00:05.86,0:00:07.08,Default,,0,0,0,,{\kf122}Kehte hain ke jab koi kisan
+Dialogue: 1,0:00:07.08,0:00:08.34,Default,,0,0,0,,{\kf126}bamboo ka beej bota hai
+Dialogue: 1,0:00:08.34,0:00:09.96,Default,,0,0,0,,{\kf162}to pehle chaar saal tak
+Dialogue: 1,0:00:09.96,0:00:11.80,Default,,0,0,0,,{\kf184}zameen ke upar kuch bhi\Nnazar nahi aata.
+Dialogue: 1,0:00:11.80,0:00:13.90,Default,,0,0,0,,{\kf210}Woh roz pani deta hai
+Dialogue: 1,0:00:13.90,0:00:16.00,Default,,0,0,0,,{\kf210}khaad dalta hai aur intezar\Nkarta hai.
+Dialogue: 1,0:00:16.00,0:00:17.50,Default,,0,0,0,,{\kf150}Lekin zameen ke neeche
+Dialogue: 1,0:00:17.50,0:00:20.00,Default,,0,0,0,,{\kf250}jarein phail rahi hoti hain.
+Dialogue: 1,0:00:20.00,0:00:21.24,Default,,0,0,0,,{\kf124}Phir paanchwein saal mein
+Dialogue: 1,0:00:21.24,0:00:22.76,Default,,0,0,0,,{\kf152}sirf chhe hafton mein
+Dialogue: 1,0:00:22.76,0:00:26.06,Default,,0,0,0,,{\kf330}bamboo ka darakht kai foot\Nunchai tak barh jata hai.
+Dialogue: 1,0:00:26.06,0:00:28.86,Default,,0,0,0,,{\kf280}Log hairan hote hain ke yeh\Nachanak kaise hua?
+Dialogue: 1,0:00:28.86,0:00:31.20,Default,,0,0,0,,{\kf234}Asal mein yeh achanak nahi\Ntha.
+Dialogue: 1,0:00:31.20,0:00:33.64,Default,,0,0,0,,{\kf244}Woh saal jo bahar se khali\Nlagte the
+Dialogue: 1,0:00:33.64,0:00:36.62,Default,,0,0,0,,{\kf298}asal mein jarein banane ke\Nsaal the.
+Dialogue: 1,0:00:36.62,0:00:38.38,Default,,0,0,0,,{\kf176}Is kahani se hum seekhte\Nhain ke
+Dialogue: 1,0:00:38.38,0:00:39.64,Default,,0,0,0,,{\kf126}bohat se kaam aise hote hain
+Dialogue: 1,0:00:39.64,0:00:41.72,Default,,0,0,0,,{\kf208}jin ka nateeja foran nazar\Nnahi aata.
+Dialogue: 1,0:00:41.72,0:00:43.26,Default,,0,0,0,,{\kf154}Mehnat jari rakhni hoti hai
+Dialogue: 1,0:00:43.26,0:00:44.72,Default,,0,0,0,,{\kf146}chahe koi tareef na kare
+Dialogue: 1,0:00:44.72,0:00:46.12,Default,,0,0,0,,{\kf140}chahe nateeja chhupa ho.
+Dialogue: 1,0:00:46.12,0:00:48.00,Default,,0,0,0,,{\kf188}Agar jarein mazboot hon
+Dialogue: 1,0:00:48.00,0:00:49.52,Default,,0,0,0,,{\kf152}to woh waqt aata hai
+Dialogue: 1,0:00:49.52,0:00:52.28,Default,,0,0,0,,{\kf276}jab sab kuch ek sath khilta\Nhai.
+Dialogue: 1,0:00:52.28,0:00:53.30,Default,,0,0,0,,{\kf102}Sabaq yeh hai ke
+Dialogue: 1,0:00:53.30,0:00:56.12,Default,,0,0,0,,{\kf282}apni mehnat ko dekhne ka\Nintezar mat kijiye.
+Dialogue: 1,0:00:56.12,0:00:57.50,Default,,0,0,0,,{\kf138}Mehnat ka asal kaam wahi hai
+Dialogue: 1,0:00:57.50,0:00:59.22,Default,,0,0,0,,{\kf172}jo aap ki jarein banata hai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,BAANS:\NPOSHEEDA JAREIN
+Dialogue: 2,0:00:56.52,0:00:59.22,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
