@@ -1,6 +1,6 @@
 # Story 27 — Tariq: naukri ke baad naya raasta
 
-Full export playback checked: complete narration, clean moral ending, readable synced Roman Urdu captions, smooth transitions, no black/frozen shots, letterboxing, cut-off text or religious figures. Cover/four-frame inspection pending.
+Full export playback checked: complete narration, clean moral ending, readable synced Roman Urdu captions, smooth transitions, no black/frozen shots, letterboxing, cut-off text or religious figures. Cover and four exported frames inspected: title, two caption moments and end card are readable and fully inside the frame.
 
 Source 2447.150–2504.450s; narration/export 57.300s. 1080x1920/30fps, H.264/AAC128k, 11131096 bytes. Actual export audio -14.68 LUFS / -1.78 dBTP. Existing source instrumental bed retained, no music added, stock audio removed.
 
