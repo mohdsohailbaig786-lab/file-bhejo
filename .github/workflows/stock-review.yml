@@ -1,0 +1,44 @@
+name: Inspect matching stock footage
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: kahani-render
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Prepare licensed candidate footage
+        run: |
+          python - <<'PY'
+          import json,pathlib,subprocess,urllib.request
+          r=pathlib.Path('kahani/stock-review');r.mkdir(parents=True,exist_ok=True)
+          a=json.loads(r'''[{"id":30399110,"title":"Busy Indian Street with Auto Rickshaws and Motorbikes","source_url":"https://www.pexels.com/video/busy-indian-street-with-auto-rickshaws-and-motorbikes-30399110/","duration":16,"file_url":"https://videos.pexels.com/video-files/30399110/13028071_1920_1080_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":35601781,"title":"Colorful Auto Rickshaw Interior View","source_url":"https://www.pexels.com/video/colorful-auto-rickshaw-interior-view-35601781/","duration":7,"file_url":"https://videos.pexels.com/video-files/35601781/15087084_1080_1920_24fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":34717909,"title":"Hands Steering a Yellow Auto Rickshaw","source_url":"https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/","duration":14,"file_url":"https://videos.pexels.com/video-files/34717909/14716411_1920_1080_24fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":32010530,"title":"Detailed Car Wheel Cleaning Process","source_url":"https://www.pexels.com/video/detailed-car-wheel-cleaning-process-32010530/","duration":13,"file_url":"https://videos.pexels.com/video-files/32010530/13643299_1080_1920_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":5124889,"title":"Flatlay Video of Books on the Table","source_url":"https://www.pexels.com/video/flatlay-video-of-books-on-the-table-5124889/","duration":29,"file_url":"https://videos.pexels.com/video-files/5124889/5124889-hd_2048_1080_25fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":4112664,"title":"Different Denomination Of Indian Rupee ","source_url":"https://www.pexels.com/video/indian-rupee-indian-currency-indian-rupee-4112664/","duration":18,"file_url":"https://videos.pexels.com/video-files/4112664/4112664-hd_1920_1080_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":853782,"title":"Blurry Footage of People Inside a Grocery Store","source_url":"https://www.pexels.com/video/blurry-footage-of-people-inside-a-grocery-store-853782/","duration":15,"file_url":"https://videos.pexels.com/video-files/853782/853782-hd_1920_1080_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":5062194,"title":"A Person Holding Tree Branches ","source_url":"https://www.pexels.com/video/a-person-holding-tree-branches-5062194/","duration":10,"file_url":"https://videos.pexels.com/video-files/5062194/5062194-hd_1920_1080_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":7325845,"title":"A Person Holding Wooden Sticks","source_url":"https://www.pexels.com/video/a-person-holding-wooden-sticks-7325845/","duration":17,"file_url":"https://videos.pexels.com/video-files/7325845/7325845-hd_2048_1080_25fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":4203738,"title":"Stacked Firewoods","source_url":"https://www.pexels.com/video/stacked-firewoods-4203738/","duration":9,"file_url":"https://videos.pexels.com/video-files/4203738/4203738-hd_1920_1080_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"},{"id":26654030,"title":"A road with a green field in the background","source_url":"https://www.pexels.com/video/a-road-with-a-green-field-in-the-background-26654030/","duration":24,"file_url":"https://videos.pexels.com/video-files/26654030/11984950_1080_1920_30fps.mp4","license":"Pexels License","license_url":"https://www.pexels.com/license/","status":"Candidate; visual review pending"}]''')
+          pathlib.Path('kahani/stock-manifest.json').write_text(json.dumps(a,indent=2))
+          for v in a:
+           p='/tmp/stock-'+str(v['id'])+'.mp4'
+           urllib.request.urlretrieve(v['file_url'],p)
+           f=r/(str(v['id'])+'.mp4')
+           vf='scale=640:360:force_original_aspect_ratio=decrease,pad=640:360:(ow-iw)/2:(oh-ih)/2,setsar=1,drawtext=text='+str(v['id'])+':x=15:y=15:fontsize=25:fontcolor=white:box=1:boxcolor=black@0.7'
+           subprocess.run(['ffmpeg','-v','error','-y','-i',p,'-an','-vf',vf,'-r','25','-c:v','libx264','-crf','27','-preset','fast',str(f)],check=True)
+          (r/'list.txt').write_text(''.join("file '"+str(v['id'])+".mp4'\n" for v in a))
+          subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(r/'list.txt'),'-c','copy',str(r/'all-candidates.mp4')],check=True)
+          subprocess.run(['ffmpeg','-v','error','-y','-i','uploads/me.mp3','-ac','1','-ar','48000','/tmp/source.wav'],check=True)
+          subprocess.run(['ffmpeg','-v','error','-y','-ss','2134.55','-i','/tmp/source.wav','-t','8','-af','apad=pad_dur=2',str(r/'story-21-boundary.wav')],check=True)
+          
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stock-review
+          path: kahani/stock-review
+      - name: Persist candidate review files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kahani/stock-review kahani/stock-manifest.json
+          git diff --staged --quiet || git commit -m "Collect licensed stock footage candidates for stories 19-21"
+          git pull --rebase origin main
+          git push
