@@ -47,8 +47,43 @@ jobs:
           level=json.loads(re.findall(r'{[^{}]+}',measure.stderr)[-1])
           norm=f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={level['input_i']}:measured_TP={level['input_tp']}:measured_LRA={level['input_lra']}:measured_thresh={level['input_thresh']}:offset={level['target_offset']}:linear=true,afade=t=in:d=0.02,afade=t=out:st=72.24:d=0.04"
           vf="colorbalance=rs=-0.03:gs=0.015:bs=0.035:rh=0.035:gh=0.02:bh=-0.02,eq=saturation=0.88:contrast=1.04,vignette=PI/5,drawtext=text='Manazir tamseeli hain':fontcolor=white:fontsize=28:x=(w-tw)/2:y=230:enable='lt(t,4)',ass=kahani/edit-kit-19/captions.ass"
+          grocery=root/'footage/story-19/853782-hd_1280_720_30fps.mp4'
+          assert grocery.exists()
+          extras=[]
+          for label,begin,length in [('business',50.86,3.68),('school',44.8,4.12),('care',29.72,3.58)]:
+            dest=cache/(label+'-19.mp4')
+            if label=='business':
+              ff('-i',grocery,'-t',length,'-an','-vf','scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,fps=30,format=yuv420p','-c:v','libx264','-preset','fast','-crf',23,dest)
+            else:
+              from PIL import ImageDraw
+              im=Image.new('RGB',(1080,1920),(6,35,42));d=ImageDraw.Draw(im)
+              gold=(231,194,119);ink=(13,57,65)
+              if label=='school':
+                d.polygon([(150,630),(520,700),(540,1200),(150,1130)],fill=ink,outline=gold,width=10)
+                d.polygon([(540,700),(930,630),(930,1130),(540,1200)],fill=ink,outline=gold,width=10)
+                for yy in range(760,1100,65):
+                  d.line([(210,yy-30),(470,yy+15)],fill=gold,width=5);d.line([(600,yy+15),(870,yy-30)],fill=gold,width=5)
+              else:
+                d.ellipse((240,600,840,1200),outline=gold,width=35)
+                d.ellipse((340,700,740,1100),outline=gold,width=14)
+                d.line([(540,720),(540,1080)],fill=gold,width=12);d.line([(360,900),(720,900)],fill=gold,width=12)
+                for xx,yy in [(220,500),(850,540),(870,1250)]:
+                  d.line([(xx-35,yy),(xx+35,yy)],fill=gold,width=8);d.line([(xx,yy-35),(xx,yy+35)],fill=gold,width=8)
+              pic=cache/(label+'-19.png');im.save(pic)
+              ff('-i',pic,'-vf',"scale=2160:3840,zoompan=z='1.02+on*0.00035':d=150:s=1080x1920:fps=30,setsar=1,format=yuv420p",'-t',length,'-an','-c:v','libx264','-preset','fast','-crf',23,dest)
+            extras.append((dest,begin,length))
           target=out/'kahani-short-19.mp4'
-          ff('-stream_loop',-1,'-i',bg,'-i',audio,'-map','0:v','-map','1:a','-t',72.28,'-vf',vf,'-af',norm,'-r',30,'-c:v','libx264','-preset','fast','-crf',23,'-maxrate','1400k','-bufsize','2800k','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-ar',48000,'-movflags','+faststart',target)
+          args=['-stream_loop',-1,'-i',bg,'-i',audio]
+          graph=[]
+          previous='0:v'
+          for idx,(clip,begin,length) in enumerate(extras,2):
+            args+=['-i',clip]
+            graph.append(f'[{idx}:v]format=yuva420p,fade=t=in:st=0:d=0.18:alpha=1,fade=t=out:st={length-0.18}:d=0.18:alpha=1,setpts=PTS-STARTPTS+{begin}/TB[extra{idx}]')
+            graph.append(f'[{previous}][extra{idx}]overlay=eof_action=pass:enable=between(t\,{begin}\,{begin+length})[mix{idx}]')
+            previous=f'mix{idx}'
+          graph.append(f'[{previous}]'+vf+'[final]')
+          norm='alimiter=limit=0.7:level=false,loudnorm=I=-14:TP=-2:LRA=11:linear=false,afade=t=in:d=0.02,afade=t=out:st=72.24:d=0.04'
+          ff(*args,'-filter_complex_threads',1,'-filter_complex',';'.join(graph),'-map','[final]','-map','1:a','-t',72.28,'-af',norm,'-r',30,'-c:v','libx264','-preset','fast','-crf',23,'-maxrate','1400k','-bufsize','2800k','-pix_fmt','yuv420p','-c:a','aac','-b:a','128k','-ar',48000,'-movflags','+faststart',target)
           audit=cap(['ffmpeg','-hide_banner','-i',str(target),'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'])
           (root/'loudness-19.json').write_text(json.dumps(json.loads(re.findall(r'{[^{}]+}',audit.stderr)[-1]),indent=2))
           probe=json.loads(cap(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(target)]).stdout)
@@ -57,7 +92,7 @@ jobs:
           frames=out/'review-19';frames.mkdir(exist_ok=True)
           for name,t in [('title',0.8),('middle-1',25),('middle-2',48),('end',71)]:ff('-ss',t,'-i',target,'-frames:v',1,frames/(name+'.png'))
           ff('-ss',0.8,'-i',target,'-frames:v',1,out/'kahani-short-19-cover.png')
-          report={'story':19,'source_start':1942.45,'source_end':2014.73,'seconds':72.28,'bytes':target.stat().st_size,'probe':probe,'input_loudness':level,'verification':'PENDING full playback; not approved as finished','visuals':'Committed driving and interior clips only, repeated in four-scene cycle; no web footage downloads. Narrative matching and repetition require final review.','interior_source':'https://www.pexels.com/video/colorful-auto-rickshaw-interior-view-35601781/','clip_source':'https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/','license':'https://www.pexels.com/license/','network_media_downloads':False}
+          report={'story':19,'source_start':1942.45,'source_end':2014.73,'seconds':72.28,'bytes':target.stat().st_size,'probe':probe,'input_loudness':level,'verification':'PENDING full playback; not approved as finished','visuals':'Driving and interior stock montage, grocery opening scene, original symbolic care and schooling inserts. All media local.','business_source':'https://www.pexels.com/video/blurry-footage-of-people-inside-a-grocery-store-853782/','symbolic_fallback':'Original animated book at 44.8-48.92s and wheel at 29.72-33.30s because selected matching clip downloads did not complete.','interior_source':'https://www.pexels.com/video/colorful-auto-rickshaw-interior-view-35601781/','clip_source':'https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/','license':'https://www.pexels.com/license/','network_media_downloads':False}
           (root/'export-19.json').write_text(json.dumps(report,indent=2))
           print(json.dumps(report))
           PY
