@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.88,Default,,0,0,0,,{\kf188}Ab ek purani kahani jo
+Dialogue: 1,0:00:01.88,0:00:04.26,Default,,0,0,0,,{\kf238}dadi maan ne ek bachche ko\Nsunai thi.
+Dialogue: 1,0:00:04.26,0:00:06.40,Default,,0,0,0,,{\kf214}Ek kisan ke chaar bete the.
+Dialogue: 1,0:00:06.40,0:00:08.46,Default,,0,0,0,,{\kf206}Woh aksar aapas mein larte\Nrehte
+Dialogue: 1,0:00:08.46,0:00:10.44,Default,,0,0,0,,{\kf198}aur har ek apni marzi\Nchalata.
+Dialogue: 1,0:00:10.44,0:00:12.38,Default,,0,0,0,,{\kf194}Kisan ko fikr thi ke us ke\Nbaad
+Dialogue: 1,0:00:12.38,0:00:13.98,Default,,0,0,0,,{\kf160}ghar kaise chalega.
+Dialogue: 1,0:00:13.98,0:00:15.96,Default,,0,0,0,,{\kf198}Ek din us ne apne bachchon\Nko bulaya
+Dialogue: 1,0:00:15.96,0:00:17.88,Default,,0,0,0,,{\kf192}aur kaha mere saath aao.
+Dialogue: 1,0:00:17.88,0:00:20.40,Default,,0,0,0,,{\kf252}Us ne ek lakri ka gatthar\Nmangwaya
+Dialogue: 1,0:00:20.40,0:00:22.50,Default,,0,0,0,,{\kf210}jis mein kaafi lakriyan\Nbandhi hui thin.
+Dialogue: 1,0:00:22.50,0:00:24.54,Default,,0,0,0,,{\kf204}Phir us ne sab bachchon ko\Nkaha
+Dialogue: 1,0:00:24.54,0:00:25.78,Default,,0,0,0,,{\kf124}ise toro.
+Dialogue: 1,0:00:25.78,0:00:27.34,Default,,0,0,0,,{\kf156}Sab ne koshish ki lekin
+Dialogue: 1,0:00:27.34,0:00:29.26,Default,,0,0,0,,{\kf192}koi bhi gatthar nahi tor\Nsaka.
+Dialogue: 1,0:00:29.26,0:00:31.70,Default,,0,0,0,,{\kf244}Phir kisan ne gatthar khol\Ndiya aur
+Dialogue: 1,0:00:31.70,0:00:34.14,Default,,0,0,0,,{\kf244}lakriyon ko ek ek kar ke tor\Ndiya.
+Dialogue: 1,0:00:34.14,0:00:36.14,Default,,0,0,0,,{\kf200}Woh aasani se toot gain.
+Dialogue: 1,0:00:36.14,0:00:37.42,Default,,0,0,0,,{\kf128}Kisan ne kaha dekho
+Dialogue: 1,0:00:37.42,0:00:39.18,Default,,0,0,0,,{\kf176}jab tum akele ho to
+Dialogue: 1,0:00:39.18,0:00:40.80,Default,,0,0,0,,{\kf162}tum aasani se toot sakte ho.
+Dialogue: 1,0:00:40.80,0:00:42.68,Default,,0,0,0,,{\kf188}Lekin jab tum ek saath ho
+Dialogue: 1,0:00:42.68,0:00:44.62,Default,,0,0,0,,{\kf194}to koi tumhein nahi tor\Nsakta.
+Dialogue: 1,0:00:44.62,0:00:46.42,Default,,0,0,0,,{\kf180}Bachchon ne baat samajh li.
+Dialogue: 1,0:00:46.42,0:00:48.80,Default,,0,0,0,,{\kf238}Unhon ne ek doosre ka saath\Ndena shuru kiya
+Dialogue: 1,0:00:48.80,0:00:50.54,Default,,0,0,0,,{\kf174}aur ghar phir se mazboot ho\Ngaya.
+Dialogue: 1,0:00:50.54,0:00:52.24,Default,,0,0,0,,{\kf170}Sabaq yeh hai ke
+Dialogue: 1,0:00:52.24,0:00:54.76,Default,,0,0,0,,{\kf252}gharana aap ki sab se bari\Ntaqat hai.
+Dialogue: 1,0:00:54.76,0:00:56.40,Default,,0,0,0,,{\kf164}Ek doosre ki izzat
+Dialogue: 1,0:00:56.40,0:00:58.16,Default,,0,0,0,,{\kf176}sabr aur saath
+Dialogue: 1,0:00:58.16,0:00:59.88,Default,,0,0,0,,{\kf172}yeh sab kisi bhi mushkil
+Dialogue: 1,0:00:59.88,0:01:01.65,Default,,0,0,0,,{\kf177}ka muqabla karne ke liye\Nkaafi hai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,KISAN KE\NCHAAR BETE
+Dialogue: 2,0:00:58.95,0:01:01.65,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
