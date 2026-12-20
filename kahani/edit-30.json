@@ -1,0 +1,159 @@
+{
+  "story": 30,
+  "title": "Doctor Naila: khidmat ki roshni",
+  "source_start": 2626.83,
+  "source_end": 2685.11,
+  "phrases": [
+    [
+      0,
+      1.88,
+      "Ek kahani Doctor Naila ki,"
+    ],
+    [
+      1.88,
+      3.7,
+      "jo ek chhote gaon ke clinic mein"
+    ],
+    [
+      3.7,
+      5.78,
+      "tees saal tak mareezon ka ilaaj karti rahi."
+    ],
+    [
+      5.78,
+      8.82,
+      "Woh shehar ki ek bari hospital mein bhi kaam kar sakti thi"
+    ],
+    [
+      8.82,
+      10.26,
+      "lekin us ne gaon ko chuna."
+    ],
+    [
+      10.26,
+      13.04,
+      "Logon ko bohot zyada doctors nahi milte the"
+    ],
+    [
+      13.04,
+      15.88,
+      "aur kai baar mareez meelon ka safar kar ke aate the."
+    ],
+    [
+      16.22,
+      18.56,
+      "Doctor Naila ne kabhi shikayat nahi ki."
+    ],
+    [
+      18.56,
+      20.78,
+      "Woh raat ko bhi bulawe par chali jaati thi."
+    ],
+    [
+      20.78,
+      22.68,
+      "Ek saal bhaari baarish mein"
+    ],
+    [
+      22.68,
+      23.86,
+      "gaon ka raasta band ho gaya."
+    ],
+    [
+      23.86,
+      26.06,
+      "Kuch bachche bukhar mein mubtala the."
+    ],
+    [
+      26.06,
+      28.66,
+      "Doctor Naila ne poora hafta clinic mein guzara"
+    ],
+    [
+      28.66,
+      30.46,
+      "aur kisi ko bhi wapas nahi bheja."
+    ],
+    [
+      30.46,
+      32.22,
+      "Un ke haath thak gaye the"
+    ],
+    [
+      32.22,
+      33.58,
+      "lekin woh rukti nahi thi."
+    ],
+    [
+      33.58,
+      36.86,
+      "Jab baarish ruki aur bachche sehatmand ho gaye,"
+    ],
+    [
+      36.86,
+      39.38,
+      "to gaon ki aurat ne aankhon mein aansu le kar kaha,"
+    ],
+    [
+      39.38,
+      41.8,
+      "Aap ne hamara bachcha bacha liya."
+    ],
+    [
+      41.8,
+      43.78,
+      "Doctor Naila ne kaha,"
+    ],
+    [
+      43.78,
+      45.68,
+      "Mera kaam sirf dawai dena nahi"
+    ],
+    [
+      45.68,
+      48.32,
+      "balke har insaan ki qadr karna hai."
+    ],
+    [
+      48.32,
+      51.06,
+      "Sabaq yeh hai ke asli kamyabi paise se nahi,"
+    ],
+    [
+      51.06,
+      53.88,
+      "balke doosron ki zindagi mein farq daalne se milti hai."
+    ],
+    [
+      53.88,
+      55.82,
+      "Jo kaam aap dil se karte hain,"
+    ],
+    [
+      55.82,
+      58.28,
+      "woh aap ki izzat ka sab se roshan nishan hota hai."
+    ]
+  ],
+  "visuals": {
+    "primary": "kahani/footage/story-30/5406021-hd_1920_1080_25fps.mp4",
+    "assets": [
+      {
+        "file": "5406021-hd_1920_1080_25fps.mp4",
+        "url": "https://www.pexels.com/video/female-doctor-writing-prescription-5406021/",
+        "trim": "Use only source 0\u20138 seconds: hands writing. Later source shows face and is excluded."
+      },
+      {
+        "file": "5406019-hd_1080_1920_25fps.mp4",
+        "url": "https://www.pexels.com/video/video-of-a-doctor-s-table-5406019/",
+        "motion": "Static stock composition, gentle animated zoom."
+      },
+      {
+        "file": "kahani/footage/story-28/17423719_1080_1920_30fps.mp4",
+        "url": "https://www.pexels.com/video/serene-night-streetlight-illuminating-trees-40791745/"
+      }
+    ],
+    "license": "Pexels License https://www.pexels.com/license/",
+    "note": "Illustrative medical desk, writing hands and rainy streetlamp, not actual Doctor Naila. Face section excluded by source trim. All stock audio removed; existing source bed retained, no music added."
+  }
+}

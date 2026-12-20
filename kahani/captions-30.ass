@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,2,95,95,480,1
+Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:01.88,Default,,0,0,0,,{\kf188}Ek kahani Doctor Naila ki,
+Dialogue: 1,0:00:01.88,0:00:03.70,Default,,0,0,0,,{\kf182}jo ek chhote gaon ke clinic\Nmein
+Dialogue: 1,0:00:03.70,0:00:05.78,Default,,0,0,0,,{\kf208}tees saal tak mareezon ka\Nilaaj karti rahi.
+Dialogue: 1,0:00:05.78,0:00:08.82,Default,,0,0,0,,{\kf304}Woh shehar ki ek bari hospital\Nmein bhi kaam kar sakti thi
+Dialogue: 1,0:00:08.82,0:00:10.26,Default,,0,0,0,,{\kf144}lekin us ne gaon ko chuna.
+Dialogue: 1,0:00:10.26,0:00:13.04,Default,,0,0,0,,{\kf278}Logon ko bohot zyada doctors\Nnahi milte the
+Dialogue: 1,0:00:13.04,0:00:15.88,Default,,0,0,0,,{\kf284}aur kai baar mareez meelon ka\Nsafar kar ke aate the.
+Dialogue: 1,0:00:16.22,0:00:18.56,Default,,0,0,0,,{\kf234}Doctor Naila ne kabhi shikayat\Nnahi ki.
+Dialogue: 1,0:00:18.56,0:00:20.78,Default,,0,0,0,,{\kf222}Woh raat ko bhi bulawe par\Nchali jaati thi.
+Dialogue: 1,0:00:20.78,0:00:22.68,Default,,0,0,0,,{\kf190}Ek saal bhaari baarish mein
+Dialogue: 1,0:00:22.68,0:00:23.86,Default,,0,0,0,,{\kf118}gaon ka raasta band ho gaya.
+Dialogue: 1,0:00:23.86,0:00:26.06,Default,,0,0,0,,{\kf220}Kuch bachche bukhar mein\Nmubtala the.
+Dialogue: 1,0:00:26.06,0:00:28.66,Default,,0,0,0,,{\kf260}Doctor Naila ne poora hafta\Nclinic mein guzara
+Dialogue: 1,0:00:28.66,0:00:30.46,Default,,0,0,0,,{\kf180}aur kisi ko bhi wapas nahi\Nbheja.
+Dialogue: 1,0:00:30.46,0:00:32.22,Default,,0,0,0,,{\kf176}Un ke haath thak gaye the
+Dialogue: 1,0:00:32.22,0:00:33.58,Default,,0,0,0,,{\kf136}lekin woh rukti nahi thi.
+Dialogue: 1,0:00:33.58,0:00:36.86,Default,,0,0,0,,{\kf328}Jab baarish ruki aur bachche\Nsehatmand ho gaye,
+Dialogue: 1,0:00:36.86,0:00:39.38,Default,,0,0,0,,{\kf252}to gaon ki aurat ne aankhon\Nmein aansu le kar kaha,
+Dialogue: 1,0:00:39.38,0:00:41.80,Default,,0,0,0,,{\kf242}Aap ne hamara bachcha bacha\Nliya.
+Dialogue: 1,0:00:41.80,0:00:43.78,Default,,0,0,0,,{\kf198}Doctor Naila ne kaha,
+Dialogue: 1,0:00:43.78,0:00:45.68,Default,,0,0,0,,{\kf190}Mera kaam sirf dawai dena nahi
+Dialogue: 1,0:00:45.68,0:00:48.32,Default,,0,0,0,,{\kf264}balke har insaan ki qadr karna\Nhai.
+Dialogue: 1,0:00:48.32,0:00:51.06,Default,,0,0,0,,{\kf274}Sabaq yeh hai ke asli kamyabi\Npaise se nahi,
+Dialogue: 1,0:00:51.06,0:00:53.88,Default,,0,0,0,,{\kf282}balke doosron ki zindagi mein\Nfarq daalne se milti hai.
+Dialogue: 1,0:00:53.88,0:00:55.82,Default,,0,0,0,,{\kf194}Jo kaam aap dil se karte hain,
+Dialogue: 1,0:00:55.82,0:00:58.28,Default,,0,0,0,,{\kf246}woh aap ki izzat ka sab se\Nroshan nishan hota hai.
+Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,DOCTOR NAILA:\NKHIDMAT KI ROSHNI
+Dialogue: 2,0:00:55.58,0:00:58.28,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
