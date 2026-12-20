@@ -57,5 +57,4 @@ Dialogue: 1,0:01:03.09,0:01:04.87,Caption,,0,0,0,,{\pos(540,1370)}{\k52}sab {\k2
 Dialogue: 1,0:01:04.87,0:01:06.55,Caption,,0,0,0,,{\pos(540,1370)}{\k18}hai. {\k82}Jaldi {\k10}ka {\k36}nateeja {\k22}aksar
 Dialogue: 1,0:01:06.55,0:01:08.15,Caption,,0,0,0,,{\pos(540,1370)}{\k36}kamzor {\k30}hota {\k10}hai. {\k72}Sabr {\k12}ka
 Dialogue: 1,0:01:08.15,0:01:09.31,Caption,,0,0,0,,{\pos(540,1370)}{\k40}nateeja {\k30}der {\k14}se {\k24}aata {\k8}hai
-Dialogue: 1,0:01:09.31,0:01:10.87,Caption,,0,0,0,,{\pos(540,1370)}{\k54}magar {\k16}jab {\k30}aata {\k16}hai {\k40}to
-Dialogue: 1,0:01:10.87,0:01:11.31,Caption,,0,0,0,,{\pos(540,1370)}{\k44}tikta hai.
+Dialogue: 1,0:01:09.31,0:01:11.31,Caption,,0,0,0,,{\pos(540,1370)}{\k54}magar {\k16}jab {\k30}aata {\k16}hai {\k40}to {\k44}tikta.

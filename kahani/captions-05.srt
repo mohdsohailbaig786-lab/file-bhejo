@@ -171,9 +171,5 @@ kamzor hota hai. Sabr ka
 nateeja der se aata hai
 
 44
-00:01:09,310 --> 00:01:10,870
-magar jab aata hai to
-
-45
-00:01:10,870 --> 00:01:11,310
-tikta hai.
+00:01:09,310 --> 00:01:11,310
+magar jab aata hai to tikta.
