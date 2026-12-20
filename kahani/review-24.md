@@ -1,6 +1,6 @@
 # Story 24 — Baans: posheeda jarein
 
-Render review pending final frame inspection. Full playback checked: captions readable and generally synchronous, no black or frozen segments, no letterboxing or forbidden religious imagery. Final spoken sentence ends cleanly; no next-story fragment heard. Source 2266.210–2325.430 seconds; narration 59.220 seconds, container 59.233 seconds. 1080x1920 30fps. Export 11547243 bytes; measured -14.72 LUFS, -1.81 dBTP. Source audio only, stock audio removed, no music added.
+Full playback and cover/title/two middle/end frame review completed. All inspected text remained within frame; title/end overlays and white/gold highlighted captions were readable. Full playback checked: captions readable and generally synchronous, no black or frozen segments, no letterboxing or forbidden religious imagery. Final spoken sentence ends cleanly; no next-story fragment heard. Source 2266.210–2325.430 seconds; narration 59.220 seconds, container 59.233 seconds. 1080x1920 30fps. Export 11547243 bytes; measured -14.72 LUFS, -1.81 dBTP. Source audio only, stock audio removed, no music added.
 
 Run: https://github.com/mohdsohailbaig786-lab/file-bhejo/actions/runs/50595022881
 
