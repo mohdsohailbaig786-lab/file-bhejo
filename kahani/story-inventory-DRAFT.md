@@ -4,11 +4,11 @@
 
 | No. | Title | Source start | Source end | Seconds | Format |
 |---|---|---|---|---|---|
-| 01 | Mushkil ko seedhi banao | 00:01:05.000 | 00:02:52.400 | 107.400 | short |
-| 02 | Shakeel ki patang | 00:02:52.400 | 00:03:52.400 | 60.000 | short |
+| 01 | Mushkil ko seedhi banao | 00:01:04.580 | 00:02:52.480 | 107.900 | short |
+| 02 | Shakeel ki patang | 00:02:52.480 | 00:03:52.400 | 59.920 | short |
 | 03 | Helen Keller: roshni ka darwaza | 00:03:52.400 | 00:06:15.420 | 143.020 | short |
-| 04 | Rafiq darzi ki rozana mehnat | 00:06:15.420 | 00:08:34.680 | 139.260 | short |
-| 05 | Neem ka beej aur sabr | 00:08:34.680 | 00:09:47.250 | 72.570 | short |
+| 04 | Rafiq darzi ki rozana mehnat | 00:06:15.420 | 00:08:35.940 | 140.520 | short |
+| 05 | Neem ka beej aur sabr | 00:08:35.940 | 00:09:47.250 | 71.310 | short |
 | 06 | Arif sabzi wale ki mehnat | 00:09:47.250 | 00:10:57.230 | 69.980 | short |
 | 07 | Shackleton: barf mein umeed | 00:10:57.230 | 00:13:27.470 | 150.240 | short |
 | 08 | Imran aur laalten ki roshni | 00:13:27.470 | 00:15:32.770 | 125.300 | short |
@@ -110,3 +110,32 @@
 - 01:48:38.690–01:49:32.130: REFLECTION: Apne aap par bharosa
 - 01:52:11.710–01:52:58.090: REFLECTION: Shikayat se shukr
 - 01:55:48.650–01:56:37.470: REFLECTION: Aaj ek tohfa
+
+## Export review update — 20 December 2026
+
+Stories 01 and 02 delivered. Full downloaded-file export reviews passed 03, 04, 06 and 07. Story 05 held for an ambiguous ending and is being re-rendered from a fully decoded PCM source. Remaining cuts are candidates, not final approvals. Count remains 90 narratives; 14 reflections excluded. Source bed, if any, retained; no music added.
+
+### Story 03: actual exported frames
+
+![Story 03 title](review/03/title.png)
+
+![Story 03 caption](review/03/middle.png)
+
+### Story 04: actual exported frames
+
+![Story 04 title](review/04/title.png)
+
+![Story 04 caption](review/04/middle.png)
+
+### Story 06: actual exported frames
+
+![Story 06 title](review/06/title.png)
+
+![Story 06 caption](review/06/middle.png)
+
+### Story 07: actual exported frames
+
+![Story 07 title](review/07/title.png)
+
+![Story 07 caption](review/07/middle.png)
+
