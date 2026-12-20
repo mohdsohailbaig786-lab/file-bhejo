@@ -35,7 +35,7 @@ def render(e):
     name=f"kahani-{'short' if vertical else 'video'}-{stem}"; out=folder/(name+'.mp4')
     source=json.load(open(ROOT/'source-captions'/f'{stem}.json'))
     assert len(source)==len(e['roman_words'])==e['source_word_count'], 'Caption mapping changed'
-    words=e.get('prepend',[])+[dict(start=w['start'],end=w['end'],text=t) for w,t in zip(source,e['roman_words']) if t]
+    words=e.get('prepend',[])+[dict(start=w['start'],end=w['end'],text=t) for w,t in zip(source,e['roman_words']) if t]+e.get('append',[])
     words=[dict(s=max(0,w['start']-start),e=min(duration,w['end']-start),t=w['text']) for w in words if w['start']<e['end'] and w['end']>start]
     groups=[]; group=[]
     for w in words:
@@ -99,4 +99,3 @@ if __name__=='__main__':
         entry=next((e for e in edits if e['number']==n),None)
         if entry is None: raise ValueError(f'No reviewed captions for story {n}; refusing guessed captions')
         render(entry)
-
