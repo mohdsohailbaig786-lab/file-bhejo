@@ -8,7 +8,7 @@ Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0
 Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:00:01.30,Default,,0,0,0,,{\kf130}To ek kahani Rehan ki
+Dialogue: 1,0:00:00.00,0:00:01.30,Default,,0,0,0,,{\kf130}Ab ek kahani Rehan ki
 Dialogue: 1,0:00:01.30,0:00:04.20,Default,,0,0,0,,{\kf290}jo ek chhote shehar ke\Nschool mein parhta tha.
 Dialogue: 1,0:00:04.20,0:00:06.48,Default,,0,0,0,,{\kf228}Rehan ki awaaz bohat pyari\Nthi
 Dialogue: 1,0:00:06.48,0:00:07.98,Default,,0,0,0,,{\kf150}lekin jab woh pehli baar
@@ -40,6 +40,6 @@ Dialogue: 1,0:00:58.28,0:00:59.58,Default,,0,0,0,,{\kf130}Sabaq yeh hai ke
 Dialogue: 1,0:00:59.58,0:01:01.98,Default,,0,0,0,,{\kf240}doosre aap ki qabiliyat ko\Nkam samajh sakte hain
 Dialogue: 1,0:01:01.98,0:01:04.94,Default,,0,0,0,,{\kf296}lekin aap ko apne aap par\Nyaqeen rakhna hai.
 Dialogue: 1,0:01:04.94,0:01:06.52,Default,,0,0,0,,{\kf158}Jo aap ke andar hai
-Dialogue: 1,0:01:06.52,0:01:08.71,Default,,0,0,0,,{\kf219}woh waqt ke sath bahar aata\Nhai.
+Dialogue: 1,0:01:06.52,0:01:08.52,Default,,0,0,0,,{\kf200}woh waqt ke sath bahar aata\Nhai.
 Dialogue: 2,0:00:00.00,0:00:01.80,Title,,0,0,0,,REHAN:\NAPNI AWAAZ\NPAR YAQEEN
-Dialogue: 2,0:01:06.01,0:01:08.71,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo
+Dialogue: 2,0:01:05.82,0:01:08.52,Title,,0,0,0,,Fikr_e_Akhirat_77\NSubscribe karo

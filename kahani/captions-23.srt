@@ -1,6 +1,6 @@
 1
 00:00:00,000 --> 00:00:01,300
-To ek kahani Rehan ki
+Ab ek kahani Rehan ki
 
 2
 00:00:01,300 --> 00:00:04,200
@@ -127,5 +127,5 @@ lekin aap ko apne aap par yaqeen rakhna hai.
 Jo aap ke andar hai
 
 33
-00:01:06,520 --> 00:01:08,710
+00:01:06,520 --> 00:01:08,520
 woh waqt ke sath bahar aata hai.
