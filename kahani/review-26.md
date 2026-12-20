@@ -1,6 +1,6 @@
 # Story 26 — Yusuf: zimmedari aur bharosa
 
-Full exported playback reviewed: complete narration with clean moral ending; readable captions inside frame; no black/frozen scenes, letterboxing, distracting crop artifacts, religious figures or visible logos noted. Audio clear. Cover/four-frame inspection still pending.
+Full exported playback reviewed: complete narration with clean moral ending; readable captions inside frame; no black/frozen scenes, letterboxing, distracting crop artifacts, religious figures or visible logos noted. Audio clear. Cover and four exported frames inspected: title, two caption moments and end card are fully inside 1080x1920 frame.
 
 Source 2388.470–2447.150s; narration 58.680s; MP4 58.700000s, 11453081 bytes. 1080x1920/30fps, H.264/AAC128k. Export audio -14.80 LUFS / -1.66 dBTP. Original source bed retained; no music added; stock audio removed.
 
