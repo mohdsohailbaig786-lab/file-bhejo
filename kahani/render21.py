@@ -25,7 +25,7 @@ audio=cache/'audio.wav';ff('-ss',spec['source_start'],'-i',source,'-t',D,audio)
 clips=[]
 for i in range(20):
  clip=cache/f'scene{i}.mp4'
- vf="scale=1200:2134:force_original_aspect_ratio=increase,crop=1200:2134,zoompan=z='1.0+on*0.00025':x='(iw-iw/zoom)*%s':y='(ih-ih/zoom)/2':d=1:s=1080x1920:fps=30,setsar=1,format=yuv420p" % (0.25 if i%2 else 0.75)
+ vf="scale=1200:2134:force_original_aspect_ratio=increase,crop=1200:2134:x=(in_w-out_w)*%s:y=0,zoompan=z='1.04+on*0.0012':x='(iw-iw/zoom)*%s':y='(ih-ih/zoom)/2':d=1:s=1080x1920:fps=30,setsar=1,format=yuv420p" % ([0.1,0.5,0.9][i%3],0.15 if i%2 else 0.85)
  ff('-ss',(i*1.3)%24,'-i',spec['visuals']['primary'],'-t',3.6,'-an','-vf',vf,'-c:v','libx264','-preset','fast','-crf',23,clip);clips.append(clip)
 args=[]
 for c in clips:args+=['-i',c]
@@ -36,15 +36,15 @@ bg=cache/'background.mp4'
 ff(*args,'-filter_complex_threads',1,'-filter_complex',';'.join(graph),'-map',f'[{prev}]','-t',D,'-c:v','libx264','-preset','fast','-crf',23,bg)
 vf="colorbalance=rs=-0.03:gs=0.015:bs=0.035:rh=0.035:gh=0.02:bh=-0.02,eq=saturation=0.88:contrast=1.04,vignette=PI/5,drawtext=text='Fikr_e_Akhirat_77':fontcolor=white:fontsize=28:x=(w-tw)/2:y=140,drawtext=text='Manazir tamseeli hain':fontcolor=white:fontsize=28:x=(w-tw)/2:y=230:enable='lt(t,4)',ass=kahani/captions-21.ass"
 base=cache/'base.mp4'
-ff('-i',bg,'-i',audio,'-map','0:v','-map','1:a','-vf',vf,'-t',D,'-af','acompressor=threshold=0.06:ratio=4:attack=10:release=180:makeup=3','-c:v','libx264','-preset','fast','-crf',23,'-maxrate','1400k','-bufsize','2800k','-c:a','pcm_s16le',cache/'base.mkv')
+ff('-i',bg,'-i',audio,'-map','0:v','-map','1:a','-vf',vf,'-t',D,'-af','acompressor=threshold=0.06:ratio=4:attack=10:release=180:makeup=3','-c:v','libx264','-preset','fast','-crf',23,'-maxrate','1400k','-bufsize','2800k','-r',30,'-pix_fmt','yuv420p','-c:a','pcm_s16le',cache/'base.mkv')
 base=cache/'base.mkv'
 def measure(path):
  r=cap(['ffmpeg','-hide_banner','-i',str(path),'-af','loudnorm=I=-14:TP=-1.5:LRA=7:print_format=json','-f','null','-'])
  return json.loads(re.findall(r'{[^{}]+}',r.stderr)[-1])
 m=measure(base)
-norm=f"loudnorm=I=-14:TP=-1.5:LRA=7:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,afade=t=in:d=0.02,afade=t=out:st={D-0.03}:d=0.03"
+norm=f"loudnorm=I=-14:TP=-2:LRA=7:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,afade=t=in:d=0.02,afade=t=out:st={D-0.03}:d=0.03"
 target=out/'kahani-short-21.mp4'
-ff('-i',base,'-c:v','copy','-af',norm,'-c:a','aac','-b:a','128k','-ar',48000,'-movflags','+faststart',target)
+ff('-i',base,'-c:v','copy','-af',norm,'-c:a','aac','-b:a','128k','-ar',48000,'-t',D,'-movflags','+faststart',target)
 (root/'loudness-21.json').write_text(json.dumps(measure(target),indent=2))
 frames=out/'review-21';frames.mkdir(exist_ok=True)
 for name,t in [('title',0.8),('middle-1',23),('middle-2',43),('end',D-1)]:ff('-ss',t,'-i',target,'-frames:v',1,frames/(name+'.png'))
@@ -52,3 +52,7 @@ ff('-ss',0.8,'-i',target,'-frames:v',1,out/'kahani-short-21-cover.png')
 probe=json.loads(cap(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(target)]).stdout)
 (root/'export-21.json').write_text(json.dumps({'story':21,'seconds':D,'bytes':target.stat().st_size,'probe':probe,'verification':'PENDING full watch and boundary verification','visuals':spec['visuals']},indent=2))
 assert target.stat().st_size<16000000
+
+bd=root/'boundary-review';bd.mkdir(exist_ok=True)
+ff('-ss',2077.5,'-i',source,'-t',2.5,'-c:a','libmp3lame','-b:a','96k',bd/'21-start-check.mp3')
+ff('-ss',2138.5,'-i',source,'-t',3,'-c:a','libmp3lame','-b:a','96k',bd/'21-end-check.mp3')
