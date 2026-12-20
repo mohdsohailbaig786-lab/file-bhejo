@@ -4,7 +4,12 @@ Playback reviewed; final still-frame inspection pending. Source 00:34:38.150–0
 
 Run: https://github.com/mohdsohailbaig786-lab/file-bhejo/actions/runs/50590106038
 
-Full final playback: opening Ab ek purani kahani and closing kaafi hai complete; no next Ab waqt, no missing captions or frame cutoffs/black bars/gaps reported. One fixed-shot wood source is used with programmed varied crops/zoom and dissolves; this is not a collection of different literal family scenes. The second hands/bundle clip was not used because upload failed repeatedly after browser recovery. No people or prohibited religious depictions. Voice and any bed already present in owner audio retained; no stock audio or new music added. No YouTube upload. Existing authenticated GitHub session reused, no new sign-in.
+
+REVIEWED EXPORT. Full playback plus cover/title/two mid-story/end-frame inspection completed. Text stays inside the frame; images show different wood crops. Source 00:34:38.150–00:35:39.500, 61.350s narration. 9:16 Short because whole story is under three minutes. Container/video61.366s (30fps rounding), AAC audio61.350s. H264 yuv420p1080x1920 30fps, AAC128k,11,929,447bytes. Actual measured loudness -14.78LUFS, true peak -1.00dBTP (not the normalizer report's hypothetical output values).
+
+Run: https://github.com/mohdsohailbaig786-lab/file-bhejo/actions/runs/50590106038
+
+Full final playback: opening Ab ek purani kahani and closing kaafi hai complete; no next Ab waqt, no missing captions or frame cutoffs/black bars/gaps reported and saved frames inspected. One fixed-shot wood source is used with programmed varied crops/zoom and dissolves; this is not a collection of different literal family scenes. The second hands/bundle clip was not used because upload failed repeatedly after browser recovery. No people or prohibited religious depictions. Voice and any bed already present in owner audio retained; no stock audio or new music added. No YouTube upload. Existing authenticated GitHub session reused, no new sign-in.
 
 ## Files
 [MP4](https://github.com/mohdsohailbaig786-lab/file-bhejo/raw/refs/heads/main/shorts/kahani-short-21.mp4)
