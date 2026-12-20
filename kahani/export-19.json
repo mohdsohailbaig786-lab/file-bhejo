@@ -3,7 +3,7 @@
   "source_start": 1942.45,
   "source_end": 2014.73,
   "seconds": 72.28,
-  "bytes": 14051840,
+  "bytes": 13722195,
   "probe": {
     "streams": [
       {
@@ -40,7 +40,7 @@
         "start_time": "0.000000",
         "duration_ts": 1110528,
         "duration": "72.300000",
-        "bit_rate": "1415028",
+        "bit_rate": "1379223",
         "bits_per_raw_sample": "8",
         "nb_frames": "2169",
         "extradata_size": 51,
@@ -94,7 +94,7 @@
         "start_time": "0.000000",
         "duration_ts": 3469440,
         "duration": "72.280000",
-        "bit_rate": "130829",
+        "bit_rate": "130165",
         "nb_frames": "3389",
         "extradata_size": 5,
         "disposition": {
@@ -134,8 +134,8 @@
       "format_long_name": "QuickTime / MOV",
       "start_time": "0.000000",
       "duration": "72.300000",
-      "size": "14051840",
-      "bit_rate": "1554837",
+      "size": "13722195",
+      "bit_rate": "1518361",
       "probe_score": 100,
       "tags": {
         "major_brand": "isom",
@@ -158,7 +158,9 @@
     "target_offset": "1.58"
   },
   "verification": "PENDING full playback; not approved as finished",
-  "visuals": "Committed driving and interior clips only, repeated in four-scene cycle; no web footage downloads. Narrative matching and repetition require final review.",
+  "visuals": "Driving and interior stock montage, grocery opening scene, original symbolic care and schooling inserts. All media local.",
+  "business_source": "https://www.pexels.com/video/blurry-footage-of-people-inside-a-grocery-store-853782/",
+  "symbolic_fallback": "Original animated book at 44.8-48.92s and wheel at 29.72-33.30s because selected matching clip downloads did not complete.",
   "interior_source": "https://www.pexels.com/video/colorful-auto-rickshaw-interior-view-35601781/",
   "clip_source": "https://www.pexels.com/video/hands-steering-a-yellow-auto-rickshaw-34717909/",
   "license": "https://www.pexels.com/license/",
