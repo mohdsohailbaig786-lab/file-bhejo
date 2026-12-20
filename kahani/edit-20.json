@@ -3,8 +3,8 @@
   "title": "Saeed ki imandari",
   "channel": "Fikr_e_Akhirat_77",
   "source_start": 2014.73,
-  "source_end": 2078.05,
-  "boundary_status": "PENDING padded-tail review; final hai not yet confirmed in cut",
+  "source_end": 2078.15,
+  "boundary_status": "Candidate cut 100ms later than ASR, preserving final hai; export playback must check no next Ab",
   "phrases": [
     [
       0,
@@ -183,8 +183,8 @@
     ],
     [
       62.02,
-      63.32,
-      "izzat ki bunyad banti"
+      63.42,
+      "izzat ki bunyad banti hai."
     ]
   ],
   "visuals": {
