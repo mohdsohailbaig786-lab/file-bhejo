@@ -1,0 +1,32 @@
+name: Render story 20 local clips
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: kahani-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core python3-pil
+      - run: python kahani/render20.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-20-review
+          path: |
+            shorts/kahani-short-20*
+            shorts/review-20/
+            kahani/export-20.json
+            kahani/loudness-20.json
+            kahani/captions-20.*
+      - name: Persist review export
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add shorts/kahani-short-20* shorts/review-20 kahani/export-20.json kahani/loudness-20.json kahani/captions-20.* kahani/transcription-20.txt
+          git diff --staged --quiet || git commit -m 'Render story 20 local footage draft pending playback review'
+          git pull --rebase origin main
+          git push
