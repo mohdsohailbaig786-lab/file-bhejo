@@ -35,7 +35,8 @@ def render(e):
     name=f"kahani-{'short' if vertical else 'video'}-{stem}"; out=folder/(name+'.mp4')
     source=json.load(open(ROOT/'source-captions'/f'{stem}.json'))
     assert len(source)==len(e['roman_words'])==e['source_word_count'], 'Caption mapping changed'
-    words=e.get('prepend',[])+[dict(start=w['start'],end=w['end'],text=t) for w,t in zip(source,e['roman_words']) if t]+e.get('append',[])
+    words=e.get('prepend',[])+[dict(start=w['start'],end=w['end'],text=t) for w,t in zip(source,e['roman_words']) if t]+e.get('append',[])+e.get('insert',[])
+    words.sort(key=lambda w:w['start'])
     words=[dict(s=max(0,w['start']-start),e=min(duration,w['end']-start),t=w['text']) for w in words if w['start']<e['end'] and w['end']>start]
     groups=[]; group=[]
     for w in words:
