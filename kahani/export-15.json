@@ -6,7 +6,7 @@
   "story_seconds": 73.57999999999993,
   "format": "9:16 Short",
   "output": "shorts/kahani-short-15.mp4",
-  "bytes": 4469542,
+  "bytes": 4471107,
   "width": 1080,
   "height": 1920,
   "audio_measurement": {
@@ -53,7 +53,7 @@
         "start_time": "0.000000",
         "duration_ts": 1130496,
         "duration": "73.600000",
-        "bit_rate": "348146",
+        "bit_rate": "348316",
         "bits_per_raw_sample": "8",
         "nb_frames": "2208",
         "extradata_size": 48,
@@ -147,8 +147,8 @@
       "format_long_name": "QuickTime / MOV",
       "start_time": "0.000000",
       "duration": "73.600000",
-      "size": "4469542",
-      "bit_rate": "485819",
+      "size": "4471107",
+      "bit_rate": "485989",
       "probe_score": 100,
       "tags": {
         "major_brand": "isom",
