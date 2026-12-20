@@ -1,0 +1,37 @@
+name: Render story 30 local clips
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: story-30-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install pillow
+      - name: Render local committed footage
+        run: python kahani/render30.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kahani-story-30
+          path: |
+            shorts/kahani-short-30*
+            shorts/review-30/
+            kahani/export-30.json
+            kahani/loudness-30.json
+      - name: Persist output and edit files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898302+github-actions[bot]@users.noreply.github.com'
+          git add shorts/kahani-short-30.mp4 shorts/kahani-short-30-cover.png shorts/review-30 kahani/captions-30.ass kahani/captions-30.srt kahani/transcription-30.txt kahani/edit-30.json kahani/export-30.json kahani/loudness-30.json kahani/boundary-review/30-start-check.mp3 kahani/boundary-review/30-end-check.mp3
+          git diff --cached --quiet || git commit -m 'Render story 30 from committed licensed footage'
+          git pull --rebase origin main
+          git push origin HEAD:main
