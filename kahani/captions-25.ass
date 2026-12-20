@@ -8,8 +8,8 @@ Style: Default,DejaVu Sans,60,&H00FFFFFF,&H0077C2E7,&H00141414,&H90000000,-1,0,0
 Style: Title,DejaVu Sans,74,&H0077C2E7,&H0077C2E7,&H00141414,&H90000000,-1,0,0,0,100,100,0,0,1,4,1,5,95,95,0,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:00:01.18,Default,,0,0,0,,{\kf118}Ab ek kahani Sakina ki
-Dialogue: 1,0:00:01.18,0:00:03.68,Default,,0,0,0,,{\kf250}chhoti si chai ki dukan\Nchalati thi.
+Dialogue: 1,0:00:00.00,0:00:01.18,Default,,0,0,0,,{\kf118}Ab yeh kahani Sakina ki
+Dialogue: 1,0:00:01.18,0:00:03.68,Default,,0,0,0,,{\kf250}jo ek chhoti si chai ki\Ndukan chalati thi.
 Dialogue: 1,0:00:03.68,0:00:06.56,Default,,0,0,0,,{\kf288}Ek barish ki raat dukan mein\Npani bhar gaya
 Dialogue: 1,0:00:06.56,0:00:09.08,Default,,0,0,0,,{\kf252}aur sab saman kharab ho\Ngaya.
 Dialogue: 1,0:00:09.08,0:00:10.98,Default,,0,0,0,,{\kf190}Sakina subah jab dukan par\Npohanchi
